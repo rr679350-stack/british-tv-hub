@@ -1641,7 +1641,52 @@ document.addEventListener('click', function(e){
 <script>(function(){try{var n=Date.now(),e=document.getElementById('gift-guide-banner');if(!e)return;if(n>=Date.parse('2026-11-15T06:00:00Z')){e.remove();}}catch(x){}})();</script>
 
 <!-- WINTER PREVIEW BANNER (replaces the Thanksgiving banner; auto-shows starting Nov 29, 2026) -->
+<style>
+#winter-preview-guide{position:relative;overflow:hidden;}
+.winter-snow{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;}
+.winter-snow span{position:absolute;top:-10px;display:block;border-radius:50%;background:#fff;animation-name:winter-snow-fall;animation-timing-function:linear;animation-iteration-count:infinite;}
+@keyframes winter-snow-fall{0%{transform:translate(0,0);}100%{transform:translate(var(--drift,20px),420px);}}
+@media (prefers-reduced-motion:reduce){.winter-snow{display:none;}}
+</style>
 <div id="winter-preview-guide" style="display:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;border-bottom:1px solid #3d4a60;background:#1a2135;">
+  <div class="winter-snow" aria-hidden="true">
+      <span style="left:63.9%;width:3.1px;height:3.1px;animation-duration:9.5s;animation-delay:-10.9s;opacity:0.72;--drift:19px;"></span>
+      <span style="left:89.2%;width:3.3px;height:3.3px;animation-duration:10.8s;animation-delay:-13.6s;opacity:0.63;--drift:-23px;"></span>
+      <span style="left:2.7%;width:3.8px;height:3.8px;animation-duration:12.8s;animation-delay:-6.4s;opacity:0.67;--drift:-22px;"></span>
+      <span style="left:80.9%;width:3.0px;height:3.0px;animation-duration:14.3s;animation-delay:-4.2s;opacity:0.44;--drift:-13px;"></span>
+      <span style="left:95.7%;width:4.3px;height:4.3px;animation-duration:7.8s;animation-delay:-12.6s;opacity:0.68;--drift:28px;"></span>
+      <span style="left:80.7%;width:5.9px;height:5.9px;animation-duration:11.8s;animation-delay:-0.4s;opacity:0.65;--drift:-10px;"></span>
+      <span style="left:82.9%;width:5.5px;height:5.5px;animation-duration:14.8s;animation-delay:-5.9s;opacity:0.38;--drift:16px;"></span>
+      <span style="left:22.8%;width:4.2px;height:4.2px;animation-duration:7.7s;animation-delay:-10.7s;opacity:0.5;--drift:-32px;"></span>
+      <span style="left:63.6%;width:4.5px;height:4.5px;animation-duration:10.3s;animation-delay:-11.1s;opacity:0.87;--drift:-19px;"></span>
+      <span style="left:64.8%;width:5.4px;height:5.4px;animation-duration:8.5s;animation-delay:-3.8s;opacity:0.56;--drift:-27px;"></span>
+      <span style="left:99.0%;width:5.6px;height:5.6px;animation-duration:12.0s;animation-delay:-4.4s;opacity:0.78;--drift:27px;"></span>
+      <span style="left:22.9%;width:3.1px;height:3.1px;animation-duration:9.8s;animation-delay:-10.3s;opacity:0.87;--drift:-23px;"></span>
+      <span style="left:87.6%;width:4.3px;height:4.3px;animation-duration:12.9s;animation-delay:-8.5s;opacity:0.6;--drift:33px;"></span>
+      <span style="left:26.5%;width:4.0px;height:4.0px;animation-duration:12.1s;animation-delay:-10.3s;opacity:0.84;--drift:7px;"></span>
+      <span style="left:39.9%;width:3.9px;height:3.9px;animation-duration:16.0s;animation-delay:-6.9s;opacity:0.38;--drift:-33px;"></span>
+      <span style="left:11.0%;width:5.5px;height:5.5px;animation-duration:14.1s;animation-delay:-8.1s;opacity:0.56;--drift:-35px;"></span>
+      <span style="left:99.6%;width:5.1px;height:5.1px;animation-duration:15.7s;animation-delay:-1.9s;opacity:0.75;--drift:-39px;"></span>
+      <span style="left:68.2%;width:5.1px;height:5.1px;animation-duration:9.4s;animation-delay:-5.0s;opacity:0.59;--drift:-31px;"></span>
+      <span style="left:45.4%;width:6.8px;height:6.8px;animation-duration:14.9s;animation-delay:-10.3s;opacity:0.45;--drift:0px;"></span>
+      <span style="left:91.3%;width:6.5px;height:6.5px;animation-duration:9.7s;animation-delay:-5.1s;opacity:0.43;--drift:9px;"></span>
+      <span style="left:76.3%;width:5.2px;height:5.2px;animation-duration:14.0s;animation-delay:-6.6s;opacity:0.53;--drift:-40px;"></span>
+      <span style="left:1.9%;width:6.7px;height:6.7px;animation-duration:14.9s;animation-delay:-2.4s;opacity:0.38;--drift:-15px;"></span>
+      <span style="left:87.8%;width:6.8px;height:6.8px;animation-duration:7.8s;animation-delay:-7.2s;opacity:0.77;--drift:-34px;"></span>
+      <span style="left:76.6%;width:3.5px;height:3.5px;animation-duration:11.3s;animation-delay:-6.3s;opacity:0.83;--drift:-19px;"></span>
+      <span style="left:42.3%;width:3.8px;height:3.8px;animation-duration:11.9s;animation-delay:-3.8s;opacity:0.52;--drift:-24px;"></span>
+      <span style="left:99.5%;width:5.6px;height:5.6px;animation-duration:10.9s;animation-delay:-6.8s;opacity:0.47;--drift:-30px;"></span>
+      <span style="left:33.8%;width:5.4px;height:5.4px;animation-duration:9.1s;animation-delay:-10.9s;opacity:0.7;--drift:-34px;"></span>
+      <span style="left:22.9%;width:6.6px;height:6.6px;animation-duration:14.7s;animation-delay:-13.0s;opacity:0.72;--drift:-21px;"></span>
+      <span style="left:21.4%;width:3.5px;height:3.5px;animation-duration:15.4s;animation-delay:-6.0s;opacity:0.78;--drift:-2px;"></span>
+      <span style="left:80.7%;width:3.8px;height:3.8px;animation-duration:7.9s;animation-delay:-8.0s;opacity:0.61;--drift:-6px;"></span>
+      <span style="left:72.9%;width:5.7px;height:5.7px;animation-duration:15.9s;animation-delay:-12.6s;opacity:0.54;--drift:-8px;"></span>
+      <span style="left:86.2%;width:4.0px;height:4.0px;animation-duration:8.7s;animation-delay:-7.7s;opacity:0.5;--drift:-6px;"></span>
+      <span style="left:25.0%;width:6.7px;height:6.7px;animation-duration:11.0s;animation-delay:-1.9s;opacity:0.38;--drift:4px;"></span>
+      <span style="left:99.9%;width:6.3px;height:6.3px;animation-duration:15.7s;animation-delay:-1.0s;opacity:0.44;--drift:28px;"></span>
+      <span style="left:48.6%;width:3.9px;height:3.9px;animation-duration:10.6s;animation-delay:-13.2s;opacity:0.89;--drift:-10px;"></span>
+      <span style="left:26.5%;width:6.1px;height:6.1px;animation-duration:11.1s;animation-delay:-8.1s;opacity:0.9;--drift:37px;"></span>
+  </div>
   <div class="og-body" style="position:relative;z-index:2;padding:44px 40px 40px;align-self:center;">
     <div style="font-family:'Raleway',sans-serif;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;margin-bottom:10px;">Featured Guide &middot; Winter 2026&ndash;27</div>
     <div class="hub-card"><h2 style="font-family:'Playfair Display',serif;font-size:30px;font-weight:400;color:#e8dfc8;margin:0 0 10px;line-height:1.2;">The British TV Winter 2026&ndash;27 <em style="color:#d9bd86;">Preview</em></h2>
