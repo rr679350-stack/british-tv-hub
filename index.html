@@ -1579,20 +1579,20 @@ document.addEventListener('click', function(e){
 
 <style>
 .oct-link:hover, .nov-link:hover{background:#c9a96e;color:#1a2135 !important;}
-#october-guide, #november-guide, #gift-guide-banner, #thanksgiving-guide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;border-bottom:1px solid #3d4a60;background:#1a2135;}
-#october-guide .og-media, #november-guide .og-media, #gift-guide-banner .og-media, #thanksgiving-guide .og-media{position:relative;min-height:340px;}
+#october-guide, #november-guide, #gift-guide-banner, #winter-preview-guide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;border-bottom:1px solid #3d4a60;background:#1a2135;}
+#october-guide .og-media, #november-guide .og-media, #gift-guide-banner .og-media, #winter-preview-guide .og-media{position:relative;min-height:340px;}
 #gift-guide-banner{grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);}
 #gift-guide-banner .og-media{min-height:280px;}
-#october-guide .og-media img, #november-guide .og-media img, #gift-guide-banner .og-media img, #thanksgiving-guide .og-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% center;display:block;}
+#october-guide .og-media img, #november-guide .og-media img, #gift-guide-banner .og-media img, #winter-preview-guide .og-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% center;display:block;}
 #gift-guide-banner .og-media img{object-position:50% 38%;}
-#october-guide .og-media::before, #november-guide .og-media::before, #gift-guide-banner .og-media::before, #thanksgiving-guide .og-media::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to right,#1a2135 0%,rgba(26,33,53,0.35) 22%,rgba(26,33,53,0) 45%);}
+#october-guide .og-media::before, #november-guide .og-media::before, #gift-guide-banner .og-media::before, #winter-preview-guide .og-media::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to right,#1a2135 0%,rgba(26,33,53,0.35) 22%,rgba(26,33,53,0) 45%);}
 #gift-guide-banner .og-body{padding:36px 40px;}
 @media (max-width:900px){
-  #october-guide, #november-guide, #gift-guide-banner, #thanksgiving-guide{grid-template-columns:1fr;}
-  #october-guide .og-media, #november-guide .og-media, #gift-guide-banner .og-media, #thanksgiving-guide .og-media{order:-1;min-height:260px;}
-  #october-guide .og-media img, #november-guide .og-media img, #gift-guide-banner .og-media img, #thanksgiving-guide .og-media img{object-position:center 30%;}
-  #october-guide .og-media::before, #november-guide .og-media::before, #gift-guide-banner .og-media::before, #thanksgiving-guide .og-media::before{background:linear-gradient(to bottom,rgba(26,33,53,0) 60%,#1a2135 100%);}
-  #october-guide .og-body, #november-guide .og-body, #gift-guide-banner .og-body, #thanksgiving-guide .og-body{padding:28px 20px 32px !important;}
+  #october-guide, #november-guide, #gift-guide-banner, #winter-preview-guide{grid-template-columns:1fr;}
+  #october-guide .og-media, #november-guide .og-media, #gift-guide-banner .og-media, #winter-preview-guide .og-media{order:-1;min-height:260px;}
+  #october-guide .og-media img, #november-guide .og-media img, #gift-guide-banner .og-media img, #winter-preview-guide .og-media img{object-position:center 30%;}
+  #october-guide .og-media::before, #november-guide .og-media::before, #gift-guide-banner .og-media::before, #winter-preview-guide .og-media::before{background:linear-gradient(to bottom,rgba(26,33,53,0) 60%,#1a2135 100%);}
+  #october-guide .og-body, #november-guide .og-body, #gift-guide-banner .og-body, #winter-preview-guide .og-body{padding:28px 20px 32px !important;}
 }
 </style>
 <div id="october-guide">
@@ -1640,24 +1640,24 @@ document.addEventListener('click', function(e){
 </div>
 <script>(function(){try{var n=Date.now(),e=document.getElementById('gift-guide-banner');if(!e)return;if(n>=Date.parse('2026-11-15T06:00:00Z')){e.remove();}}catch(x){}})();</script>
 
-<!-- THANKSGIVING BANNER (auto-swaps in for the Gift Guide banner starting Nov 15, 2026) -->
-<div id="thanksgiving-guide" style="display:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;border-bottom:1px solid #3d4a60;background:#1a2135;">
+<!-- WINTER PREVIEW BANNER (replaces the Thanksgiving banner; auto-shows starting Nov 29, 2026) -->
+<div id="winter-preview-guide" style="display:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;border-bottom:1px solid #3d4a60;background:#1a2135;">
   <div class="og-body" style="position:relative;z-index:2;padding:44px 40px 40px;align-self:center;">
-    <div style="font-family:'Raleway',sans-serif;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;margin-bottom:10px;">Featured Guide &middot; November</div>
-    <div class="hub-card"><h2 style="font-family:'Playfair Display',serif;font-size:30px;font-weight:400;color:#e8dfc8;margin:0 0 10px;line-height:1.2;">25 British Shows to Be <em style="color:#d9bd86;">Grateful For</em> This Thanksgiving</h2>
-    <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8c0a8;line-height:1.6;margin:0 0 18px;">Gentle village whodunits, sun-soaked island mysteries, enduring classics, and a few prestige binges for after the dishes are done &mdash; sorted by mood, with where to stream every one in the US.</p></div>
+    <div style="font-family:'Raleway',sans-serif;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;margin-bottom:10px;">Featured Guide &middot; Winter 2026&ndash;27</div>
+    <div class="hub-card"><h2 style="font-family:'Playfair Display',serif;font-size:30px;font-weight:400;color:#e8dfc8;margin:0 0 10px;line-height:1.2;">The British TV Winter 2026&ndash;27 <em style="color:#d9bd86;">Preview</em></h2>
+    <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8c0a8;line-height:1.6;margin:0 0 18px;">A locked-room puzzle, a Regency sequel, a wartime prequel and a bookshop treasure hunt. Every confirmed British Christmas special for 2026, plus what's new on BritBox, Acorn TV and PBS Masterpiece, all in one place.</p></div>
     <div style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px;">
-      <a href="/cozy-british-tv-shows-thanksgiving.html#cozy" class="nov-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">Cozy Village &amp; Seaside</a>
-      <a href="/cozy-british-tv-shows-thanksgiving.html#sleuths" class="nov-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">Amateur Sleuths</a>
-      <a href="/cozy-british-tv-shows-thanksgiving.html#classic" class="nov-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">Classic Detectives</a>
-      <a href="/cozy-british-tv-shows-thanksgiving.html#binge" class="nov-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">Long-Weekend Binges</a>
+      <a href="/winter-preview-2026-2027.html#christmas" class="nov-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">Christmas Specials</a>
+      <a href="/winter-preview-2026-2027.html#britbox" class="nov-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">BritBox &amp; Acorn TV</a>
+      <a href="/winter-preview-2026-2027.html#masterpiece" class="nov-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">PBS Masterpiece</a>
+      <a href="/winter-preview-2026-2027.html#books" class="nov-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">Winter Reads</a>
     </div>
-    <a href="/cozy-british-tv-shows-thanksgiving.html" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:#c9a96e;padding:11px 22px;border-radius:2px;text-decoration:none;">Explore the List &rarr;</a>
+    <a href="/winter-preview-2026-2027.html" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:#c9a96e;padding:11px 22px;border-radius:2px;text-decoration:none;">Explore the Winter Preview &rarr;</a>
   </div>
-  <div class="og-media"><img src="/thanksgiving-hero.webp" alt="Cozy autumn living room with a British TV Hub sign on the wall, a TV showing English countryside, tea, pie, and pumpkins by the fireplace" width="1672" height="941" loading="lazy" decoding="async"></div>
+  <div class="og-media"><img src="/winter-preview-hero.webp" alt="A snowy English village at sunset, with a church spire, a stone bridge and a lantern glowing on a holly-covered wall" width="1672" height="941" loading="lazy" decoding="async"></div>
 </div>
 
-<script>(function(){try{var n=Date.now(),octEl=document.getElementById('october-guide'),novEl=document.getElementById('november-guide'),tgEl=document.getElementById('thanksgiving-guide');if(!octEl||!novEl)return;if(n>=Date.parse('2026-11-15T06:00:00Z')){octEl.style.display='none';novEl.style.display='none';if(tgEl)tgEl.style.display='grid';}else if(n>=Date.parse('2026-11-01T05:00:00Z')){octEl.style.display='none';novEl.style.display='grid';}else{novEl.style.display='none';}}catch(x){}})();</script>
+<script>(function(){try{var n=Date.now(),octEl=document.getElementById('october-guide'),novEl=document.getElementById('november-guide'),wpEl=document.getElementById('winter-preview-guide');if(!octEl||!novEl)return;if(n>=Date.parse('2026-11-29T06:00:00Z')){octEl.style.display='none';novEl.style.display='none';if(wpEl)wpEl.style.display='grid';}else if(n>=Date.parse('2026-11-01T05:00:00Z')){octEl.style.display='none';novEl.style.display='grid';}else{novEl.style.display='none';}}catch(x){}})();</script>
 <script>(function(){try{var n=Date.now(),e=document.getElementById('gift-guide-popular-card');if(!e)return;if(n>=Date.parse('2026-11-15T06:00:00Z')){e.style.display='flex';}}catch(x){}})();</script>
 <script>document.addEventListener('DOMContentLoaded',function(){try{if(Date.now()<Date.parse('2026-11-01T05:00:00Z'))return;
 var img=document.getElementById('autumn-preview-card-img');
