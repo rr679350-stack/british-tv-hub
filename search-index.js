@@ -114,6 +114,7 @@ window.SITE_SEARCH_INDEX = [
   {"title": "Shows Like Sherlock: What to Watch Next", "url": "/shows-like-sherlock-tv.html"},
   {"title": "8 Shows Like Shetland to Watch Next", "url": "/shows-like-shetland-tv.html"},
   {"title": "8 Shows Like Unforgotten to Watch Next", "url": "/shows-like-unforgotten-tv.html"},
+  {"title": "5 Shows Like The Count of Monte Cristo to Watch Next", "url": "/shows-like-count-of-monte-cristo-tv.html"},
   {"title": "9 Shows Like Vera to Watch Next", "url": "/shows-like-vera-tv.html"},
   {"title": "Shows Like Vera, Downton Abbey & More", "url": "/shows-like.html"},
   {"title": "10 British TV Shows That Feel Like a Warm Blanket", "url": "/shows-that-feel-like-a-warm-blanket.html"},
