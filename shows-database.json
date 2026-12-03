@@ -6319,7 +6319,7 @@
   },
   {
     "title": "Agatha Christie's Seven Dials Mystery",
-    "years": "2004",
+    "years": "1981",
     "genre": "Mystery",
     "us": [
       {
@@ -6330,14 +6330,14 @@
     ],
     "uk": [],
     "au": [],
-    "verified": "2026-08-01",
+    "verified": "2026-12-03",
     "sources": [
-      "British TV Hub internal audit: Triple-Checked A-L Catalog, verified against official Acorn TV/BritBox U.S. catalogs, August 1, 2026"
+      "https://en.wikipedia.org/wiki/Seven_Dials_Mystery_(TV_programme) - LWT TV movie starring Cheryl Campbell and John Gielgud premiered 8 March 1981, not 2004"
     ]
   },
   {
     "title": "Anne",
-    "years": "2015",
+    "years": "2022",
     "genre": "Drama",
     "us": [
       {
@@ -6348,9 +6348,9 @@
     ],
     "uk": [],
     "au": [],
-    "verified": "2026-08-01",
+    "verified": "2026-12-03",
     "sources": [
-      "British TV Hub internal audit: Triple-Checked A-L Catalog, verified against official Acorn TV/BritBox U.S. catalogs, August 1, 2026"
+      "https://en.wikipedia.org/wiki/Anne_(British_TV_series) - ITV Hillsborough drama starring Maxine Peake premiered 2 January 2022, not 2015"
     ]
   },
   {
