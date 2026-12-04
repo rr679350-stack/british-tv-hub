@@ -1999,7 +1999,63 @@ document.addEventListener('click', function(e){
     </div>
   </section>
 
-  <!-- FOOTER --><style>
+  <!-- HOLIDAY SHOP SALE BLOCK START (Etsy sale: 20% off everything, Dec 4-Dec 31, 2026) -->
+<style>
+#holiday20{display:none;}
+#holiday20.cy-on{display:block;}
+#holiday20{max-width:900px;margin:40px auto !important;padding:0 20px !important;box-sizing:border-box;}
+#holiday20 *{box-sizing:border-box;}
+#holiday20 .cy-card{background:#363f58;border:1px solid rgba(201,168,76,0.3);border-radius:12px;padding:32px 32px 26px;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;text-align:left;}
+#holiday20 .cy-kicker{font-family:'Raleway',sans-serif !important;font-size:14px !important;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:#c9a96e !important;margin:0 0 12px !important;padding:0 !important;text-align:left !important;}
+#holiday20 h2{text-wrap:balance;font-family:'Playfair Display',serif !important;font-size:clamp(1.5rem,3.2vw,1.9rem) !important;font-weight:400 !important;color:#e8dfc8 !important;line-height:1.25 !important;margin:0 0 14px !important;padding:0 !important;text-align:left !important;}
+#holiday20 p.cy-text{font-family:'Crimson Text',serif !important;font-size:17px !important;line-height:1.6 !important;color:#d6d0bf !important;margin:0 0 20px !important;padding:0 !important;text-align:left !important;}
+#holiday20 .cy-btn{display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135 !important;background:#c9a96e;padding:13px 22px;border-radius:2px;text-decoration:none !important;border:0 !important;}
+#holiday20 .cy-btn:hover{background:#dab870;}
+#holiday20 .cy-btn2{display:inline-block;margin:10px 0 0 10px;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#c9a96e !important;background:transparent;padding:12px 21px;border:1px solid #c9a96e !important;border-radius:2px;text-decoration:none !important;}
+#holiday20 .cy-btn2:hover{background:rgba(201,169,110,0.12);}
+@media(max-width:600px){#holiday20 .cy-btn2{margin-left:0;}}
+#holiday20 .cy-aside{background:rgba(10,21,32,0.45);border:1px solid rgba(201,168,76,0.18);border-radius:10px;padding:18px 20px;align-self:start;}
+#holiday20 .cy-aside-h{font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#c9a96e;margin:0 0 8px;}
+#holiday20 .cy-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.07);font-family:'Crimson Text',serif;font-size:16px;color:#d6d0bf;}
+#holiday20 .cy-row:last-child{border-bottom:0;}
+#holiday20 .cy-row a{font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#c9a96e !important;text-decoration:none !important;border:0 !important;white-space:nowrap;}
+#holiday20 .cy-note{font-size:14px;color:#a8a494;}
+#holiday20 p.cy-disc{grid-column:1/-1;font-family:'Crimson Text',serif !important;font-size:13.5px !important;line-height:1.5 !important;color:#c1cadd !important;margin:0 !important;padding:0 !important;text-align:left !important;}
+@media (max-width:700px){#holiday20 .cy-card{grid-template-columns:1fr;gap:22px;padding:26px 20px 22px;}}
+#holiday20 .cy-card{border:2px solid #c9a96e !important;overflow:hidden;box-shadow:0 0 0 4px rgba(201,169,110,0.12),0 14px 36px rgba(0,0,0,0.35);}
+#holiday20 .cy-banner{grid-column:1/-1;box-sizing:border-box;max-width:none !important;width:calc(100% + 64px);margin:-32px -32px 0;padding:18px 32px;background:linear-gradient(90deg,#c9a96e,#e0c48a);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;}
+#holiday20 .cy-banner-title{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3.6vw,2.2rem);font-weight:700;color:#1a2135;line-height:1.1;}
+#holiday20 .cy-banner-pill{font-family:'Raleway',sans-serif;font-size:12px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:#e8dfc8;background:#1a2135;padding:9px 16px;border-radius:999px;white-space:nowrap;}
+@media (max-width:700px){#holiday20 .cy-banner{width:calc(100% + 40px);max-width:none !important;margin:-26px -20px 0;padding:16px 20px;}#holiday20 .cy-banner-pill{white-space:normal;font-size:14px;}}
+</style>
+<section id="holiday20" aria-label="Holiday shop sale">
+  <div class="cy-card">
+    <div class="cy-banner">
+      <span class="cy-banner-title">Holiday Shop Sale</span>
+      <span class="cy-banner-pill" id="h20-status">20% Off Everything &middot; Thru Dec 31</span>
+    </div>
+    <div>
+      <p class="cy-kicker">The CozyTVCompanion Shop</p>
+      <h2>Cozy Gifts &mdash; Now With New Apparel</h2>
+      <p class="cy-text">Mugs, journals, the 2027 wall calendar and the One More Episode candle, plus our brand-new line of British-TV-and-mystery tees, hoodies and sweatshirts. Everything in the shop is 20% off now through December 31.</p>
+      <a class="cy-btn" href="https://www.etsy.com/shop/CozyTVCompanion" rel="noopener" target="_blank">Shop the Sale &rarr;</a>
+      <a class="cy-btn2" href="/holiday-gift-guide.html">Holiday Gift Guide &rarr;</a>
+    </div>
+    <div class="cy-aside">
+      <div class="cy-aside-h">Sale at a Glance</div>
+      <div class="cy-row"><span>Discount</span><span>20% off</span></div>
+      <div class="cy-row"><span>Dates</span><span>Now &ndash; Dec 31</span></div>
+      <div class="cy-row"><span>Browse</span><a href="/shop.html">All Gifts &rarr;</a></div>
+      <div class="cy-row"><span>DVDs &amp; Streaming</span><a href="/deal-days.html">Deal Picks &rarr;</a></div>
+      <div class="cy-row cy-note"><span>Applies to the whole shop, discount shown at checkout</span></div>
+    </div>
+    <p class="cy-disc">CozyTVCompanion is British TV Hub&rsquo;s own shop on Etsy. Sale runs through 11:59pm ET December 31, 2026.</p>
+  </div>
+</section>
+<script>(function(){try{var n=Date.now(),e=document.getElementById('holiday20');if(!e)return;var p=/[?&]cyberpreview/.test(location.search);if(!p&&(n<Date.parse('2026-12-04T06:00:00Z')||n>=Date.parse('2027-01-01T06:00:00Z'))){e.remove();return;}e.classList.add('cy-on');var s=document.getElementById('h20-status');if(n>=Date.parse('2026-12-31T06:00:00Z'))s.textContent='Final Day \u00b7 20% Off';else if(n>=Date.parse('2026-12-30T06:00:00Z'))s.textContent='Ends Tomorrow \u00b7 20% Off';}catch(x){}})();</script>
+<!-- HOLIDAY SHOP SALE BLOCK END -->
+
+<!-- FOOTER --><style>
 .bookmark-toggle summary{list-style:none;}
 .bookmark-toggle summary::-webkit-details-marker{display:none;}
 .bookmark-toggle summary::marker{content:"";}
