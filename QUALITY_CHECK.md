@@ -195,6 +195,11 @@ and fall-preview-2026.html:
 - Product photo loads
 - "Treat Yourself →" CTA text and shop-tag label unchanged
 - Price/listing details not stale if referenced in copy (none currently are)
+- As of December 5, 2026: every Etsy link sitewide (shop-level and listing-level,
+  including all 4 product cards and the Holiday Shop Sale card CTAs) now uses
+  the Share & Save tracked-link format (https://cozytvcompanion.etsy.com[/listing/ID])
+  rather than www.etsy.com/shop/... — confirm new links added later also use this
+  format rather than reverting to untracked www.etsy.com links.
 
 ## PART 9 — Editorial accuracy: banned/superlative language
 
@@ -760,6 +765,33 @@ Copyright & Editorial Review (Part 15 summary — include every audit):
 - Editorial copy remains original throughout.
 
 ---
+
+Targeted run: December 5, 2026 (automated/scriptable subset only — broken
+internal link check, broken image/script src check, and a monthly-freshness
+sweep of every "November 2026" reference sitewide; not a full Parts 1-36
+manual pass). Link-tracking: converted all Etsy links sitewide to the
+Share & Save tracked-link format (see Part 8 note above) — 6 pages got the
+Holiday Shop Sale card repositioned higher and/or added, 2 product-card
+links and 41 further links across 19 files were swapped from www.etsy.com
+to the tracked domain. Broken images: found and fixed 7 broken image src
+references on shows/luther.html (3) and shows/downton-abbey.html (4) —
+guessed-at `<slug>-hero.webp` filenames (own heroes and 5 cross-link
+thumbnails) that were never actually uploaded to the repo; fixed by
+reusing each linked show's own real image, or falling back to
+site-default-og-image.webp where no dedicated photo exists, consistent
+with the established pattern on other "no dedicated photo" show pages.
+Freshness: confirmed newsletter-archive.html's "ISSUE_URL_HERE" is a
+template placeholder inside an HTML comment, not a live broken link (false
+positive, no fix needed). Of 25 pages referencing "November 2026," read
+each one individually rather than grep-replacing: 21 were legitimate
+historical facts (streaming-availability "last checked" timestamps,
+"as of [date], no season confirmed" statements, fixed premiere/announcement
+dates) and left unchanged; britbox.html and acorn.html were genuine stale
+"current month" markers and got a full content refresh for December
+(researched and verified against current sources, not just a label swap —
+see git history); streaming.html and shows/inspector-morse.html's generic
+"Updated November 2026" markers were re-verified against current sources
+(confirmed still accurate) and bumped to December.
 
 Last full sitewide run: November 22, 2026, second pass (full re-run of the
 quotation/superlative/link/nav-footer-GA-ID/viewport/BritBox-UK checks, plus a
