@@ -84,6 +84,9 @@ gtag('config', 'G-P1L8CVNKS6');
 
 <link rel="stylesheet" href="/listing-shared.css">
 <style>
+  body{background:#0d1324 url('/awards-2026-bg.webp') no-repeat center top fixed;background-size:cover;}
+  @media (max-width:900px){ body{background-attachment:scroll;} }
+  .awards-content-panel{max-width:1160px;margin:0 auto;background:var(--navy);box-shadow:0 0 60px 40px var(--navy);}
   .fp-hero{position:relative;overflow:hidden;min-height:400px;display:flex;align-items:center;border-bottom:1px solid rgba(201,168,76,0.15);background:#1a2135;}
   .fp-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;}
   .fp-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,20,36,0.55) 0%,rgba(14,20,36,0.75) 55%,rgba(14,20,36,0.92) 100%);}
@@ -288,6 +291,7 @@ document.addEventListener('click', function(e){
   </div>
 </div>
 
+<div class="awards-content-panel">
 <div class="page-body">
 <p style="font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-muted);margin:24px 0 0;">Curated by British TV Hub &middot; Preliminary editorial nominations, not an official award</p>
 <p style="font-family:'Crimson Text',serif;font-size:15.5px;margin:10px 0 0;">See if your picks match ours. Eligibility is based on U.S. premiere or casting-announcement dates across BritBox, Acorn TV, and PBS Masterpiece, including Acorn TV Originals produced internationally.</p>
@@ -649,6 +653,7 @@ document.addEventListener('click', function(e){
 
 <div class="page-body" style="max-width:700px;margin:3rem auto 2rem;text-align:center;">
   <p style="font-family:'Crimson Text',serif;font-style:italic;font-size:14.5px;color:#8a93ad;">These are preliminary editorial nominations chosen by British TV Hub, not an official or industry-recognized award. Want the full year in review? See <a href="/best-of-2026.html" style="color:#c9a96e;">Best of 2026</a>.</p>
+</div>
 </div>
 
 <footer style="background:#0d1830;border-top:1px solid #3d4a60;">
