@@ -171,6 +171,11 @@ gtag('config', 'G-P1L8CVNKS6');
   .boy-locked-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:0 0 24px;text-align:left;}
   .boy-locked-item{background:#1a2135;border:1px solid rgba(201,168,76,0.2);border-radius:8px;padding:14px 16px;font-family:'Raleway',sans-serif;font-size:13px;color:var(--text-muted,#c1cadd);line-height:1.5;}
   .boy-locked-item strong{display:block;color:var(--gold-light);font-family:'Playfair Display',serif;font-size:15px;margin-bottom:4px;}
+  .boy-teaser-label{font-family:'Raleway',sans-serif;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#8a93ad;margin:0 0 10px;text-align:left;}
+  .boy-teaser-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 24px;text-align:left;}
+  .boy-teaser-card{background:#1a2135;border:1px solid rgba(201,168,76,0.2);border-radius:8px;padding:12px 14px;}
+  .boy-teaser-card strong{display:block;font-family:'Playfair Display',serif;font-size:14.5px;color:var(--cream);margin-bottom:3px;line-height:1.3;}
+  .boy-teaser-card span{display:block;font-family:'Raleway',sans-serif;font-size:11px;color:#8a93ad;letter-spacing:0.3px;}
 
 </style>
 
@@ -818,18 +823,24 @@ document.addEventListener('click', function(e){
     <div class="fp-section-banner" style="background:transparent;border:1px solid var(--gold);color:var(--gold);">Subscriber Exclusive</div>
     <h3>Looking Ahead to 2027 &amp; Six Hidden Gem Favourites</h3>
     <p>The full Year in Review guide includes our preview of what's coming in 2027 (All Creatures Great and Small, Line of Duty, Dalgliesh and more), plus six under-the-radar 2026 shows worth adding to your watchlist before next year.</p>
+    <div class="boy-teaser-label">Looking Ahead to 2027</div>
+    <div class="boy-teaser-grid">
+      <div class="boy-teaser-card"><strong>All Creatures Great and Small</strong><span>Season 7</span></div>
+      <div class="boy-teaser-card"><strong>Art Detectives</strong><span>Season 2</span></div>
+      <div class="boy-teaser-card"><strong>Line of Duty</strong><span>Season 7</span></div>
+      <div class="boy-teaser-card"><strong>The Marlow Murder Club</strong><span>Season 4</span></div>
+      <div class="boy-teaser-card"><strong>Dalgliesh</strong><span>Season 4</span></div>
+      <div class="boy-teaser-card"><strong>The Forsytes</strong><span>Season 2</span></div>
+      <div class="boy-teaser-card"><strong>Lynley</strong><span>Season 2 &middot; Jan. 19</span></div>
+      <div class="boy-teaser-card"><strong>Hercule</strong><span>BritBox's young-Poirot drama</span></div>
+      <div class="boy-teaser-card"><strong>The Cadburys</strong><span>New period drama</span></div>
+      <div class="boy-teaser-card"><strong>A Golden Age Mystery</strong><span>Brand-new, title TBA</span></div>
+    </div>
     <div class="boy-locked-list">
-      <div class="boy-locked-item"><strong>Looking Ahead to 2027</strong>All Creatures S7, Art Detectives S2, Line of Duty S7, Marlow Murder Club S4, Dalgliesh S4, The Forsytes S2, Lynley S2 (Jan. 19), BritBox's young-Poirot drama Hercule, period drama The Cadburys, and a brand-new Golden Age mystery.</div>
       <div class="boy-locked-item"><strong>Hidden Gem Favourites</strong>Six shows that flew under the radar in 2026 but are worth catching up on &mdash; a new North East detective drama, a classic reboot, and more.</div>
     </div>
-    <form class="bth-signup" action="https://britishtvhub.us11.list-manage.com/subscribe/post?u=403ae87632e96b44c01b7e780&amp;id=13d91c5701" method="post" target="_blank" onsubmit="if(window.gtag){gtag('event','newsletter_signup',{page_path:location.pathname,placement:'best_of_2026_locked_box'});}">
-      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
-        <input type="email" name="EMAIL" placeholder="your@email.com" required aria-label="Email address" style="padding:12px 16px;font-size:16px;background:#1a2135;border-width:1px;border-style:solid;border-color:#4a5670;color:#e8dfc8;font-family:'Crimson Text',serif;width:100%;max-width:260px;box-sizing:border-box;border-radius:0;">
-        <div aria-hidden="true" style="position:absolute;left:-5000px;"><input type="text" name="b_403ae87632e96b44c01b7e780_13d91c5701" tabindex="-1" value=""></div>
-        <button type="submit" style="background:#c9a96e;border:none;color:#1a2135;padding:12px 24px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:600;cursor:pointer;white-space:nowrap;border-radius:0;">Unlock the Full Guide</button>
-      </div>
-      <div style="font-family:'Raleway',sans-serif;font-size:11.5px;color:#9a9b9d;margin-top:12px;letter-spacing:0.3px;line-height:1.5;">You'll also get Sunday Picks, our weekly email. No spam. Unsubscribe anytime with one click.</div>
-    </form>
+    <a href="https://www.facebook.com/britishtelevisionhub/subscribe/" target="_blank" rel="noopener" onclick="if(window.gtag){gtag('event','facebook_subscribe_click',{page_path:location.pathname,placement:'best_of_2026_locked_box'});}" style="display:inline-block;background:#c9a96e;color:#1a2135;padding:12px 28px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;font-weight:600;border-radius:0;">Unlock the Full Guide &mdash; Subscribe on Facebook &rarr;</a>
+    <div style="font-family:'Raleway',sans-serif;font-size:11.5px;color:#9a9b9d;margin-top:12px;letter-spacing:0.3px;line-height:1.5;">Hosted on Facebook. Members get exclusive posts, a subscriber badge, and a seasonal gift &mdash; including the full Year in Review PDF.</div>
   </div>
 </div>
 
