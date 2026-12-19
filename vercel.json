@@ -52,11 +52,6 @@
       "permanent": true
     },
     {
-      "source": "/shows-like-midsomer-murders-tv.htmlDrop",
-      "destination": "/shows-like-midsomer-murders-tv.html",
-      "permanent": true
-    },
-    {
       "source": "/books.html",
       "destination": "/books",
       "permanent": true
