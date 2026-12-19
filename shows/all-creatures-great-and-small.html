@@ -669,6 +669,25 @@ document.addEventListener('click', function(e){
   <p style="position:absolute;z-index:2;right:12px;bottom:8px;font-family:'Raleway',sans-serif;font-size:10px;letter-spacing:0.5px;color:rgba(240,232,212,0.55);margin:0;">Photo: Masterpiece / PBS</p>
 </div>
 
+<style>
+  .acgs-jump-nav { background: #0d1830; border-top: 1px solid rgba(201,168,76,0.15); border-bottom: 1px solid rgba(201,168,76,0.15); padding: 1rem 1.5rem; }
+  .acgs-jump-nav-inner { max-width: 1100px; margin: 0 auto; display: flex; gap: 0.5rem 0.65rem; flex-wrap: wrap; align-items: center; }
+  .acgs-jump-nav .jump-label { font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim, #b0bcd4); margin-right: 0.25rem; }
+  .acgs-jump-nav a { font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #1a2135; text-decoration: none; padding: 0.55rem 1rem; background: var(--gold); border: 1px solid var(--gold); border-radius: 3px; transition: background 0.2s, transform 0.15s; }
+  .acgs-jump-nav a:hover { background: var(--gold-light); transform: translateY(-1px); }
+  @media (max-width: 640px) { .acgs-jump-nav { padding: 0.85rem 1rem; } .acgs-jump-nav a { font-size: 10px; padding: 0.5rem 0.8rem; } }
+</style>
+<div class="acgs-jump-nav">
+  <div class="acgs-jump-nav-inner">
+    <span class="jump-label">Jump to</span>
+    <a href="#where-to-watch">Where to Watch</a>
+    <a href="#for-you">Is It for You?</a>
+    <a href="#episodes">Best Episodes</a>
+    <a href="#cast">Cast</a>
+    <a href="#faq">FAQ</a>
+  </div>
+</div>
+
 <div class="page-wrap">
 
   <div class="show-tags">
@@ -692,7 +711,42 @@ document.addEventListener('click', function(e){
 
   <hr class="divider">
 
-  <div class="section-header">
+  <div class="section-header" id="where-to-watch">
+    <h2>Where to <em>Watch</em></h2>
+  </div>
+
+  <div class="watch-card">
+    <p class="watch-label">Where to watch in the US</p>
+    <p class="watch-service">PBS Masterpiece</p>
+    <p class="watch-detail">All 6 series &middot; Selected episodes free during local PBS broadcast windows &middot; full library with PBS Passport</p>
+    <a href="https://www.pbs.org/show/all-creatures-great-and-small/" class="watch-btn" target="_blank" rel="noopener">Watch on PBS &rarr;</a>
+    <div class="watch-free"><strong>Also available:</strong> PBS Masterpiece on Prime Video (Amazon channel add-on for Prime members).</div>
+    <p style="font-family:'Raleway',sans-serif;font-size:11px;color:var(--text-dim, #b0bcd4);margin:10px 0 0;font-style:italic;">Streaming availability in the US can change. Check the linked service for the current season and episode selection. Checked November 30, 2026.</p>
+  </div>
+  <div style="background:#363f58;border:1px solid rgba(201,168,76,0.3);border-radius:12px;padding:20px 24px;margin:0 0 32px;">
+    <p style="font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#c9a96e;margin:0 0 10px;">Already Have Prime?</p>
+    <p style="font-family:'Crimson Text',serif;font-size:15px;line-height:1.5;color:#d6d0bf;margin:0 0 14px;">BritBox, Acorn TV and PBS Masterpiece can all be added as Prime Video channels, so every series sits on one watchlist.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;">
+      <a href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="sponsored noopener" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:1.3px;text-transform:uppercase;color:#c9a96e;background:transparent;border:1px solid #c9a96e;border-radius:2px;padding:9px 16px;text-decoration:none;">Add BritBox on Prime Video &rarr;</a>
+      <a href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" target="_blank" rel="sponsored noopener" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:1.3px;text-transform:uppercase;color:#c9a96e;background:transparent;border:1px solid #c9a96e;border-radius:2px;padding:9px 16px;text-decoration:none;">Add Acorn TV on Prime Video &rarr;</a>
+    </div>
+  </div>
+
+
+  <div class="watch-card">
+    <p class="watch-label">Prefer to own it?</p>
+    <p class="watch-service">Buy the DVDs</p>
+    <p class="watch-detail">Individual/complete-series DVDs available &middot; Check current sellers and formats</p>
+    <a href="https://www.amazon.com/s?k=All+Creatures+Great+and+Small+2020+DVD&tag=britishtvhub-20" class="watch-btn" target="_blank" rel="noopener">Shop All Creatures Great and Small DVDs &rarr;</a>
+  </div>
+
+<div class="bookshelf-cta">
+    <p>📚 Love All Creatures Great and Small? Join <a href="https://www.facebook.com/UltimateBritishBookShelf" target="_blank" rel="noopener">The Ultimate British Bookshelf</a> for more James Herriot recommendations &rarr;</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="section-header" id="for-you">
     <h2>Is This Series <em>for You?</em></h2>
   </div>
 
@@ -748,37 +802,6 @@ document.addEventListener('click', function(e){
 
   <hr class="divider">
 
-  <div class="watch-card">
-    <p class="watch-label">Where to watch in the US</p>
-    <p class="watch-service">PBS Masterpiece</p>
-    <p class="watch-detail">All 6 series &middot; Selected episodes free during local PBS broadcast windows &middot; full library with PBS Passport</p>
-    <a href="https://www.pbs.org/show/all-creatures-great-and-small/" class="watch-btn" target="_blank" rel="noopener">Watch on PBS &rarr;</a>
-    <div class="watch-free"><strong>Also available:</strong> PBS Masterpiece on Prime Video (Amazon channel add-on for Prime members).</div>
-    <p style="font-family:'Raleway',sans-serif;font-size:11px;color:var(--text-dim, #b0bcd4);margin:10px 0 0;font-style:italic;">Streaming availability in the US can change. Check the linked service for the current season and episode selection. Checked November 30, 2026.</p>
-  </div>
-  <div style="background:#363f58;border:1px solid rgba(201,168,76,0.3);border-radius:12px;padding:20px 24px;margin:0 0 32px;">
-    <p style="font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#c9a96e;margin:0 0 10px;">Already Have Prime?</p>
-    <p style="font-family:'Crimson Text',serif;font-size:15px;line-height:1.5;color:#d6d0bf;margin:0 0 14px;">BritBox, Acorn TV and PBS Masterpiece can all be added as Prime Video channels, so every series sits on one watchlist.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;">
-      <a href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="sponsored noopener" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:1.3px;text-transform:uppercase;color:#c9a96e;background:transparent;border:1px solid #c9a96e;border-radius:2px;padding:9px 16px;text-decoration:none;">Add BritBox on Prime Video &rarr;</a>
-      <a href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" target="_blank" rel="sponsored noopener" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:1.3px;text-transform:uppercase;color:#c9a96e;background:transparent;border:1px solid #c9a96e;border-radius:2px;padding:9px 16px;text-decoration:none;">Add Acorn TV on Prime Video &rarr;</a>
-    </div>
-  </div>
-
-
-  <div class="watch-card">
-    <p class="watch-label">Prefer to own it?</p>
-    <p class="watch-service">Buy the DVDs</p>
-    <p class="watch-detail">Individual/complete-series DVDs available &middot; Check current sellers and formats</p>
-    <a href="https://www.amazon.com/s?k=All+Creatures+Great+and+Small+2020+DVD&tag=britishtvhub-20" class="watch-btn" target="_blank" rel="noopener">Shop All Creatures Great and Small DVDs &rarr;</a>
-  </div>
-
-<div class="bookshelf-cta">
-    <p>📚 Love All Creatures Great and Small? Join <a href="https://www.facebook.com/UltimateBritishBookShelf" target="_blank" rel="noopener">The Ultimate British Bookshelf</a> for more James Herriot recommendations &rarr;</p>
-  </div>
-
-  <hr class="divider">
-
   <div class="section-header">
     <h2>New Viewer's <em>Guide</em></h2>
   </div>
@@ -801,7 +824,7 @@ document.addEventListener('click', function(e){
 
   <hr class="divider">
 
-  <div class="section-header">
+  <div class="section-header" id="episodes">
     <h2>Best Episodes, <em>Ranked</em></h2>
   </div>
 
@@ -892,7 +915,7 @@ document.addEventListener('click', function(e){
 
   <hr class="divider">
 
-  <div class="section-header">
+  <div class="section-header" id="cast">
     <h2>Main Characters <em>and Cast</em></h2>
   </div>
 
@@ -1181,7 +1204,7 @@ document.addEventListener('click', function(e){
 
   <hr class="divider">
 
-  <div class="section-header">
+  <div class="section-header" id="faq">
     <h2>Frequently Asked <em>Questions</em></h2>
   </div>
 
