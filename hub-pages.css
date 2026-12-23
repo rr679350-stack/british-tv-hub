@@ -211,7 +211,7 @@ section.lib-wrap .sg-grid p.sg-meta{font:600 14px/1.5 'Raleway',sans-serif;color
 .page-hero.lib-hero.sg-art{align-items:center;background:#131926;}
 .lib-hero.sg-art .page-hero-img{height:auto;align-self:center;padding:28px max(32px,calc((100vw - 1240px)/2 + 32px)) 28px 0;background:none;}
 .lib-hero.sg-art .page-hero-img::after{display:none;}
-.lib-hero.sg-art .page-hero-img img{position:static;display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:12px;}
+.lib-hero.sg-art .page-hero-img img{position:static;display:block;width:100%;height:auto;object-fit:contain;border-radius:12px;}
 @media (max-width:760px){.page-hero.lib-hero.sg-art{align-items:stretch;}.lib-hero.sg-art .page-hero-img{padding:16px 18px 14px;align-self:stretch;}}
 .sg-watch{background:#363f58;border:1px solid #c9a96e;border-radius:12px;padding:26px 28px;margin-top:22px;display:flex;gap:28px;align-items:center;justify-content:space-between;}
 section.lib-wrap .sg-watch h3{font:400 28px/1.2 'Playfair Display',serif;color:#f0e8d4;margin:0 0 6px;}
