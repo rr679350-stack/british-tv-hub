@@ -69,137 +69,253 @@ gtag('config', 'G-P1L8CVNKS6');
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="Shopping for a British TV fan? Start here — every British TV Hub gift guide in one place, sorted by budget, season, favourite show, and more.">
 <link rel="canonical" href="https://britishtvhub.com/gift-guide-hub.html">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "Gifts for British TV Fans: All Gift Guides | British TV Hub",
-  "description": "Shopping for a British TV fan? Start here — every British TV Hub gift guide in one place, sorted by what you're looking for.",
-  "url": "https://britishtvhub.com/gift-guide-hub.html",
-  "dateModified": "2026-09-18",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "British TV Hub",
-    "url": "https://britishtvhub.com/"
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Gifts for British TV Fans: All Gift Guides | British TV Hub", "description": "Shopping for a British TV fan? Start here — every British TV Hub gift guide in one place, sorted by what you're looking for.", "url": "https://britishtvhub.com/gift-guide-hub.html", "dateModified": "2026-09-18", "isPartOf": {"@type": "WebSite", "name": "British TV Hub", "url": "https://britishtvhub.com/"}}</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://britishtvhub.com/"}, {"@type": "ListItem", "position": 2, "name": "Cozy Finds", "item": "https://britishtvhub.com/essentials.html"}, {"@type": "ListItem", "position": 3, "name": "Gift Guide Hub", "item": "https://britishtvhub.com/gift-guide-hub.html"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    .show-card { transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; border-radius: 12px; }
+    .show-card:hover { background: #2c3345 !important; transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
+    :root {
+      --bg: #1a2135;
+      --bg-dark: #131926;
+      --bg-card: #363f58;
+      --border: #3d4a60;
+      --gold: #c9a96e;
+      --red: #8b1a2e;
+      --text: #e8dfc8;
+      --text-muted: #c8b99a;
+      --text-dim: #a0aec8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: 'Crimson Text', serif; font-size: 18px; line-height: 1.7; }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { color: #e0c080; }
+
+    /* NAV */
+    nav { background: rgba(35,42,58,0.98); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; padding: 0 32px; position: sticky; top: 0; z-index: 100; backdrop-filter: blur(8px); }
+    .nav-brand { padding: 16px 0; }
+    .nav-title { font-family: 'Playfair Display', serif; font-size: 16px; color: var(--text); }
+    .nav-sub { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; margin-top: 2px; opacity: 0.7; font-style: italic; color: #c1cadd; }
+    .nav-links { display: flex; align-items: center; }
+    .nlink { padding: 20px 11px; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); cursor: pointer; border: none; background: transparent; border-bottom: 2px solid transparent; transition: all 0.2s; white-space: nowrap; font-weight: 500; text-decoration: none; display: inline-block; }
+    .nlink:hover { color: #ffffff; }
+    .nlink.on { color: #ffffff; border-bottom: 2px solid var(--gold); }
+    .nav-guide-btn { background: var(--red) !important; color: #f5e8d0 !important; border: none !important; border-bottom: none !important; margin: 10px 0 10px 6px; padding: 11px 14px !important; font-size: 11px !important; letter-spacing: 1px !important; font-family: 'Raleway', sans-serif !important; text-transform: uppercase !important; white-space: nowrap; cursor: pointer; text-decoration: none; display: inline-block; }
+    .nav-guide-btn:hover { background: #a01f36 !important; color: #fff !important; }
+    .nav-nl-btn { border: 1px solid var(--gold) !important; color: var(--gold) !important; background: #1a2135 !important; margin: 10px 0 10px 4px; padding: 11px 12px !important; font-size: 11px !important; letter-spacing: 1px !important; font-family: 'Raleway', sans-serif !important; text-transform: uppercase !important; white-space: nowrap; text-decoration: none; display: inline-block; }
+    .nav-nl-btn:hover { border-color: #ffffff !important; color: #ffffff !important; background: #2c3a50 !important; }
+
+    /* HERO */
+    .page-hero { background: var(--bg-dark); border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; min-height: 270px; }
+    .page-hero-text { padding: 32px 40px 28px; display: flex; flex-direction: column; justify-content: center; }
+    .page-hero-img { position: relative; overflow: hidden; }
+    .page-hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; animation: heroZoom 24s ease-in-out infinite alternate; transform-origin: 60% 35%; }
+    .page-hero-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to right, var(--bg-dark) 0%, rgba(19,25,38,0.35) 30%, rgba(19,25,38,0.1) 100%); }
+    @keyframes heroZoom { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.1) translate(-1.5%, -1%); } }
+    .hero-eyebrow { font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #c9a96e; margin-bottom: 14px; }
+    .hero-title { font-family: 'Playfair Display', serif; font-size: 40px; font-weight: 400; color: var(--text); margin-bottom: 12px; line-height: 1.15; opacity: 0; transform: translateY(18px); animation: heroFadeUp 0.8s ease forwards 0.15s; }
+    .hero-sub { font-family: 'Crimson Text', serif; font-size: 21px; color: var(--text-muted); max-width: 620px; font-style: italic; line-height: 1.6; opacity: 0; transform: translateY(18px); animation: heroFadeUp 0.8s ease forwards 0.4s; }
+    @keyframes heroFadeUp { to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) {
+      .page-hero-img img { animation: none; }
+      .hero-title, .hero-sub { animation: none; opacity: 1; transform: none; }
+    }
+
+    /* SHOW GRID */
+    .page-wrap { max-width: 1100px; margin: 0 auto; padding: 56px 40px 72px; }
+    .section-label { font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-dim); margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+    .shows-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .show-card { background: var(--bg-card); border: 1px solid var(--border); padding: 22px 24px; transition: border-color 0.2s, background 0.2s; display: block; }
+    .show-card:hover { border-color: var(--gold); background: #2a3248; }
+    .show-card-name { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--text); margin-bottom: 6px; line-height: 1.3; }
+    .show-card-meta { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 10px; }
+    .show-card-where { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); }
+    .platform-btn { display: inline-block; margin-top: 10px; font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); border: 1px solid rgba(201,169,110,0.5); background: transparent; padding: 6px 12px; border-radius: 2px; transition: background 0.2s, color 0.2s; text-decoration: none; }
+    .show-card:hover .platform-btn { background: var(--gold); color: var(--bg-dark); border-color: var(--gold); }
+    .coming-soon { border-style: dashed; opacity: 0.7; cursor: default; }
+    .coming-soon:hover { border-color: var(--border); background: var(--bg-card); }
+    .coming-soon .show-card-name { color: #b0b8cc; }
+    .coming-soon .show-card-where { color: #7a8090; }
+
+    /* NEWSLETTER + ETSY */
+    .cta-strip { background: var(--bg-dark); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 64px 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; max-width: 100%; }
+    .cta-block { max-width: 520px; }
+    .cta-eyebrow { font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #c9a96e; margin-bottom: 14px; }
+    .cta-title { font-family: 'Playfair Display', serif; font-size: 30px; font-weight: 400; color: var(--text); margin-bottom: 10px; line-height: 1.3; }
+    .cta-sub { font-family: 'Crimson Text', serif; font-size: 18px; font-style: italic; color: var(--text-muted); margin-bottom: 24px; line-height: 1.6; }
+    .nl-row { display: flex; gap: 0; }
+    .nl-input { background: #2c3345; border: 1px solid var(--border); color: var(--text); padding: 13px 16px; font-family: 'Crimson Text', serif; font-size: 17px; flex: 1; outline: none; }
+    .nl-input:focus { border-color: var(--gold); }
+    .nl-btn { background: var(--red); border: none; color: #f5e8d0; padding: 13px 22px; font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; white-space: nowrap; }
+    .nl-btn:hover { background: #a01f36; }
+    .nl-note { font-family: 'Raleway', sans-serif; font-size: 11px; color: #6070a0; margin-top: 10px; letter-spacing: 0.5px; }
+    .etsy-box { border: 1px solid var(--border); padding: 28px 30px; background: #1e2433; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+    .etsy-tag { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .etsy-title { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 400; color: var(--text); margin-bottom: 10px; line-height: 1.3; }
+    .etsy-desc { font-family: 'Crimson Text', serif; font-size: 17px; font-style: italic; color: var(--text-muted); line-height: 1.6; margin-bottom: 20px; }
+    .etsy-btn{ display: inline-block; background: var(--gold); color: #1a2135; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; padding: 12px 24px; font-weight: 600; text-decoration: none; text-align: center; }
+    .etsy-btn:hover { background: #e0c080; color: #1a2135; }
+
+    /* FOOTER */
+    footer { background: var(--bg-dark); border-top: 1px solid var(--border); padding: 28px 40px; text-align: center; }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-bottom: 14px; }
+    .footer-links a { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); text-decoration: none; }
+    .footer-links a:hover { color: #e0c080; }
+    .footer-brand { font-family: 'Raleway', sans-serif; font-size: 11px; color: #c1cadd; letter-spacing: 1px; margin-bottom: 10px; }
+    .footer-legal { font-family: 'Raleway', sans-serif; font-size: 15px; color: #b0bcd4; letter-spacing: 0.5px; line-height: 1.6;}
+
+    @media (max-width: 800px) {
+      nav { padding: 0 12px; flex-wrap: wrap; }
+      .nav-links { overflow-x: auto; width: 100%; padding-bottom: 2px; }
+      .nlink { padding: 14px 10px; font-size: 11px; }
+      .nav-guide-btn, .nav-nl-btn { font-size: 11px !important; padding: 8px 12px !important; }
+      .page-hero { grid-template-columns: 1fr; min-height: 0; }
+      .page-hero-text { padding: 24px 20px 18px; }
+      .page-hero-img { height: 140px; }
+      .page-hero-img::after { background: linear-gradient(to bottom, rgba(19,25,38,0.2) 0%, rgba(19,25,38,0.1) 100%); }
+      .hero-title { font-size: 28px; }
+      .hero-sub { font-size: 18px; }
+      .page-wrap { padding: 36px 20px 56px; }
+      .cta-strip { grid-template-columns: 1fr; padding: 40px 20px; gap: 36px; }
+      footer { padding: 24px 20px; }
+    }
+  
+
+  
+
+/* AGGRESSIVE Mobile optimization - SMALLER sizes */
+@media (max-width: 480px) {
+  /* Make logo TINY on mobile */
+  .nav-brand,
+  .nav-brand img {
+    height: 40px !important;
+    width: auto !important;
+    max-width: 100% !important;
+  }
+  
+/* Reduce nav padding and gaps */
+  .site-nav-std {
+    padding: 6px 12px !important;
+    gap: 4px !important;
+  }
+  
+  .nav-links {
+    gap: 4px !important;
+  }
+  
+  /* Smaller nav text */
+  .nlink {
+    font-size: 11px !important;
+    padding: 12px 6px !important;
   }
 }
-</script>
+@media (max-width: 480px) {
+  /* Make logo smaller on mobile */
+  .nav-brand img {
+    height: 50px !important;
+  }
+  
+/* Reduce nav padding */
+  .site-nav-std {
+    padding: 8px 16px !important;
+  }
+}
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<script src="/search-index.js" defer></script>
-<script src="/site-search.js" defer></script>
+@media (max-width: 768px) {
+  /* Tablet: medium logo */
+  .nav-brand img {
+    height: 60px !important;
+  }
+  
+}
+
+
+/* Hide eyebrows on mobile */
+@media (max-width: 768px) {
+  .hero-eyebrow,
+  .page-hero-eyebrow,
+  [class*="eyebrow"] {
+    display: none !important;
+  }
+}
+
+.site-card{border-radius:12px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.site-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,0.3);border-color:#c9a96e;}
+</style>
 <link rel="stylesheet" href="/listing-shared.css">
 
+
+
+
+
+
+
+
+
+
+
+<script src="/search-index.js" defer></script>
+<script src="/site-search.js" defer></script>
+
+
+
+
 <style>
-  :root{
-    --navy: #1a2135;
-    --navy-deep: #0a1520;
-    --gold: #c9a96e;
-    --cream: #f3ede2;
-    --text-muted: #c1cadd;
-    --card: #363f58;
-    --card-border: rgba(201,168,76,0.2);
-  }
-  .agg-body{
-    background:var(--navy-deep);
-    color:var(--cream);
-    font-family:'Crimson Text', serif;
-    line-height:1.6;
-  }
-  .agg-hero{
-    position:relative;
-    min-height:520px;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:flex-end;
-    padding:60px 5% 70px;
-    text-align:center;
-    overflow:hidden;
-    background-image:
-      linear-gradient(180deg, rgba(10,21,32,0.15) 0%, rgba(10,21,32,0.55) 55%, rgba(10,21,32,0.92) 100%),
-      url('/merch-christmas-card.webp');
-    background-size:cover;
-    background-position:center 30%;
-  }
-  .agg-hero-content{ position:relative; z-index:3; max-width:850px; margin:0 auto; }
-  .hgg-snow-field{ position:absolute; inset:0; z-index:2; overflow:hidden; pointer-events:none; }
-  .hgg-snow{
-    position:absolute; top:-20px; border-radius:50%;
-    background:#ffffff; box-shadow:0 0 4px rgba(255,255,255,0.6);
-    animation-name:hgg-snow-fall; animation-timing-function:linear; animation-iteration-count:infinite;
-  }
-  @keyframes hgg-snow-fall{
-    0%{ transform:translate(0, -5%); }
-    25%{ transform:translate(var(--drift), 130px); }
-    50%{ transform:translate(0, 260px); }
-    75%{ transform:translate(calc(var(--drift) * -1), 390px); }
-    100%{ transform:translate(0, 500px); }
-  }
-  @media (prefers-reduced-motion: reduce){ .hgg-snow{ animation:none; display:none; } }
-  .hgg-fade-in{ opacity:0; animation:hgg-fade-up 0.7s ease forwards; }
-  @keyframes hgg-fade-up{ 0%{ opacity:0; transform:translateY(14px); } 100%{ opacity:1; transform:translateY(0); } }
-  @media (prefers-reduced-motion: reduce){ .hgg-fade-in{ animation:none; opacity:1; transform:none; } }
-  .agg-eyebrow{ font-family:'Raleway', sans-serif; font-size:0.78rem; font-weight:600; letter-spacing:2.5px; text-transform:uppercase; color:var(--gold); margin-bottom:18px; }
-  .agg-hero h1{ font-family:'Playfair Display', serif; font-weight:700; font-size:clamp(2.1rem, 4.5vw, 3.4rem); margin:0 0 20px; color:var(--cream); line-height:1.15; }
-  .agg-hero-sub{ font-family:'Crimson Text', serif; font-style:italic; font-size:1.25rem; color:var(--text-muted); max-width:600px; margin:0 auto; }
-  .agg-part{ padding:70px 5%; max-width:1100px; margin:0 auto; }
-  .agg-part-header{ display:flex; align-items:baseline; gap:18px; margin-bottom:36px; border-bottom:1px solid rgba(201,168,76,0.2); padding-bottom:18px; }
-  .agg-part-number{ font-family:'Playfair Display', serif; font-style:italic; font-size:1rem; color:var(--gold); white-space:nowrap; }
-  .agg-part-title{ font-family:'Playfair Display', serif; font-weight:600; font-size:1.8rem; color:var(--cream); margin:0; }
-  .agg-part-intro{ font-size:1.05rem; color:var(--text-muted); max-width:640px; margin:0 0 24px; }
-  .agg-section-photo{ width:100%; max-height:380px; object-fit:cover; border-radius:14px; border:1px solid var(--card-border); box-shadow:0 16px 40px rgba(0,0,0,0.3); margin-bottom:34px; display:block; }
-  .agg-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:22px; }
-  .agg-product-card{ background:var(--card); border:1px solid var(--card-border); border-radius:12px; overflow:hidden; transition:transform 0.2s ease, box-shadow 0.2s ease; }
-  .agg-product-card:hover{ transform:translateY(-4px); box-shadow:0 12px 24px rgba(0,0,0,0.3); }
-  .agg-product-card .agg-thumb{ height:auto; aspect-ratio:4/3; overflow:hidden; border-bottom:1px solid var(--card-border); }
-  .agg-product-card .agg-thumb img{ width:100%; height:100%; object-fit:cover; display:block; }
-  .agg-product-body{ padding:20px 22px 24px; }
-  .agg-product-card.agg-no-thumb .agg-product-body{ padding:22px 24px 26px; }
-  .agg-product-name{ font-family:'Playfair Display', serif; font-size:1.05rem; color:var(--cream); margin:0 0 8px; }
-  .agg-product-desc{ font-size:0.92rem; color:var(--text-muted); line-height:1.55; margin:0 0 16px; }
-  .agg-cta-pill{ display:inline-block; font-family:'Raleway', sans-serif; font-size: 11px; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; color:var(--navy); background:var(--gold); padding: 12px 24px; border-radius:2px; text-decoration:none; }
-  .candle-feature{ grid-column: 1 / -1; background:var(--card); border:1px solid var(--card-border); border-radius:12px; overflow:hidden; display:grid; grid-template-columns: 1.1fr 1fr; transition:transform 0.2s ease, box-shadow 0.2s ease; }
-  .candle-feature:hover{ transform:translateY(-4px); box-shadow:0 12px 24px rgba(0,0,0,0.3); }
-  .candle-feature .candle-photo{ width:100%; height:100%; aspect-ratio: 1537 / 1023; object-fit:cover; display:block; }
-  .candle-feature .agg-product-body{ padding:28px 30px; display:flex; flex-direction:column; justify-content:center; }
-  .candle-feature .agg-product-name{ font-size:1.3rem; }
-  .candle-feature .agg-product-desc{ font-size:0.98rem; }
-  .candle-feature .agg-cta-pill{ align-self:flex-start; }
-  @media (max-width: 640px){ .candle-feature{ grid-template-columns: 1fr; } }
-  .calendar-feature{ grid-column: 1 / -1; background:var(--card); border:1px solid var(--card-border); border-radius:12px; overflow:hidden; display:grid; grid-template-columns: 1.1fr 1fr; transition:transform 0.2s ease, box-shadow 0.2s ease; }
-  .calendar-feature:hover{ transform:translateY(-4px); box-shadow:0 12px 24px rgba(0,0,0,0.3); }
-  .calendar-feature .calendar-photo{ width:100%; height:100%; aspect-ratio: 1254 / 770; object-fit:cover; display:block; }
-  .calendar-feature .calendar-photo-wrap{ position:relative; }
-  .calendar-feature .calendar-badge{ display:inline-block; margin:16px 0 10px 16px; background:var(--gold,#c9a96e); color:#1a2135; font-family:'Raleway',sans-serif; font-size:10px; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; padding:6px 12px; border-radius:2px; }
-  .calendar-header{ grid-column: 1 / -1; display:flex; align-items:baseline; gap:14px; margin-top:32px; margin-bottom:14px; }
-  .calendar-header .calendar-eyebrow{ font-family:'Playfair Display', serif; font-size:1.5rem; font-weight:600; letter-spacing:0; text-transform:none; color:var(--gold); white-space:nowrap; }
-  .calendar-header h3{ font-family:'Playfair Display', serif; font-weight:600; font-size:1.5rem; color:var(--cream); margin:0; }
-  .calendar-feature .agg-product-body{ padding:28px 30px; display:flex; flex-direction:column; justify-content:center; }
-  .calendar-feature .agg-product-name{ font-size:1.3rem; }
-  .calendar-feature .agg-product-desc{ font-size:0.98rem; }
-  .calendar-feature .agg-cta-pill{ align-self:flex-start; }
-  @media (max-width: 640px){ .calendar-feature{ grid-template-columns: 1fr; } }
-  .agg-callout{ max-width:1100px; margin:20px auto 70px; padding:36px 5%; }
-  .agg-callout-box{ background:linear-gradient(135deg, rgba(201,168,76,0.1), rgba(201,168,76,0.03)); border:1px solid var(--card-border); border-radius:14px; padding:36px 40px; display:flex; align-items:center; justify-content:space-between; gap:30px; flex-wrap:wrap; }
-  .agg-callout-text h3{ font-family:'Playfair Display', serif; font-size:1.4rem; color:var(--cream); margin:0 0 8px; }
-  .agg-callout-text p{ color:var(--text-muted); margin:0; font-size:0.98rem; }
-  .agg-disclosure{ text-align:center; padding:0 5% 40px; font-family:'Raleway',sans-serif; font-size:11px; color:var(--text-muted); max-width:700px; margin:0 auto; }
-
-  .hgg-photo-callout{ position:relative; max-width:1100px; margin:20px auto; border-radius:14px; overflow:hidden; min-height:320px; display:flex; align-items:center; border:1px solid var(--card-border); }
-  .hgg-photo-callout img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0; }
-  .hgg-photo-callout::before{ content:''; position:absolute; inset:0; background:linear-gradient(90deg, rgba(10,21,32,0.94) 0%, rgba(10,21,32,0.75) 38%, rgba(10,21,32,0.15) 65%, rgba(10,21,32,0.05) 100%); z-index:1; }
-  .hgg-photo-callout-text{ position:relative; z-index:2; padding:40px 5%; max-width:480px; }
-  .hgg-photo-callout-text h3{ font-family:'Playfair Display', serif; font-size:1.6rem; color:var(--cream); margin:0 0 10px; }
-  .hgg-photo-callout-text p{ color:var(--text-muted); margin:0 0 22px; font-size:1rem; line-height:1.6; }
-  @media (max-width:700px){ .hgg-photo-callout{ min-height:280px; } .hgg-photo-callout-text{ max-width:100%; } }
-
-  .hgg-jumpnav{ display:flex; flex-wrap:wrap; justify-content:center; gap:10px; max-width:1100px; margin:-30px auto 0; padding:0 5% 50px; position:relative; z-index:4; }
-  .hgg-jumpnav a{ font-family:'Raleway',sans-serif; font-size:11.5px; font-weight:600; letter-spacing:0.8px; text-transform:uppercase; color:var(--cream); background:rgba(54,63,88,0.85); border:1px solid var(--card-border); padding:10px 18px; border-radius:22px; text-decoration:none; white-space:nowrap; backdrop-filter:blur(2px); }
-  .hgg-jumpnav a:hover{ border-color:var(--gold); color:var(--gold-light,var(--gold)); }
+.continue-reading{margin:64px auto 56px;max-width:1100px;}
+.cr-heading{font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--text);margin:0 0 10px;}
+.cr-sub{font-family:'Crimson Text',serif;font-style:italic;font-size:15px;color:var(--text-muted);margin:0 0 36px;}
+.cr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;}
+@media (max-width:860px){.cr-grid{grid-template-columns:1fr;}}
+.cr-card{display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid var(--border);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.cr-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 12px 32px rgba(0,0,0,0.3);}
+.cr-body{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;}
+.cr-title{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text);margin:0 0 10px;line-height:1.3;}
+.cr-desc{font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;}
+.cr-link{ display:inline-block; align-self:flex-start; margin-top:auto; font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #1a2135; background: var(--gold); border-radius: 2px; padding: 12px 24px; text-decoration: none; }
 </style>
+<style>
+.genre-chip{font-family:'Raleway',sans-serif;font-size: 11px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;background:#c9a96e;color:#1a2332;padding: 12px 24px;text-decoration:none;border-radius:3px;display:inline-block;border:1px solid #c9a96e;transition:transform .15s ease,background .15s ease;}
+.genre-chip:hover{background:#dab870;transform:translateY(-2px);}
+</style>
+<style>
+.editorial-card{ max-width: 1100px; margin: 0 auto 60px; background: linear-gradient(135deg,#3a4566 0%,#28304e 100%); border: 1px solid #5a6a90; border-radius: 12px; padding: 40px 44px; text-align: left; display: flex; gap: 44px; align-items: center; box-shadow: 0 12px 36px rgba(0,0,0,0.45); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+    .editorial-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.3); }
+.editorial-card-logo{width:92px;height:92px;object-fit:contain;flex-shrink:0;}
+.editorial-card-divider{width:44px;height:2px;background:#c9a96e;margin:10px 0 16px;border:none;}
+.editorial-card-stat{display:flex;align-items:baseline;gap:10px;margin-top:20px;}
+.editorial-card-stat .stat-num{font-family:'Playfair Display',serif;font-size:32px;color:#c9a96e;line-height:1;}
+.editorial-card-stat .stat-label{font-family:'Raleway',sans-serif;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#a8a494;}
+/* Nav link underline on hover + sticky shrink */
+.nlink{position:relative;}
+.nlink::after{content:'';position:absolute;left:11px;right:11px;bottom:8px;height:2px;background:#c9a96e;transform:scaleX(0);transform-origin:left;transition:transform .25s cubic-bezier(.4,0,.2,1);}
+.nlink:hover::after{transform:scaleX(1);}
+.nlink.on::after{transform:scaleX(1);}
+.nav-brand img{transition:height .25s ease, filter .3s ease !important;}
+nav.site-nav-std.nav-scrolled .nav-brand img{height:48px !important;}
+nav.site-nav-std.nav-scrolled .nlink{padding-top:12px !important;padding-bottom:12px !important;}
+nav.site-nav-std{transition:box-shadow .25s ease;}
+nav.site-nav-std.nav-scrolled{box-shadow:0 6px 18px rgba(0,0,0,0.35);}
+@media (prefers-reduced-motion: reduce){
+  .nlink::after{transition:none;}
+  nav.site-nav-std .nav-brand img,nav.site-nav-std .nlink{transition:none;}
+}
+.hero-divider{width:0;height:3px;background:#c9a96e;margin:0 auto 40px;border:none;border-radius:2px;transition:width .8s cubic-bezier(.4,0,.2,1);}
+.hero-divider.hd-visible{width:60px;}
+.editorial-card.ec-hidden{opacity:0;transform:translateY(30px);}
+.editorial-card{transition:opacity .7s ease,transform .7s ease,box-shadow .2s ease,border-color .2s ease;}
+@media (prefers-reduced-motion: reduce){
+  .hero-divider{transition:none;width:60px;}
+  .editorial-card.ec-hidden{opacity:1;transform:none;}
+}
+@media (max-width:600px){
+  .editorial-card{flex-direction:column;align-items:flex-start;padding:30px;gap:20px;}
+  .editorial-card-logo{width:72px;height:72px;}
+}
+</style>
+
 
 <style>
 /* ===== Mobile hamburger menu (overrides older wrap-based mobile nav) ===== */
@@ -330,8 +446,9 @@ gtag('config', 'G-P1L8CVNKS6');
 <link rel="stylesheet" href="/accessibility.css?v=1">
 <script src="/accessibility.js?v=1" defer></script>
 </head>
-<body class="agg-body">
+<body>
 <a class="hub-skip-link" href="#hub-content-start">Skip to content</a>
+    
 
 <nav class="site-nav-std" aria-label="Main navigation">
   <div class="nav-top-row">
@@ -425,148 +542,51 @@ document.addEventListener('click', function(e){
 });
 </script>
 
-<div class="breadcrumb-container">
-  <div class="breadcrumb page-body">
-    <span class="breadcrumb-item"><a href="/">Home</a></span>
-    <span class="breadcrumb-separator">/</span>
-    <span class="breadcrumb-item"><a href="https://britishtvhub.com/essentials.html">Cozy Finds</a></span>
-    <span class="breadcrumb-separator">/</span>
-    <span class="breadcrumb-item active">Gift Guide Hub</span>
+<link rel="stylesheet" href="/hub-pages.css">
+<!-- HERO -->
+<div class="page-hero lib-hero">
+  <div class="page-hero-text">
+    <h1 class="hero-title" id="hub-content-start" tabindex="-1">Gifts for British TV Fans</h1>
+    <p class="hero-sub">Tell the gift finder who you’re shopping for, or go straight to a guide.</p>
+    <div class="ww-jump" role="navigation" aria-label="On this page"><a href="#gift-finder">Find a gift</a><a href="#guides">Gift guides</a><a href="#more">More</a></div>
   </div>
-</div>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://britishtvhub.com/"},
-    {"@type": "ListItem", "position": 2, "name": "Cozy Finds", "item": "https://britishtvhub.com/essentials.html"},
-    {"@type": "ListItem", "position": 3, "name": "Gift Guide Hub", "item": "https://britishtvhub.com/gift-guide-hub.html"}
-  ]
-}
-</script>
-<div class="agg-hero" style="background-image:linear-gradient(180deg, rgba(10,21,32,0.15) 0%, rgba(10,21,32,0.55) 55%, rgba(10,21,32,0.92) 100%), url('/snug-nav-gifts.webp'); min-height:420px;">
-  <div class="hgg-snow-field" aria-hidden="true">
-    <span class="hgg-snow" style="left:62.7%; width:3px; height:3px; animation-duration:14.2s; animation-delay:2.4s; --drift:22px;"></span>
-    <span class="hgg-snow" style="left:66.3%; width:7px; height:7px; animation-duration:9.6s; animation-delay:4.2s; --drift:18px;"></span>
-    <span class="hgg-snow" style="left:22.8%; width:7px; height:7px; animation-duration:13.2s; animation-delay:5.6s; --drift:-34px;"></span>
-    <span class="hgg-snow" style="left:22.9%; width:7px; height:7px; animation-duration:10.9s; animation-delay:8.7s; --drift:-22px;"></span>
-    <span class="hgg-snow" style="left:34.3%; width:4px; height:4px; animation-duration:10.5s; animation-delay:7.6s; --drift:18px;"></span>
-    <span class="hgg-snow" style="left:38.1%; width:5px; height:5px; animation-duration:14.9s; animation-delay:6.0s; --drift:-18px;"></span>
-    <span class="hgg-snow" style="left:52.9%; width:6px; height:6px; animation-duration:9.6s; animation-delay:2.9s; --drift:-34px;"></span>
-    <span class="hgg-snow" style="left:56.8%; width:3px; height:3px; animation-duration:9.3s; animation-delay:2.3s; --drift:26px;"></span>
-    <span class="hgg-snow" style="left:83.3%; width:3px; height:3px; animation-duration:11.7s; animation-delay:4.5s; --drift:26px;"></span>
-    <span class="hgg-snow" style="left:37.2%; width:4px; height:4px; animation-duration:13.7s; animation-delay:7.0s; --drift:18px;"></span>
-    <span class="hgg-snow" style="left:52.7%; width:4px; height:4px; animation-duration:10.1s; animation-delay:3.8s; --drift:34px;"></span>
-    <span class="hgg-snow" style="left:67.0%; width:3px; height:3px; animation-duration:10.6s; animation-delay:0.3s; --drift:-26px;"></span>
-    <span class="hgg-snow" style="left:27.4%; width:4px; height:4px; animation-duration:15.4s; animation-delay:5.7s; --drift:26px;"></span>
-    <span class="hgg-snow" style="left:64.3%; width:6px; height:6px; animation-duration:15.2s; animation-delay:6.4s; --drift:-22px;"></span>
-    <span class="hgg-snow" style="left:15.3%; width:7px; height:7px; animation-duration:12.8s; animation-delay:7.5s; --drift:-30px;"></span>
-    <span class="hgg-snow" style="left:36.4%; width:4px; height:4px; animation-duration:12.6s; animation-delay:0.9s; --drift:18px;"></span>
-    <span class="hgg-snow" style="left:16.5%; width:4px; height:4px; animation-duration:14.5s; animation-delay:4.2s; --drift:-18px;"></span>
-    <span class="hgg-snow" style="left:38.3%; width:6px; height:6px; animation-duration:12.7s; animation-delay:9.7s; --drift:18px;"></span>
-    <span class="hgg-snow" style="left:66.8%; width:7px; height:7px; animation-duration:14.3s; animation-delay:7.7s; --drift:26px;"></span>
-    <span class="hgg-snow" style="left:29.9%; width:4px; height:4px; animation-duration:12.2s; animation-delay:9.5s; --drift:26px;"></span>
-  </div>
-  <div class="agg-hero-content">
-    <div class="agg-eyebrow hgg-fade-in" style="animation-delay:0s;">Cozy Finds</div>
-    <h1 id="hub-content-start" tabindex="-1" class="hgg-fade-in" style="animation-delay:0.12s;">Gifts for <em style="font-style:italic;">British TV Fans</em></h1>
-    <p class="agg-hero-sub hgg-fade-in" style="animation-delay:0.24s;">Shopping for someone (or treating yourself)? Here's where to start &mdash; every British TV Hub gift guide, sorted by what you're looking for.</p>
-  </div>
+  <div class="page-hero-img"><img src="/snug-nav-gifts.webp" alt="A wrapped gift with a navy ribbon beside a soft blanket and candles" fetchpriority="high"></div>
 </div>
 
-<div id="ggh-bf-banner" style="display:none;max-width:1000px;margin:0 auto;padding:0 5%;">
-  <a href="/deal-days.html" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;background:linear-gradient(135deg, rgba(201,168,76,0.16), rgba(201,168,76,0.05));border:1px solid var(--gold);border-radius:12px;padding:16px 22px;text-decoration:none;">
-    <span style="font-family:'Raleway',sans-serif;font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--cream);">Black Friday &amp; Cyber Monday (Nov 27&ndash;30): this week&rsquo;s DVD, book &amp; streaming picks</span>
-    <span style="display:inline-block;font-family:'Raleway',sans-serif;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--navy);background:var(--gold);padding:10px 18px;border-radius:2px;white-space:nowrap;">See the Picks &rarr;</span>
-  </a>
-</div>
-<script>(function(){try{var n=Date.now(),e=document.getElementById('ggh-bf-banner');if(!e)return;if(n<Date.parse('2026-12-02T06:00:00Z')){e.style.display='block';}}catch(x){}})();</script>
-
-<div class="ggh-trust">
-  <span>Secure checkout via Etsy &amp; Amazon</span>
-  <span>Digital downloads delivered instantly</span>
-  <span>Buyer protection on every order</span>
-  <span id="ggh-holiday-note" style="display:none;">Made-to-order items? Shop early &mdash; each listing shows its own delivery estimate at checkout</span>
-</div>
-<script>(function(){try{var n=Date.now(),e=document.getElementById('ggh-holiday-note');if(!e)return;if(n<Date.parse('2026-12-20T06:00:00Z')){e.style.display='flex';}}catch(x){}})();</script>
-<nav class="ggh-jumpnav" aria-label="Jump to a gift section">
-  <a href="#quick-purchases">Quick Purchases</a>
-  <a href="#gifts-under-25">Under $25</a>
-  <a href="#mystery-books">Books</a>
-  <a href="#mystery-dvds">DVDs</a>
-  <a href="#shop-by-retailer">Retailers</a>
-  <a href="#shop-by-theme">By Show</a>
-</nav>
-
-<div id="gift-finder" class="gf">
-  <style>
-  .gf{max-width:1000px;margin:36px auto 12px;padding:0 5%;box-sizing:border-box;}
-  .gf-box{background:#232b40;border:1px solid rgba(201,168,76,0.35);border-top:3px solid var(--gold,#c9a96e);border-radius:12px;padding:28px 28px 22px;}
-  .gf-eyebrow{font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold,#c9a96e);margin:0 0 6px;}
-  .gf h2{font-family:'Playfair Display',serif;font-size:30px;font-weight:400;color:#f0e8d4;margin:0 0 6px;line-height:1.25;}
-  .gf-sub{font-family:'Crimson Text',serif;color:#c8c4b8;margin:0 0 16px;font-size:18px;line-height:1.5;}
-  .gf-q{font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#d8d4c8;margin:16px 0 8px;}
-  .gf-opts{display:flex;flex-wrap:wrap;gap:8px;}
-  .gf-opt{font-family:'Crimson Text',serif;font-size:17px;color:#f0e8d4;background:#2d3650;border:1px solid rgba(201,168,76,0.3);border-radius:999px;padding:8px 16px;cursor:pointer;transition:background .15s,border-color .15s;}
-  .gf-opt:hover{border-color:var(--gold,#c9a96e);}
-  .gf-opt[aria-pressed="true"]{background:var(--gold,#c9a96e);color:#1a2135;border-color:var(--gold,#c9a96e);}
-  .gf-opt:focus-visible{outline:2px solid #f0e8d4;outline-offset:2px;}
-  .gf-showrow{display:none;} .gf-showrow.on{display:block;}
-  .gf-results{margin-top:22px;display:none;} .gf-results.show{display:block;}
-  .gf-rtitle{font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold,#c9a96e);margin:0 0 10px;}
-  .gf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;}
-  .gf-card{background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;}
-  .gf-name{font-family:'Playfair Display',serif;font-size:18px;color:#f0e8d4;margin:0 0 4px;line-height:1.3;}
-  .gf-price{font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:1px;color:var(--gold-light,#dab870);margin:0 0 6px;}
-  .gf-why{font-family:'Crimson Text',serif;color:#c8c4b8;font-size:16px;line-height:1.5;margin:0 0 12px;flex:1;}
-  .gf-buy{align-self:flex-start;font-family:'Raleway',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:#1a2135;background:var(--gold,#c9a96e);padding:9px 14px;border-radius:2px;text-decoration:none;}
-  .gf-from{font-family:'Raleway',sans-serif;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:#c1cadd;margin-top:10px;}
-  .gf-from a{color:var(--gold-light,#dab870);text-decoration:none;}
-  .gf-reset{margin-top:14px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#c1cadd;background:none;border:0;cursor:pointer;padding:4px 0;}
-  </style>
-  <div class="gf-box">
-    <p class="gf-eyebrow">Gift Finder</p>
-    <h2>Find the Perfect Gift for a British TV Fan</h2>
-    <p class="gf-sub">Answer three quick questions and get four picks from the British TV Hub gift guides.</p>
-    <div class="gf-q" id="gfq1">Who are you shopping for?</div>
-    <div class="gf-opts" role="group" aria-labelledby="gfq1" data-q="who">
-      <button type="button" class="gf-opt" data-v="reader" aria-pressed="false">A mystery reader</button>
-      <button type="button" class="gf-opt" data-v="binger" aria-pressed="false">A box-set binger</button>
-      <button type="button" class="gf-opt" data-v="cozy" aria-pressed="false">A cozy-night-in type</button>
-      <button type="button" class="gf-opt" data-v="show" aria-pressed="false">A fan of one show</button>
-    </div>
-    <div class="gf-showrow">
-      <div class="gf-q" id="gfq1b">Which show?</div>
-      <div class="gf-opts" role="group" aria-labelledby="gfq1b" data-q="show">
-        <button type="button" class="gf-opt" data-v="vera" aria-pressed="false">Vera</button>
-        <button type="button" class="gf-opt" data-v="shetland" aria-pressed="false">Shetland</button>
-        <button type="button" class="gf-opt" data-v="midsomer" aria-pressed="false">Midsomer Murders</button>
-        <button type="button" class="gf-opt" data-v="morse" aria-pressed="false">Inspector Morse</button>
-        <button type="button" class="gf-opt" data-v="dip" aria-pressed="false">Death in Paradise</button>
-        <button type="button" class="gf-opt" data-v="lod" aria-pressed="false">Line of Duty</button>
-        <button type="button" class="gf-opt" data-v="grantchester" aria-pressed="false">Grantchester</button>
-        <button type="button" class="gf-opt" data-v="fatherbrown" aria-pressed="false">Father Brown</button>
-        <button type="button" class="gf-opt" data-v="christie" aria-pressed="false">Agatha Christie</button>
-      </div>
-    </div>
-    <div class="gf-q" id="gfq2">What kind of gift?</div>
-    <div class="gf-opts" role="group" aria-labelledby="gfq2" data-q="size">
-      <button type="button" class="gf-opt" data-v="little" aria-pressed="false">A small, thoughtful gift</button>
-      <button type="button" class="gf-opt" data-v="special" aria-pressed="false">Something bigger to unwrap</button>
-    </div>
-    <div class="gf-q" id="gfq3">When are you giving it?</div>
-    <div class="gf-opts" role="group" aria-labelledby="gfq3" data-q="season">
-      <button type="button" class="gf-opt" data-v="autumn" aria-pressed="false">This autumn</button>
-      <button type="button" class="gf-opt" data-v="holiday" aria-pressed="false">For the holidays</button>
-    </div>
-    <div class="gf-results" aria-live="polite">
-      <p class="gf-rtitle">Gift ideas for you</p>
-      <div class="gf-grid"></div>
-      <button type="button" class="gf-reset">Start over</button>
-    </div>
+<section class="lib-wrap" id="gift-finder" aria-labelledby="h12">
+  <h2 id="h12">Find a gift</h2>
+  <p class="lib-lede" style="margin-bottom:0;">Answer three quick questions and get four ideas.</p>  <div class="gf-box">
+    <h3 class="gf-q" id="gfq1">Who are you shopping for?</h3><div class="gf-opts" role="group" aria-labelledby="gfq1" data-q="who"><button type="button" class="gf-opt" data-v="reader" aria-pressed="false">A mystery reader</button><button type="button" class="gf-opt" data-v="binger" aria-pressed="false">A box-set binger</button><button type="button" class="gf-opt" data-v="cozy" aria-pressed="false">Someone who loves a cozy night in</button><button type="button" class="gf-opt" data-v="show" aria-pressed="false">A fan of one show</button></div>
+    <div class="gf-showrow"><h3 class="gf-q" id="gfq1b">Which show?</h3><div class="gf-opts" role="group" aria-labelledby="gfq1b" data-q="show"><button type="button" class="gf-opt" data-v="vera" aria-pressed="false">Vera</button><button type="button" class="gf-opt" data-v="shetland" aria-pressed="false">Shetland</button><button type="button" class="gf-opt" data-v="midsomer" aria-pressed="false">Midsomer Murders</button><button type="button" class="gf-opt" data-v="morse" aria-pressed="false">Inspector Morse</button><button type="button" class="gf-opt" data-v="dip" aria-pressed="false">Death in Paradise</button><button type="button" class="gf-opt" data-v="lod" aria-pressed="false">Line of Duty</button><button type="button" class="gf-opt" data-v="grantchester" aria-pressed="false">Grantchester</button><button type="button" class="gf-opt" data-v="fatherbrown" aria-pressed="false">Father Brown</button><button type="button" class="gf-opt" data-v="christie" aria-pressed="false">Agatha Christie</button></div></div>
+    <h3 class="gf-q" id="gfq2">What kind of gift?</h3><div class="gf-opts" role="group" aria-labelledby="gfq2" data-q="size"><button type="button" class="gf-opt" data-v="little" aria-pressed="false">A small, thoughtful gift</button><button type="button" class="gf-opt" data-v="special" aria-pressed="false">Something bigger to unwrap</button></div>
+    <h3 class="gf-q" id="gfq3">When are you giving it?</h3><div class="gf-opts" role="group" aria-labelledby="gfq3" data-q="season"><button type="button" class="gf-opt" data-v="autumn" aria-pressed="false">Any time of year</button><button type="button" class="gf-opt" data-v="holiday" aria-pressed="false">For the holidays</button></div>
+    <div class="gf-results" aria-live="polite"><h3 class="gf-q">Four gift ideas</h3><div class="gf-grid"></div><button type="button" class="gf-reset">Start over</button></div>
   </div>
-  <script>
+</section>
+
+<section class="lib-wrap" id="guides" aria-labelledby="h13">
+  <h2 id="h13">Gift guides</h2>
+  <div class="lib-moods sn-rooms">
+    <a href="/gifts-under-25.html"><img loading="lazy" src="/shop-notepad.webp" alt=""><span>Gifts Under $25</span></a>
+    <a href="/mystery-books-gifts.html"><img loading="lazy" src="/snug-nav-read.webp" alt=""><span>Mystery Books</span></a>
+    <a href="/mystery-drama-dvds-gifts.html"><img loading="lazy" src="/snug-nav-watch.webp" alt=""><span>Mystery &amp; Drama DVDs</span></a>
+    <a href="/holiday-gift-guide.html"><img loading="lazy" src="/shop-hero-giftbox.webp" alt=""><span>Holiday Gifts</span></a>
+    <a href="/autumn-gift-guide.html"><img loading="lazy" src="/autumn-gift-tea.webp" alt=""><span>Autumn Gifts</span></a>
+    <a href="/essentials-collections.html"><img loading="lazy" src="/snug-nav-collections.webp" alt=""><span>Shop by Theme</span></a>
+  </div>
+</section>
+
+<section class="lib-wrap" id="more" aria-labelledby="h14">
+  <h2 id="h14">More places to look</h2>
+  <div class="ww-line">
+    <div><h3>The British TV Hub shop</h3><p>Mugs, T-shirts, journals and printable games, sold on Etsy.</p></div>
+    <a class="ww-btn" href="/shop.html">Browse the shop</a>
+  </div>  <div class="ww-line">
+    <div><h3>Gift ideas on Amazon</h3><p>Hand-picked lists of books, streaming accessories and cozy things for the house.</p></div>
+    <a class="ww-btn" href="/gift-ideas.html">See the lists</a>
+  </div>  <p class="lib-checked ww-r">British TV Hub is a participant in the Amazon Associates program and earns from qualifying purchases, at no extra cost to you. <a href="/privacy.html#affiliate-disclosure">Full affiliate disclosure</a></p>
+</section>
+<script>
   (function(){
     var A='/autumn-gift-guide.html', H='/holiday-gift-guide.html';
     // [name, price, why, url, guide, who[], size, show[], holidayOnly]
@@ -587,9 +607,10 @@ document.addEventListener('click', function(e){
       ['London Magnetic Bookmark Set','', '48 London-themed bookmarks, enough to share.','https://amzn.to/4gLuB2w',H,['reader'],'little',[]],
       ['Brain Games: Sherlock Holmes Puzzles','', 'Over 100 puzzles inspired by Sherlock Holmes.','https://amzn.to/4pwfYlS',H,['reader','binger'],'little',[]],
       ['Midsomer Murders: The Early Cases Collection','', 'Ten discs of village whodunits.','https://amzn.to/3R6rYxP',H,['binger'],'special',['midsomer']],
+      ['Vera: Sets 1–7 Collection','', 'Brenda Blethyn’s rumpled, relentless DCI Vera Stanhope.','https://amzn.to/4ynKK3H',H,['binger'],'special',['vera']],
       ['Inspector Morse: The Complete Series','', 'Every case in one 17-disc set.','https://amzn.to/4w73jZ2',H,['binger'],'special',['morse']],
       ['Death in Paradise: Series 1–5','', 'All 40 episodes of sun, sand, and impossible murders.','https://amzn.to/3RmDlBC',H,['binger'],'special',['dip']],
-      ['Line of Duty: Series 1–5 Collection','', 'The anti-corruption thriller on DVD.','https://amzn.to/4ymeVca',H,['binger'],'special',['lod']],
+      ['Line of Duty Collection','', 'The anti-corruption thriller on DVD.','https://amzn.to/4ymeVca',H,['binger'],'special',['lod']],
       ['DCI Banks: Seasons 1–3 & Aftermath','', 'Four seasons of Yorkshire crime drama in one set.','https://amzn.to/3RKxfLF',H,['binger'],'special',[]],
       ['McDonald & Dodds: Series 1–4','', 'The complete Bath-set detective series on DVD.','https://amzn.to/4wcnqVX',H,['binger'],'special',[]],
       ['The Agatha Christie Hour: Complete Series','', 'All ten episodes of the classic anthology series.','https://amzn.to/4fpgugT',H,['binger'],'special',['christie']],
@@ -599,7 +620,7 @@ document.addEventListener('click', function(e){
       ['British Royal Tea Set','', 'Six cups that make an ordinary evening a little more special.','https://amzn.to/4bPGUat',A,['cozy'],'special',[]],
       ['Berkshire Faux Fur Throw','', 'Reversible and generously sized, for evenings in front of the TV.','https://amzn.to/4vA38Ew',A,['cozy'],'special',[]],
       ['Chunky Knit Throw','', 'For the long Vera-and-a-blanket evenings ahead.','https://amzn.to/44n66RN',A,['cozy'],'special',['vera']],
-      ['“One More Episode” Soy Candle','$22.99','Made for marathon nights. Light it and let the next episode start itself.','https://cozytvcompanion.etsy.com/listing/4565791612',A,['cozy','binger'],'little',[]],
+      ['Exceptionally Good Taste in British TV T-Shirt','$23.99','For the fan who has it, and knows it. In several colors.','https://cozytvcompanion.etsy.com/listing/4647237706',H,['cozy','binger'],'little',[]],
       ['British TV Tea Lover Mug','$24.99','“The Episode Can Wait. Tea Cannot.” — 11 oz, for tea, coffee or cocoa.','https://cozytvcompanion.etsy.com/listing/4587249295',A,['cozy','binger'],'little',[]],
       ['British TV Lover Pillow','$42.99','A navy throw pillow with the British TV Hub crest in gold, for the armchair where all the watching happens.','https://cozytvcompanion.etsy.com/listing/4619475864',H,['cozy'],'special',[]],
       ['2027 British TV Inspired Wall Calendar','$28.99','Twelve months of evocative British objects, each page its own small original.','https://cozytvcompanion.etsy.com/listing/4565799747',H,['cozy','binger','reader'],'special',[]],
@@ -626,12 +647,11 @@ document.addEventListener('click', function(e){
       grid.innerHTML='';
       sc.forEach(function(o){
         var g=o.g, d=document.createElement('div'); d.className='gf-card';
-        var n=document.createElement('div'); n.className='gf-name'; n.textContent=g[0]; d.appendChild(n);
+        var n=document.createElement('h4'); n.className='gf-name'; n.textContent=g[0]; d.appendChild(n);
         if(g[1]){var p=document.createElement('div'); p.className='gf-price'; p.textContent=g[1]; d.appendChild(p);}
         var w=document.createElement('p'); w.className='gf-why'; w.textContent=g[2]; d.appendChild(w);
-        var b=document.createElement('a'); b.className='gf-buy'; b.href=g[3]; b.target='_blank'; b.rel='nofollow sponsored noopener'; b.textContent='See Details →'; d.appendChild(b);
-        var f=document.createElement('div'); f.className='gf-from'; f.appendChild(document.createTextNode('From the '));
-        var l=document.createElement('a'); l.href=g[4]; l.textContent=(g[4]===A?'Autumn':'Holiday')+' Gift Guide'; f.appendChild(l); d.appendChild(f);
+        var b=document.createElement('a'); b.className='ww-btn'; b.href=g[3]; b.target='_blank'; b.rel='nofollow sponsored noopener'; b.textContent='See the gift'; b.setAttribute('aria-label','See the gift: '+g[0]+' (opens in a new tab)'); d.appendChild(b);
+        
         grid.appendChild(d);
       });
       res.classList.add('show');
@@ -653,486 +673,37 @@ document.addEventListener('click', function(e){
     });
   })();
   </script>
-</div>
-
-<style>
-  .retailer-band{max-width:1100px;margin:0 auto 60px;padding:0 5%;}
-  .new-flag{display:inline-block;background:var(--gold);color:var(--navy);font-family:'Raleway',sans-serif;font-size:10px;font-weight:700;letter-spacing:1px;padding:3px 8px;border-radius:2px;margin-left:8px;vertical-align:middle;}
-  .amz-feature{background:linear-gradient(135deg,#1f2940 0%,#273249 100%);border:1px solid var(--gold);border-radius:14px;padding:36px 36px 28px;margin-bottom:28px;}
-  .amz-feature-top{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;justify-content:space-between;margin-bottom:26px;}
-  .amz-feature-badge{font-family:'Raleway',sans-serif;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;display:block;}
-  .amz-feature h3{font-family:'Playfair Display',serif;font-size:1.6rem;margin:0 0 10px;color:var(--cream);}
-  .amz-feature p{font-size:1rem;color:var(--text-muted);max-width:560px;margin:0;line-height:1.6;}
-  .amz-feature-cta{align-self:center;}
-  .slider-wrap{position:relative;}
-  .slider-track{display:flex;gap:16px;overflow-x:auto;scroll-behavior:smooth;scrollbar-width:none;padding-bottom:4px;}
-  .slider-track::-webkit-scrollbar{display:none;}
-  .slide-card{flex:0 0 190px;background:rgba(255,255,255,0.04);border:1px solid rgba(201,168,76,0.25);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--cream);transition:transform .15s ease;}
-  .slide-card:hover{transform:translateY(-3px);border-color:var(--gold);}
-  .slide-card img{width:100%;height:120px;object-fit:cover;display:block;}
-  .slide-card span{display:block;padding:10px 12px;font-family:'Raleway',sans-serif;font-size:12.5px;font-weight:600;letter-spacing:0.3px;}
-  .slider-btn{position:absolute;top:40%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;background:var(--gold);color:var(--navy);border:none;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:16px;font-weight:700;box-shadow:0 4px 10px rgba(0,0,0,0.35);}
-  .slider-btn.prev{left:-14px;} .slider-btn.next{right:-14px;}
-  @media(max-width:600px){.slider-btn{display:none;}}
-  .etsy-feature{background:var(--card);border:1px solid var(--card-border);border-radius:14px;padding:30px 32px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;}
-  .etsy-feature-text{flex:1;min-width:240px;}
-  .etsy-feature-text h3{font-family:'Playfair Display',serif;font-size:1.4rem;margin:0 0 10px;color:var(--cream);}
-  .etsy-feature-text p{font-size:0.98rem;color:var(--text-muted);margin:0 0 20px;line-height:1.6;max-width:460px;}
-  .etsy-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;flex:1;min-width:280px;max-width:420px;}
-  .etsy-gallery img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;border:1px solid rgba(201,168,76,0.2);}
-  .etsy-gallery img:nth-child(1){grid-column:span 2;grid-row:span 2;aspect-ratio:1/1;}
-  .popular-pick-strip{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:linear-gradient(135deg, rgba(201,168,76,0.12), rgba(201,168,76,0.03));border:1px solid var(--gold);border-radius:12px;padding:20px 26px;max-width:1100px;margin:0 auto 60px;}
-  .popular-pick-strip img{width:64px;height:64px;object-fit:cover;border-radius:8px;flex-shrink:0;border:1px solid rgba(201,168,76,0.3);}
-  .popular-pick-strip .ppt-text{flex:1;min-width:220px;}
-  .popular-pick-strip .ppt-tag{font-family:'Raleway',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:4px;}
-  .popular-pick-strip h4{font-family:'Playfair Display',serif;margin:0 0 4px;font-size:1.1rem;color:var(--cream);}
-  .popular-pick-strip p{margin:0;color:var(--text-muted);font-size:0.92rem;}
-  .faq-item{max-width:900px;margin:0 auto;padding:22px 5%;border-bottom:1px solid rgba(201,168,76,0.15);}
-  .faq-item h4{font-family:'Playfair Display',serif;font-size:1.1rem;margin:0 0 8px;color:var(--cream);}
-  .faq-item p{margin:0;color:var(--text-muted);font-size:1rem;line-height:1.7;}
-  .faq-item a{color:var(--gold);}
-  .qp-scene-band{
-    position:relative;
-    background-image:
-      linear-gradient(rgba(10,21,32,0.35), rgba(10,21,32,0.55)),
-      url('/cotswolds-christmas-village.webp');
-    background-size:cover;
-    background-position:center 30%;
-    padding:64px 0 1px;
-  }
-  .qp-scene-band .retailer-band{ position:relative; z-index:2; }
-  .qp-scene-band .section-tag,
-  .qp-scene-band .section-title,
-  .qp-scene-band .section-sub{
-    position:relative;
-    z-index:2;
-  }
-  .qp-heading-panel{
-    max-width:720px;
-    margin:0 auto 34px;
-    background:rgba(10,21,32,0.72);
-    border:1px solid rgba(201,168,76,0.3);
-    border-radius:14px;
-    padding:28px 32px 24px;
-  }
-  .qp-heading-panel .section-sub{ margin-bottom:0; }
-  .section-tag{text-align:center;font-family:'Raleway',sans-serif;font-size:0.78rem;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin:0 0 10px;}
-  .section-title{text-align:center;font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(1.7rem,3.5vw,2.4rem);color:var(--cream);margin:0 0 14px;}
-  .section-sub{text-align:center;max-width:560px;margin:0 auto 34px;color:var(--text-muted);font-size:0.98rem;}
-  .ggh-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;max-width:1000px;margin:0 auto;padding:18px 5% 0;}
-  .ggh-trust span{font-family:'Raleway',sans-serif;font-size:0.82rem;color:var(--text-muted);display:flex;align-items:center;gap:7px;white-space:nowrap;}
-  .ggh-trust span::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--gold);flex-shrink:0;}
-  .ggh-jumpnav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:1000px;margin:20px auto 0;padding:0 5%;}
-  .ggh-jumpnav a{font-family:'Raleway',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--gold);text-decoration:none;padding:9px 18px;border:1px solid rgba(201,168,76,0.4);border-radius:20px;transition:background .15s ease,color .15s ease;}
-  .ggh-jumpnav a:hover{background:var(--gold);color:var(--navy);}
-  .quick-buy-slide{flex:0 0 200px;background:rgba(255,255,255,0.04);border:1px solid rgba(201,168,76,0.25);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:var(--cream);transition:transform .15s ease,box-shadow .15s ease;min-height:120px;}
-  .quick-buy-slide:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 10px 22px rgba(0,0,0,0.3);}
-  .quick-buy-slide .qb-img{width:100%;height:118px;object-fit:cover;display:block;transition:transform .35s ease;}
-  .quick-buy-slide:hover .qb-img{transform:scale(1.07);}
-  .quick-buy-slide .qb-body{padding:16px 18px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;flex:1;}
-  .quick-buy-slide h4{font-family:'Playfair Display',serif;font-size:0.96rem;margin:0;color:var(--cream);line-height:1.35;}
-  .quick-buy-slide .qb-cta{font-family:'Raleway',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--gold);}
-</style>
-
-<!-- ===================== QUICK PURCHASES: BOOKS & DVDs ===================== -->
-<div class="qp-scene-band" id="quick-purchases">
-<div class="retailer-band">
-  <div class="qp-heading-panel">
-    <div class="section-tag">Quick Purchases</div>
-    <div class="section-title">11 Gifts Under $25, 10 Mystery Books &amp; 10 Mystery/Drama DVDs</div>
-    <div class="section-sub">Ready to buy right now &mdash; no browsing required.</div>
-  </div>
-
-  <div class="amz-feature" id="gifts-under-25">
-    <div class="amz-feature-top">
-      <div>
-        <span class="amz-feature-badge">Easiest Yes</span>
-        <h3>11 Gifts Under $25</h3>
-        <p>Small, real, and ready to order &mdash; every price here is the one on the listing today.</p>
-      </div>
-      <div class="amz-feature-cta">
-        <a href="/gifts-under-25.html" class="agg-cta-pill">See All 11 &rarr;</a>
-      </div>
+<!-- COMMUNITY -->
+<div style="background:#1e2433;border-bottom:1px solid #3d4a60;padding:56px 40px;text-align:center;">
+  <div style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;margin-bottom:12px;">Join The Conversation</div>
+  <h2 style="font-family:'Playfair Display',serif;font-size:32px;font-weight:400;color:#e8dfc8;margin:0 0 10px;">Join the British TV Hub Community</h2>
+  <p style="font-family:'Crimson Text',serif;font-size:19px;font-style:italic;color:#a0aec8;margin:0 0 32px;max-width:560px;margin-left:auto;margin-right:auto;">Thousands of British TV fans trading recommendations, debating favourite episodes, and spotting new premieres together.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;max-width:900px;margin:0 auto;text-align:left;">
+    <div class="site-card" style="background:#363f58;border:1px solid #3d4a60;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;">
+      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:#c9a96e;margin:0 0 6px;line-height:1.3;">British TV Dramas and Mysteries</h3>
+      <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8c0a8;line-height:1.5;margin:0 0 16px;">Classics & New Favourites &mdash; the main page. Thousands of followers.</p>
+      <a href="https://www.facebook.com/britishtelevisionhub" target="_blank" rel="noopener" style="display:block;text-align:center;background:#8b1a2e;color:#f5e8d0;padding:12px 20px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;font-weight:600;margin-top:auto;">Follow the Page &rarr;</a>
     </div>
-    <div class="slider-wrap">
-      <button class="slider-btn prev" aria-label="Previous" onclick="document.getElementById('under25Slider').scrollBy({left:-220,behavior:'smooth'})">&lsaquo;</button>
-      <div class="slider-track" id="under25Slider">
-        <a class="quick-buy-slide" href="https://cozytvcompanion.etsy.com/listing/4563401755" target="_blank" rel="noopener">
-          <img class="qb-img" src="/holiday-card-fellow-fan.webp" alt="Happy Holidays to a Fellow British TV Fan holiday card" loading="lazy">
-          <div class="qb-body">
-            <h4>Happy Holidays to a Fellow British TV Fan Card &mdash; $8.99</h4>
-            <span class="qb-cta">I Want It &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://cozytvcompanion.etsy.com/listing/4589259284" target="_blank" rel="noopener">
-          <img class="qb-img" src="/shop-tea-and-tv-sticker.webp" alt="Tea and TV sticker" loading="lazy">
-          <div class="qb-body">
-            <h4>Tea &amp; TV Sticker &mdash; $9.99</h4>
-            <span class="qb-cta">I Want It &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://cozytvcompanion.etsy.com/listing/4588126055" target="_blank" rel="noopener">
-          <img class="qb-img" src="/shop-one-more-episode-coaster.webp" alt="One More Episode coaster" loading="lazy">
-          <div class="qb-body">
-            <h4>One More Episode Coaster &mdash; $14.99</h4>
-            <span class="qb-cta">I Want It &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://cozytvcompanion.etsy.com/listing/4599171477" target="_blank" rel="noopener">
-          <img class="qb-img" src="/shop-notepad.webp" alt="British TV Lover notepad" loading="lazy">
-          <div class="qb-body">
-            <h4>British TV Lover Notepad &mdash; $16.99</h4>
-            <span class="qb-cta">I Want It &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://cozytvcompanion.etsy.com/listing/4565791612" target="_blank" rel="noopener">
-          <img class="qb-img" src="/shop-candle-one-more-episode.webp" alt="One More Episode candle" loading="lazy">
-          <div class="qb-body">
-            <h4>One More Episode Candle &mdash; $14.99</h4>
-            <span class="qb-cta">I Want It &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://cozytvcompanion.etsy.com/listing/4584482709" target="_blank" rel="noopener">
-          <div class="qb-body">
-            <h4>Village Murder Whodunit &mdash; $6.99</h4>
-            <span class="qb-cta">Get the Download &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://cozytvcompanion.etsy.com/listing/4623218381" target="_blank" rel="noopener">
-          <img class="qb-img" src="/shop-cozy-mystery-club-hat.webp" alt="Cozy Mystery Club hat" loading="lazy">
-          <div class="qb-body">
-            <h4>Cozy Mystery Club Hat &mdash; $22.99</h4>
-            <span style="display:inline-block;align-self:flex-start;background:rgba(201,169,110,0.18);border:1px solid #c9a96e;color:#e8c97a;font-family:'Raleway',sans-serif;font-size:9px;font-weight:700;letter-spacing:0.8px;text-transform:uppercase;padding:3px 8px;border-radius:20px;">Free Shipping</span>
-            <span class="qb-cta">I Want It &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://cozytvcompanion.etsy.com/listing/4587249295" target="_blank" rel="noopener">
-          <img class="qb-img" src="/shop-mug-tea-lover.webp" alt="Tea Lover mug" loading="lazy">
-          <div class="qb-body">
-            <h4>Tea Lover Mug &mdash; $24.99</h4>
-            <span style="display:inline-block;align-self:flex-start;background:rgba(201,169,110,0.18);border:1px solid #c9a96e;color:#e8c97a;font-family:'Raleway',sans-serif;font-size:9px;font-weight:700;letter-spacing:0.8px;text-transform:uppercase;padding:3px 8px;border-radius:20px;">Free Shipping</span>
-            <span class="qb-cta">I Want It &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://cozytvcompanion.etsy.com/listing/4600588131" target="_blank" rel="noopener">
-          <img class="qb-img" src="/shop-christmas-village-mug.webp" alt="British Christmas Village mug" loading="lazy">
-          <div class="qb-body">
-            <h4>British Christmas Village Mug &mdash; $24.99</h4>
-            <span class="qb-cta">I Want It &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://cozytvcompanion.etsy.com/listing/4588445663" target="_blank" rel="noopener">
-          <img class="qb-img" src="/shop-christmas-ornament.webp" alt="British TV Christmas ornament" loading="lazy">
-          <div class="qb-body">
-            <h4>British TV Christmas Ornament &mdash; $24.99</h4>
-            <span class="qb-cta">I Want It &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://cozytvcompanion.etsy.com/listing/4552950826" target="_blank" rel="noopener">
-          <img class="qb-img" src="/shop-british-tv-notes-journal.webp" alt="British TV Notes Hardcover Journal" loading="lazy">
-          <div class="qb-body">
-            <h4>British TV Notes Hardcover Journal &mdash; $24.99</h4>
-            <span style="display:inline-block;align-self:flex-start;background:rgba(201,169,110,0.18);border:1px solid #c9a96e;color:#e8c97a;font-family:'Raleway',sans-serif;font-size:9px;font-weight:700;letter-spacing:0.8px;text-transform:uppercase;padding:3px 8px;border-radius:20px;">Free Shipping</span>
-            <span class="qb-cta">I Want It &rarr;</span>
-          </div>
-        </a>
-      </div>
-      <button class="slider-btn next" aria-label="Next" onclick="document.getElementById('under25Slider').scrollBy({left:220,behavior:'smooth'})">&rsaquo;</button>
+    <div class="site-card" style="background:#363f58;border:1px solid #3d4a60;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;">
+      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:#c9a96e;margin:0 0 6px;line-height:1.3;">The Ultimate British Bookshelf</h3>
+      <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8c0a8;line-height:1.5;margin:0 0 16px;">The novels behind your favourite British dramas, plus hidden gems and new releases.</p>
+      <a href="https://www.facebook.com/UltimateBritishBookShelf" target="_blank" rel="noopener" style="display:block;text-align:center;background:#8b1a2e;color:#f5e8d0;padding:12px 20px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;font-weight:600;margin-top:auto;">Follow the Page &rarr;</a>
     </div>
-  </div>
-
-  <div class="amz-feature" id="mystery-books">
-    <div class="amz-feature-top">
-      <div>
-        <span class="amz-feature-badge">For the Reader</span>
-        <h3>10 Mystery Books That Make Perfect Gifts</h3>
-        <p>The novels behind the shows, plus a few classics every mystery fan should own. Prices move around on these, so each one links straight to the current listing.</p>
-      </div>
-      <div class="amz-feature-cta">
-        <a href="/mystery-books-gifts.html" class="agg-cta-pill">See All 10 &rarr;</a>
-      </div>
-    </div>
-    <div class="slider-wrap">
-      <button class="slider-btn prev" aria-label="Previous" onclick="document.getElementById('booksSlider').scrollBy({left:-220,behavior:'smooth'})">&lsaquo;</button>
-      <div class="slider-track" id="booksSlider">
-        <a class="quick-buy-slide" href="https://www.amazon.com/dp/1984880969?tag=britishtvhub-gift-20" target="_blank" rel="nofollow sponsored noopener">
-          <div class="qb-body">
-            <h4>The Thursday Murder Club by Richard Osman</h4>
-            <span class="qb-cta">Get the Book &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://www.amazon.com/dp/172825051X?tag=britishtvhub-gift-20" target="_blank" rel="nofollow sponsored noopener">
-          <div class="qb-body">
-            <h4>The Marlow Murder Club by Robert Thorogood</h4>
-            <span class="qb-cta">Get the Book &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://amzn.to/4ga3Xhw" target="_blank" rel="nofollow sponsored noopener">
-          <div class="qb-body">
-            <h4>Magpie Murders by Anthony Horowitz</h4>
-            <span class="qb-cta">Get the Book &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://amzn.to/4wZ1jCy" target="_blank" rel="nofollow sponsored noopener">
-          <div class="qb-body">
-            <h4>Miss Marple: The Complete Short Stories</h4>
-            <span class="qb-cta">Get the Book &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://www.amazon.com/dp/1250122740?tag=britishtvhub-gift-20" target="_blank" rel="nofollow sponsored noopener">
-          <img class="qb-img" src="https://covers.openlibrary.org/b/isbn/1250122740-L.jpg" alt="The Crow Trap book cover" loading="lazy">
-          <div class="qb-body">
-            <h4>The Crow Trap by Ann Cleeves</h4>
-            <span class="qb-cta">Get the Book &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://www.amazon.com/dp/0312359675?tag=britishtvhub-gift-20" target="_blank" rel="nofollow sponsored noopener">
-          <div class="qb-body">
-            <h4>Raven Black by Ann Cleeves</h4>
-            <span class="qb-cta">Get the Book &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://www.amazon.com/dp/1631943294?tag=britishtvhub-gift-20" target="_blank" rel="nofollow sponsored noopener">
-          <div class="qb-body">
-            <h4>The Killings at Badger&rsquo;s Drift by Caroline Graham</h4>
-            <span class="qb-cta">Get the Book &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://www.amazon.com/dp/1509875514?tag=britishtvhub-gift-20" target="_blank" rel="nofollow sponsored noopener">
-          <div class="qb-body">
-            <h4>Last Bus to Woodstock by Colin Dexter</h4>
-            <span class="qb-cta">Get the Book &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://amzn.to/4xAshAh" target="_blank" rel="nofollow sponsored noopener">
-          <div class="qb-body">
-            <h4>Sidney Chambers and the Shadow of Death by James Runcie</h4>
-            <span class="qb-cta">Get the Book &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://amzn.to/4wMntbm" target="_blank" rel="nofollow sponsored noopener">
-          <img class="qb-img" src="https://covers.openlibrary.org/b/isbn/0062073567-L.jpg" alt="The Murder of Roger Ackroyd book cover" loading="lazy">
-          <div class="qb-body">
-            <h4>The Murder of Roger Ackroyd by Agatha Christie</h4>
-            <span class="qb-cta">Get the Book &rarr;</span>
-          </div>
-        </a>
-      </div>
-      <button class="slider-btn next" aria-label="Next" onclick="document.getElementById('booksSlider').scrollBy({left:220,behavior:'smooth'})">&rsaquo;</button>
-    </div>
-  </div>
-
-  <div class="amz-feature" id="mystery-dvds" style="margin-bottom:0;">
-    <div class="amz-feature-top">
-      <div>
-        <span class="amz-feature-badge">For the Binger</span>
-        <h3>10 Mystery &amp; Drama DVDs That Make Perfect Gifts</h3>
-        <p>Complete-series box sets for the fan who'd rather own it than wait for it to show up on a streaming service. Prices move around on these too, so each link goes straight to the current listing.</p>
-      </div>
-      <div class="amz-feature-cta">
-        <a href="/mystery-drama-dvds-gifts.html" class="agg-cta-pill">See All 10 &rarr;</a>
-      </div>
-    </div>
-    <div class="slider-wrap">
-      <button class="slider-btn prev" aria-label="Previous" onclick="document.getElementById('dvdsSlider').scrollBy({left:-220,behavior:'smooth'})">&lsaquo;</button>
-      <div class="slider-track" id="dvdsSlider">
-        <a class="quick-buy-slide" href="https://amzn.to/4yTapC7" target="_blank" rel="nofollow sponsored noopener">
-          <div class="qb-body">
-            <h4>Prime Suspect: The Complete Series</h4>
-            <span class="qb-cta">Buy the Series &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://amzn.to/4ynKK3H" target="_blank" rel="nofollow sponsored noopener">
-          <img class="qb-img" src="/vera-beginners-guide-hero.webp" alt="Vera" loading="lazy">
-          <div class="qb-body">
-            <h4>Vera: Sets 1&ndash;7 Collection</h4>
-            <span class="qb-cta">See Today&rsquo;s Price &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://amzn.to/4ymeVca" target="_blank" rel="nofollow sponsored noopener">
-          <img class="qb-img" src="/shows-like-line-of-duty-hero.webp" alt="Line of Duty" loading="lazy">
-          <div class="qb-body">
-            <h4>Line of Duty: Series 1&ndash;5 Collection</h4>
-            <span class="qb-cta">Buy the Series &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://amzn.to/3R6rYxP" target="_blank" rel="nofollow sponsored noopener">
-          <img class="qb-img" src="/shows-like-midsomer-murders-hero.webp" alt="Midsomer Murders" loading="lazy">
-          <div class="qb-body">
-            <h4>Midsomer Murders: The Early Cases Collection</h4>
-            <span class="qb-cta">Buy the Series &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://amzn.to/4w73jZ2" target="_blank" rel="nofollow sponsored noopener">
-          <img class="qb-img" src="/inspector-morse-hero.webp" alt="Inspector Morse" loading="lazy">
-          <div class="qb-body">
-            <h4>Inspector Morse: The Complete Series</h4>
-            <span class="qb-cta">Buy the Series &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://amzn.to/3RmDlBC" target="_blank" rel="nofollow sponsored noopener">
-          <img class="qb-img" src="/shows-like-death-in-paradise-hero.webp" alt="Death in Paradise" loading="lazy">
-          <div class="qb-body">
-            <h4>Death in Paradise: Series 1&ndash;5</h4>
-            <span class="qb-cta">Buy the Series &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://amzn.to/3RKxfLF" target="_blank" rel="nofollow sponsored noopener">
-          <div class="qb-body">
-            <h4>DCI Banks: Seasons 1&ndash;3 &amp; Aftermath</h4>
-            <span class="qb-cta">Buy the Series &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://amzn.to/4wcnqVX" target="_blank" rel="nofollow sponsored noopener">
-          <div class="qb-body">
-            <h4>McDonald &amp; Dodds: Series 1&ndash;4</h4>
-            <span class="qb-cta">Buy the Series &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://amzn.to/4fpgugT" target="_blank" rel="nofollow sponsored noopener">
-          <img class="qb-img" src="/agatha-christie-hero.webp" alt="Agatha Christie" loading="lazy">
-          <div class="qb-body">
-            <h4>The Agatha Christie Hour: Complete Series</h4>
-            <span class="qb-cta">Buy the Series &rarr;</span>
-          </div>
-        </a>
-        <a class="quick-buy-slide" href="https://amzn.to/4fJMjlP" target="_blank" rel="nofollow sponsored noopener">
-          <div class="qb-body">
-            <h4>Forsyte Saga: The Complete Series</h4>
-            <span class="qb-cta">Buy the Series &rarr;</span>
-          </div>
-        </a>
-      </div>
-      <button class="slider-btn next" aria-label="Next" onclick="document.getElementById('dvdsSlider').scrollBy({left:220,behavior:'smooth'})">&rsaquo;</button>
-    </div>
-  </div>
-</div>
-</div>
-
-<!-- ===================== SHOP BY RETAILER ===================== -->
-<div class="retailer-band" id="shop-by-retailer">
-  <div class="section-tag">Shop Directly</div>
-  <div class="section-title">Shop by Retailer</div>
-  <div class="section-sub">Prefer to browse by store? Start with the full marketplace, or the hand-made Etsy shop.</div>
-
-  <div class="amz-feature">
-    <div class="amz-feature-top">
-      <div>
-        <span class="amz-feature-badge">The Full Marketplace</span>
-        <h3>Shop the Amazon Marketplace</h3>
-        <p>Books, streaming accessories, cozy home d&eacute;cor, kitchen finds, and puzzles &mdash; every hand-picked British TV Hub recommendation, organized by mood so the right gift is a click or two away.</p>
-      </div>
-      <div class="amz-feature-cta">
-        <a href="/gift-ideas.html" class="agg-cta-pill">Browse Everything &rarr;</a>
-      </div>
-    </div>
-    <div class="slider-wrap">
-      <button class="slider-btn prev" aria-label="Previous" onclick="document.getElementById('amzSlider').scrollBy({left:-220,behavior:'smooth'})">&lsaquo;</button>
-      <div class="slider-track" id="amzSlider">
-        <a class="slide-card" href="https://www.amazon.com/shop/influencer-cffc6cc5/photo/amzn1.shoppablemedia.v1.52bf6acb-42b0-4dbf-a051-73e3adee51df?ref_=aip_sf_photo_spv_ons_mixed_d" target="_blank" rel="sponsored nofollow noopener">
-        <img src="/books-hero.webp" alt="" loading="lazy"><span>Books &amp; Adaptations</span></a>
-        <a class="slide-card" href="https://www.amazon.com/shop/influencer-cffc6cc5/photo/amzn1.shoppablemedia.v1.3178fafb-a207-440a-bd74-841cd3c31345?ref_=aip_sf_photo_spv_ons_mixed_d" target="_blank" rel="sponsored nofollow noopener">
-        <img src="/snug-nav-cozy.webp" alt="" loading="lazy"><span>Cozy Watch</span></a>
-        <a class="slide-card" href="https://www.amazon.com/shop/influencer-cffc6cc5?ccs_id=190fd8a7-32bb-4c32-8134-4454db668675&isPublicView=true" target="_blank" rel="sponsored nofollow noopener">
-        <img src="/streaming-hero.webp" alt="" loading="lazy"><span>Streaming Essentials</span></a>
-        <a class="slide-card" href="https://www.amazon.com/shop/influencer-cffc6cc5/photo/amzn1.shoppablemedia.v1.3da9ba93-7fdc-4a83-9e63-e447e77df5a4?ref_=aip_sf_photo_spv_ons_mixed_d" target="_blank" rel="sponsored nofollow noopener">
-        <img src="/snug-nav-watch.webp" alt="" loading="lazy"><span>Comfort Viewing</span></a>
-        <a class="slide-card" href="https://www.amazon.com/shop/influencer-cffc6cc5/photo/amzn1.shoppablemedia.v1.066763a7-9583-448e-9f33-86ad41977564?ref_=aip_sf_photo_spv_ons_mixed_d" target="_blank" rel="sponsored nofollow noopener">
-        <img src="/case-file-hero.webp" alt="" loading="lazy"><span>Crime &amp; Mystery</span></a>
-        <a class="slide-card" href="https://www.amazon.com/shop/influencer-cffc6cc5/photo/amzn1.shoppablemedia.v1.13253675-ea03-4f05-b78b-d5b0d1094edc?ref_=aip_sf_photo_spv_ons_mixed_d" target="_blank" rel="sponsored nofollow noopener">
-        <img src="/snug-nav-gifts.webp" alt="" loading="lazy"><span>Perfect Gifts</span></a>
-      </div>
-      <button class="slider-btn next" aria-label="Next" onclick="document.getElementById('amzSlider').scrollBy({left:220,behavior:'smooth'})">&rsaquo;</button>
-    </div>
-  </div>
-
-  <div class="amz-feature" style="margin-bottom:0;">
-    <div class="amz-feature-top">
-      <div>
-        <span class="amz-feature-badge">On Etsy</span>
-        <h3>The CozyTVCompanion Shop</h3>
-        <p>Mugs, a candle, a journal, a calendar, and small keepsakes in the navy-and-gold British TV Hub design &mdash; hand-finished and made to order.</p>
-      </div>
-      <div class="amz-feature-cta">
-        <a href="https://cozytvcompanion.etsy.com" target="_blank" rel="noopener" class="agg-cta-pill">Visit the Shop &rarr;</a>
-      </div>
-    </div>
-    <div class="slider-wrap">
-      <button class="slider-btn prev" aria-label="Previous" onclick="document.getElementById('etsySlider').scrollBy({left:-220,behavior:'smooth'})">&lsaquo;</button>
-      <div class="slider-track" id="etsySlider">
-        <a class="slide-card" href="https://cozytvcompanion.etsy.com/listing/4619475864" target="_blank" rel="noopener">
-        <img src="/shop-pillow.webp" alt="British TV Lover Pillow" loading="lazy"><span>British TV Lover Pillow &mdash; $42.99</span></a>
-        <a class="slide-card" href="https://cozytvcompanion.etsy.com/listing/4587249295" target="_blank" rel="noopener">
-        <img src="/shop-mug-tea-lover.webp" alt="British TV Tea Lover Mug" loading="lazy"><span>Tea Lover Mug &mdash; $24.99</span></a>
-        <a class="slide-card" href="https://cozytvcompanion.etsy.com/listing/4600588131" target="_blank" rel="noopener">
-        <img src="/shop-christmas-village-mug.webp" alt="British Christmas Village Mug" loading="lazy"><span>Christmas Village Mug &mdash; $24.99</span></a>
-        <a class="slide-card" href="https://cozytvcompanion.etsy.com/listing/4565791612" target="_blank" rel="noopener">
-        <img src="/shop-candle-one-more-episode.webp" alt="One More Episode soy candle" loading="lazy"><span>One More Episode Candle &mdash; $14.99</span></a>
-        <a class="slide-card" href="https://cozytvcompanion.etsy.com/listing/4588445663" target="_blank" rel="noopener">
-        <img src="/shop-christmas-ornament.webp" alt="British TV Christmas Ornament" loading="lazy"><span>Christmas Ornament &mdash; $24.99</span></a>
-        <a class="slide-card" href="https://cozytvcompanion.etsy.com/listing/4552950826" target="_blank" rel="noopener">
-        <img src="/shop-british-tv-notes-journal.webp" alt="British TV Notes Hardcover Journal" loading="lazy"><span>Notes Journal &mdash; $24.99</span></a>
-        <a class="slide-card" href="https://cozytvcompanion.etsy.com/listing/4565799747" target="_blank" rel="noopener">
-        <img src="/calendar-cover.webp" alt="2027 British TV Inspired Wall Calendar" loading="lazy"><span>2027 Wall Calendar &mdash; $28.99</span></a>
-        <a class="slide-card" href="https://cozytvcompanion.etsy.com/listing/4588126055" target="_blank" rel="noopener">
-        <img src="/shop-one-more-episode-coaster.webp" alt="One More Episode coaster" loading="lazy"><span>Coaster &mdash; $14.99</span></a>
-        <a class="slide-card" href="https://cozytvcompanion.etsy.com/listing/4599171477" target="_blank" rel="noopener">
-        <img src="/shop-notepad.webp" alt="British TV Lover notepad" loading="lazy"><span>Notepad &mdash; $16.99</span></a>
-        <a class="slide-card" href="https://cozytvcompanion.etsy.com/listing/4589259284" target="_blank" rel="noopener">
-        <img src="/shop-tea-and-tv-sticker.webp" alt="Tea and TV vinyl sticker" loading="lazy"><span>Tea &amp; TV Sticker &mdash; $9.99</span></a>
-      </div>
-      <button class="slider-btn next" aria-label="Next" onclick="document.getElementById('etsySlider').scrollBy({left:220,behavior:'smooth'})">&rsaquo;</button>
+    <div class="site-card" style="background:#363f58;border:1px solid #c9a96e;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;">
+      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:#c9a96e;margin:0 0 6px;line-height:1.3;">Monthly British TV Viewer Guide</h3>
+      <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8c0a8;line-height:1.5;margin:0 0 16px;">New premieres, returning favourites, streaming updates and picks worth watching, delivered monthly.</p>
+      <a href="https://www.facebook.com/britishtelevisionhub/subscribe/" target="_blank" rel="noopener" style="display:block;text-align:center;background:#c9a96e;color:#1a2135;padding:12px 24px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;font-weight:600;margin-top:auto;">Subscribe on Facebook &rarr;</a>
+      <p style="margin:10px 0 0;font-family:'Raleway',sans-serif;font-size:14px;color:#c8c0a8;">Hosted on Facebook. Tap above to join in seconds.</p>
     </div>
   </div>
 </div>
 
-<!-- ===================== SHOP BY THEME CALLOUT ===================== -->
-<div class="agg-callout" id="shop-by-theme">
-  <div class="agg-callout-box">
-    <div class="agg-callout-text">
-      <h3>Shopping for the fan of one particular show?</h3>
-      <p>Shop by Theme has curated picks for Vera, Inspector Morse, British Period Drama, and more.</p>
-    </div>
-    <a href="/essentials-collections.html" class="agg-cta-pill">Shop by Theme &rarr;</a>
-  </div>
-</div>
+<div style="background:#1a2135;border-bottom:1px solid #3d4a60;padding:56px 40px;">
+  <div style="max-width:860px;margin:0 auto;">
+    <div style="text-align:center;font-family:'Playfair Display',serif;font-size:28px;font-weight:400;color:#f0e8d4;margin:0 0 12px;">Stay Connected</div>
 
-
-<!-- Popular pick nudge -->
-<div class="popular-pick-strip">
-  <img src="/shop-british-tv-notes-journal.webp" alt="British TV Notes Hardcover Journal" loading="lazy">
-  <div class="ppt-text">
-    <span class="ppt-tag">Popular Pick on Etsy</span>
-    <h4>Still deciding? This is the one people keep buying.</h4>
-    <p>British TV Notes Hardcover Journal &mdash; $24.99, a mysteries &amp; dramas watchlist notebook.</p>
-  </div>
-  <a class="agg-cta-pill" href="https://cozytvcompanion.etsy.com/listing/4552950826" target="_blank" rel="noopener">I Want It &rarr;</a>
-</div>
-
-<div class="hub-card"><div style="max-width:900px;margin:0 auto 20px;padding:0 5%;">
-  <div style="position:relative;padding-top:1.5rem;margin-bottom:1.5rem;">
-    <div style="width:48px;height:3px;background:var(--gold);margin-bottom:1.25rem;"></div>
-    <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.7rem,3.5vw,2.4rem);font-weight:700;color:var(--cream);line-height:1.2;">What Readers <em style="font-style:italic;color:var(--gold);">Ask Most</em></h2>
-  </div>
-  <div style="padding:22px 0;border-bottom:1px solid rgba(201,168,76,0.15);">
-    <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:var(--cream);margin:0 0 8px;">Which gift guide should I actually use?</h3>
-    <p style="font-size:16px;color:var(--text-muted);line-height:1.7;margin:0;">Scroll the Quick Purchases sliders above for 10 gifts under $25, 10 mystery books, and 10 mystery &amp; drama DVDs, all ready to buy now. Want the full lists instead? See <a href="/gifts-under-25.html" style="color:var(--gold);">Gifts Under $25</a>, <a href="/mystery-books-gifts.html" style="color:var(--gold);">Mystery Books</a>, or <a href="/mystery-drama-dvds-gifts.html" style="color:var(--gold);">Mystery &amp; Drama DVDs</a>. Shopping for one specific show's biggest fan? Head to <a href="/essentials-collections.html" style="color:var(--gold);">Shop by Theme</a>.</p>
-  </div>
-  <div style="padding:22px 0;border-bottom:1px solid rgba(201,168,76,0.15);">
-    <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:var(--cream);margin:0 0 8px;">Is there anything handmade I can gift?</h3>
-    <p style="font-size:16px;color:var(--text-muted);line-height:1.7;margin:0;">Yes &mdash; the <a href="https://cozytvcompanion.etsy.com" target="_blank" rel="noopener" style="color:var(--gold);">CozyTVCompanion Etsy shop</a> carries a mug, a candle, a journal, and a wall calendar in the signature navy-and-gold design, made to order.</p>
-  </div>
-  <div style="padding:22px 0;">
-    <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:var(--cream);margin:0 0 8px;">Where can I find everything in one place?</h3>
-    <p style="font-size:16px;color:var(--text-muted);line-height:1.7;margin:0;">The <a href="/gift-ideas.html" style="color:var(--gold);">full marketplace</a> gathers every recommendation &mdash; books, streaming accessories, cozy home items, and more &mdash; in one storefront.</p>
-  </div>
-</div></div>
-
-
-<p class="agg-disclosure">British TV Hub is a participant in the Amazon Associates program and earns from qualifying purchases. Some links on this page are affiliate links to Amazon and Etsy; this never affects the recommendations &mdash; these are genuine editorial picks.</p>
-
-<!-- Sunday Picks signup (Mailchimp) -->
-<div id="nl-anchor" style="background:#1a2135;border-top:1px solid #3d4a60;padding:52px 20px;">
+    <!-- Sunday Picks signup (Mailchimp) -->
+    <div id="nl-anchor" style="padding-bottom:32px;">
   <style>.nl-card{max-width:860px;margin:0 auto;box-sizing:border-box;background:linear-gradient(135deg,#273249 0%,#1f2940 100%);border:1px solid #c9a96e;border-radius:12px;padding:30px 32px;display:flex;flex-wrap:wrap;gap:22px 32px;align-items:center;justify-content:space-between;text-align:left;}@media(max-width:600px){.nl-card{padding:24px 20px;}.nl-card h2{font-size:22px!important;}}</style>
 <div class="nl-card">
     <div style="flex:1 1 300px;min-width:0;">
@@ -1152,6 +723,11 @@ document.addEventListener('click', function(e){
   </div>
 </div>
 
+
+
+  </div>
+</div>
+
 </div><!-- hub main landmark -->
 <footer style="background:#0d1830;border-top:1px solid #3d4a60;">
   <div style="text-align:center;padding:20px 20px 18px;font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;font-weight:700;border-bottom:1px solid rgba(201,169,110,0.25);">
@@ -1159,7 +735,7 @@ document.addEventListener('click', function(e){
     <span style="display:block;margin:10px auto 0;width:7px;height:7px;background:#c9a96e;transform:rotate(45deg);"></span>
   </div>
 
-  <style>.breadcrumb{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:'Raleway',sans-serif;font-size:14px !important;letter-spacing:0.6px;}.breadcrumb-item{display:flex;align-items:center;gap:8px;}.breadcrumb-item a{color:#e3c890 !important;font-weight:600 !important;text-decoration:none;}.breadcrumb-item a:hover{color:#f3ede2 !important;text-decoration:underline;}.breadcrumb-item.active{color:#f3ede2 !important;font-weight:600;}.breadcrumb-separator{color:rgba(201,168,76,0.7) !important;}.breadcrumb > a{color:#e3c890 !important;font-weight:600 !important;text-decoration:none;}.breadcrumb > a:hover{color:#f3ede2 !important;text-decoration:underline;}.breadcrumb > span:not([class]){color:rgba(201,168,76,0.7) !important;}@media (max-width:768px){.breadcrumb{font-size:13px !important;}}@media (max-width:760px){.site-footer-grid{grid-template-columns:1fr 1fr !important;padding:30px 20px !important;}}@media (max-width:460px){.site-footer-grid{grid-template-columns:1fr !important;}}@media (max-width:700px){img[style*="width:100%;height:130px"]{height:auto !important;aspect-ratio:16/10;}}</style>
+  <style>@media (max-width:760px){.site-footer-grid{grid-template-columns:1fr 1fr !important;padding:30px 20px !important;}}@media (max-width:460px){.site-footer-grid{grid-template-columns:1fr !important;}}@media (max-width:700px){img[style*="width:100%;height:130px"]{height:auto !important;aspect-ratio:16/10;}}</style>
   <div class="site-footer-grid" style="display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:26px;max-width:1100px;margin:0 auto;padding:36px 32px;text-align:left;">
     <div>
       <style>.tm-wrap{position:relative;display:inline-flex;align-items:center;justify-content:center;width:72px;height:72px;margin:24px 0 12px;border-radius:50%;background:radial-gradient(circle at 50% 38%,#fbf6ec,#e9dfc9 75%);border:2px solid #c9a96e;box-shadow:0 0 0 4px rgba(201,169,110,0.15),0 6px 18px rgba(0,0,0,0.35);}.tm-wrap img{width:50px !important;height:auto !important;margin-top:4px;}.tm-steam{position:absolute;left:29px;top:-6px;width:14px;height:24px;pointer-events:none;}.tm-steam i{position:absolute;bottom:0;width:7px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 24'%3E%3Cpath d='M5 23c-3-4 3-7 0-11s3-7 0-11' fill='none' stroke='%23c9a96e' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;opacity:0;animation:tm-rise 3.6s ease-in-out infinite;}.tm-steam i:nth-child(2){left:7px;animation-delay:1.8s;}@keyframes tm-rise{0%{transform:translateY(4px) scaleX(1);opacity:0;}25%{opacity:1;}60%{transform:translateY(-6px) scaleX(-1);opacity:.5;}100%{transform:translateY(-14px) scaleX(1);opacity:0;}}@media (prefers-reduced-motion: reduce){.tm-steam{display:none;}}</style><span class="tm-wrap"><img loading="lazy" src="/footer-teacup-mark.png" alt="British TV Hub" width="34" height="31" style="display:block;"><span class="tm-steam" aria-hidden="true"><i></i><i></i></span></span>
@@ -1215,13 +791,10 @@ document.addEventListener('click', function(e){
   </div>
 </footer>
 
-
 <script>
-(function() {
-  var year = new Date().getFullYear();
-  document.querySelectorAll('.js-year').forEach(function(el) { el.textContent = year; });
-})();
+  document.querySelectorAll('.js-year').forEach(el => el.textContent = new Date().getFullYear());
 </script>
+
 <button id="backToTop" onclick="scrollToTop()" title="Back to top" style="display:none;position:fixed;bottom:30px;right:30px;width:48px;height:48px;background:#c9a96e;color:#1a2135;border:none;border-radius:50%;font-size:24px;cursor:pointer;z-index:99;transition:all 0.3s ease;box-shadow:0 4px 12px rgba(0,0,0,0.2);" onmouseover="this.style.background='#d4b47a';this.style.transform='scale(1.1)';this.style.boxShadow='0 6px 16px rgba(201,168,76,0.3)'" onmouseout="this.style.background='#c9a96e';this.style.transform='scale(1)';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.2)'">↑</button>
 
 <script>
@@ -1289,5 +862,56 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 });
 </script>
+
+<script>
+// Sticky nav shrink on scroll
+(function(){
+  var nav = document.querySelector('nav.site-nav-std');
+  if (!nav) return;
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 80) nav.classList.add('nav-scrolled');
+    else nav.classList.remove('nav-scrolled');
+  }, { passive: true });
+})();
+
+// Divider draw-in + editorial card reveal + stat count-up
+(function(){
+  var divider = document.getElementById('heroDivider');
+  var card = document.getElementById('editorialCard');
+  var statNum = document.getElementById('statNum');
+  if (!divider && !card) return;
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var counted = false;
+
+  function countUp(el, target, duration){
+    if (reduceMotion){ el.textContent = target + '+'; return; }
+    var start = null;
+    function step(ts){
+      if (!start) start = ts;
+      var progress = Math.min((ts - start) / duration, 1);
+      el.textContent = Math.floor(progress * target) + '+';
+      if (progress < 1) requestAnimationFrame(step);
+      else el.textContent = target + '+';
+    }
+    requestAnimationFrame(step);
+  }
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if (!entry.isIntersecting) return;
+      if (entry.target === divider) divider.classList.add('hd-visible');
+      if (entry.target === card){
+        card.classList.remove('ec-hidden');
+        if (!counted && statNum){ counted = true; countUp(statNum, 26, 1400); }
+      }
+      io.unobserve(entry.target);
+    });
+  }, { threshold: 0.3 });
+
+  if (divider) io.observe(divider);
+  if (card) io.observe(card);
+})();
+</script>
 </body>
-</html></body></html>
+</html>
+

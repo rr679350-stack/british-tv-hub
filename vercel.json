@@ -12,6 +12,11 @@
       ]
     },
     {
+      "source": "/deal-days.html",
+      "destination": "/gift-guide-hub.html",
+      "permanent": false
+    },
+    {
       "source": "/holiday-guide-watch.html",
       "destination": "/winter-preview-2026-2027.html",
       "permanent": true

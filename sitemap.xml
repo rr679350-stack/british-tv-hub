@@ -169,13 +169,13 @@
   </url>
   <url>
     <loc>https://britishtvhub.com/gift-guide-hub.html</loc>
-    <lastmod>2026-09-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://britishtvhub.com/community-snug.html</loc>
-    <lastmod>2026-08-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -218,7 +218,7 @@
   </url>
   <url>
     <loc>https://britishtvhub.com/shop.html</loc>
-    <lastmod>2026-07-03</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -474,13 +474,13 @@
   </url>
   <url>
     <loc>https://britishtvhub.com/holiday-gift-guide.html</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://britishtvhub.com/autumn-gift-guide.html</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -642,13 +642,13 @@
   </url>
   <url>
     <loc>https://britishtvhub.com/seasonal-collections.html</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://britishtvhub.com/gift-ideas.html</loc>
-    <lastmod>2026-07-03</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -878,7 +878,7 @@
   </url>
   <url>
     <loc>https://britishtvhub.com/poirot-dvds.html</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -902,7 +902,7 @@
   </url>
   <url>
     <loc>https://britishtvhub.com/shetland-dvds.html</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1010,7 +1010,7 @@
   </url>
   <url>
     <loc>https://britishtvhub.com/the-cozy-collection.html</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1248,12 +1248,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url>
-    <loc>https://britishtvhub.com/deal-days.html</loc>
-    <lastmod>2026-10-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
   <!-- Added Dec 2026 SEO audit: pages previously missing from sitemap -->
   <url>
     <loc>https://britishtvhub.com/best-british-mystery-shows-2027.html</loc>
@@ -1281,7 +1275,7 @@
   </url>
   <url>
     <loc>https://britishtvhub.com/gifts-under-25.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1293,13 +1287,13 @@
   </url>
   <url>
     <loc>https://britishtvhub.com/mystery-books-gifts.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://britishtvhub.com/mystery-drama-dvds-gifts.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
