@@ -1,49 +1,49 @@
 {
-  "month": "November 2026",
-  "updated": "2026-10-19",
+  "month": "December 2026",
+  "updated": "2026-12-23",
   "highlight": {
-    "title": "Blue Lights — Season 4",
-    "badge": "BritBox Original · North America Premiere · November 12",
-    "description": "The Belfast cop drama returns for a fourth season, following probationary officers turned seasoned cops Grace, Annie and Tommy as they navigate the city's paramilitary-linked crime. New episodes stream weekly.",
+    "title": "I, Jack Wright — Season 2",
+    "badge": "BritBox Original · Season 2 · December 10",
+    "description": "Chris Lang's (Unforgotten) twisted family mystery returns, with John Simm and Nikki Amuka-Bird back as the Wright family is blindsided by an arrest in patriarch Jack's murder — plus a new family member, two new wills and three new bodies to untangle.",
     "tags": [
-      "Crime drama",
-      "Belfast"
+      "Mystery",
+      "Family drama"
     ],
     "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
   },
   "new_arrivals": [
     {
-      "title": "Blue Lights",
-      "season": "Season 4",
-      "available": "November 12",
-      "badge": "North America Premiere",
-      "description": "Grace, Annie and Tommy are back on the beat in Belfast for a tense new season balancing community policing with the city's paramilitary underworld.",
+      "title": "I, Jack Wright",
+      "season": "Season 2",
+      "available": "December 10",
+      "badge": "BritBox Original · Season 2",
+      "description": "John Simm and Nikki Amuka-Bird return for Chris Lang's twisted family mystery, as the Wright family reels from a murder arrest, a new relative and more wills than anyone can keep straight.",
       "tags": [
-        "Crime drama",
-        "Belfast"
+        "Mystery",
+        "Family drama"
       ],
       "editors_pick": true,
       "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
     },
     {
-      "title": "Death Valley",
-      "season": "Season 2",
-      "available": "November 17",
-      "badge": "North America Premiere",
-      "description": "Timothy Spall returns as semi-retired TV detective John Chapel, roped back into real police work alongside DS Janie Mallowan for a new season of Welsh valley mysteries.",
+      "title": "Blue Lights",
+      "season": "Season 4",
+      "available": "Finale \"The Line\" on December 17",
+      "badge": "Continuing · Season Finale",
+      "description": "The Belfast cop drama's fourth season wraps up, with Grace, Stevie, Annie, and their colleagues facing new pressures on the force as the season's storylines come to a head.",
       "tags": [
-        "Cozy mystery",
-        "Wales"
+        "Crime drama",
+        "Belfast"
       ],
       "editors_pick": false,
       "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
     },
     {
       "title": "Ludwig",
-      "season": "Season 2",
-      "available": "Finale on November 17",
-      "badge": "Continuing · Season Finale",
-      "description": "David Mitchell's puzzle-setter John Taylor closes out the season still working undercover as his missing twin brother, with the mystery of John's disappearance finally coming to a head.",
+      "season": "Christmas Special",
+      "available": "December 27",
+      "badge": "First-Ever Christmas Special",
+      "description": "David Mitchell's puzzle-setter John \"Ludwig\" Taylor gets his first festive outing: a locked-room murder mystery at a snowbound Yorkshire hotel, with Poirot's David Suchet joining the cast.",
       "tags": [
         "Mystery",
         "Comedy"
@@ -51,6 +51,33 @@
       "editors_pick": false,
       "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20",
       "guide_url": "/shows/ludwig.html"
+    },
+    {
+      "title": "The Other Bennet Sister",
+      "season": "Christmas Special",
+      "available": "Available Christmas Day",
+      "badge": "Three-Part Christmas Special",
+      "description": "A three-part continuation of Mary Bennet and Tom Hayward's story, based on Janice Hadlow's novel — a festive follow-up to the Austen-adjacent drama's original run.",
+      "tags": [
+        "Period drama",
+        "Jane Austen"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
+    },
+    {
+      "title": "Death in Paradise",
+      "season": "Christmas Special",
+      "available": "December 25",
+      "badge": "Christmas Special",
+      "description": "This year's festive episode from the island of Saint Marie arrives on Christmas Day.",
+      "tags": [
+        "Mystery",
+        "Caribbean"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20",
+      "guide_url": "/shows/death-in-paradise.html"
     }
   ],
   "originals": [
