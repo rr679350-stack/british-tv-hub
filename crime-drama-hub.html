@@ -70,22 +70,252 @@ gtag('config', 'G-P1L8CVNKS6');
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "British Crime & Police Drama Hub | British TV Hub",
-  "description": "Every British crime and police drama guide on the site in one place — procedurals, tense crime dramas, classic detective shows, and flagship detectives.",
-  "url": "https://britishtvhub.com/crime-drama-hub.html",
-  "dateModified": "2026-09-10"
-}
-</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "British Crime & Police Drama Hub | British TV Hub", "description": "Every British crime and police drama guide on the site in one place — procedurals, tense crime dramas, classic detective shows, and flagship detectives.", "url": "https://britishtvhub.com/crime-drama-hub.html", "dateModified": "2026-09-10"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://britishtvhub.com/"}, {"@type": "ListItem", "position": 2, "name": "Crime & Police Drama Hub", "item": "https://britishtvhub.com/crime-drama-hub.html"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;500;600&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    .show-card { transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; border-radius: 12px; }
+    .show-card:hover { background: #2c3345 !important; transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
+    :root {
+      --bg: #1a2135;
+      --bg-dark: #131926;
+      --bg-card: #363f58;
+      --border: #3d4a60;
+      --gold: #c9a96e;
+      --red: #8b1a2e;
+      --text: #e8dfc8;
+      --text-muted: #c8b99a;
+      --text-dim: #a0aec8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: 'Crimson Text', serif; font-size: 18px; line-height: 1.7; }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { color: #e0c080; }
+
+    /* NAV */
+    nav { background: rgba(35,42,58,0.98); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; padding: 0 32px; position: sticky; top: 0; z-index: 100; backdrop-filter: blur(8px); }
+    .nav-brand { padding: 16px 0; }
+    .nav-title { font-family: 'Playfair Display', serif; font-size: 16px; color: var(--text); }
+    .nav-sub { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; margin-top: 2px; opacity: 0.7; font-style: italic; color: #c1cadd; }
+    .nav-links { display: flex; align-items: center; }
+    .nlink { padding: 20px 11px; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); cursor: pointer; border: none; background: transparent; border-bottom: 2px solid transparent; transition: all 0.2s; white-space: nowrap; font-weight: 500; text-decoration: none; display: inline-block; }
+    .nlink:hover { color: #ffffff; }
+    .nlink.on { color: #ffffff; border-bottom: 2px solid var(--gold); }
+    .nav-guide-btn { background: var(--red) !important; color: #f5e8d0 !important; border: none !important; border-bottom: none !important; margin: 10px 0 10px 6px; padding: 11px 14px !important; font-size: 11px !important; letter-spacing: 1px !important; font-family: 'Raleway', sans-serif !important; text-transform: uppercase !important; white-space: nowrap; cursor: pointer; text-decoration: none; display: inline-block; }
+    .nav-guide-btn:hover { background: #a01f36 !important; color: #fff !important; }
+    .nav-nl-btn { border: 1px solid var(--gold) !important; color: var(--gold) !important; background: #1a2135 !important; margin: 10px 0 10px 4px; padding: 11px 12px !important; font-size: 11px !important; letter-spacing: 1px !important; font-family: 'Raleway', sans-serif !important; text-transform: uppercase !important; white-space: nowrap; text-decoration: none; display: inline-block; }
+    .nav-nl-btn:hover { border-color: #ffffff !important; color: #ffffff !important; background: #2c3a50 !important; }
+
+    /* HERO */
+    .page-hero { background: var(--bg-dark); border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; min-height: 270px; }
+    .page-hero-text { padding: 32px 40px 28px; display: flex; flex-direction: column; justify-content: center; }
+    .page-hero-img { position: relative; overflow: hidden; }
+    .page-hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; animation: heroZoom 24s ease-in-out infinite alternate; transform-origin: 60% 35%; }
+    .page-hero-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to right, var(--bg-dark) 0%, rgba(19,25,38,0.35) 30%, rgba(19,25,38,0.1) 100%); }
+    @keyframes heroZoom { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.1) translate(-1.5%, -1%); } }
+    .hero-eyebrow { font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #c9a96e; margin-bottom: 14px; }
+    .hero-title { font-family: 'Playfair Display', serif; font-size: 40px; font-weight: 400; color: var(--text); margin-bottom: 12px; line-height: 1.15; opacity: 0; transform: translateY(18px); animation: heroFadeUp 0.8s ease forwards 0.15s; }
+    .hero-sub { font-family: 'Crimson Text', serif; font-size: 21px; color: var(--text-muted); max-width: 620px; font-style: italic; line-height: 1.6; opacity: 0; transform: translateY(18px); animation: heroFadeUp 0.8s ease forwards 0.4s; }
+    @keyframes heroFadeUp { to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) {
+      .page-hero-img img { animation: none; }
+      .hero-title, .hero-sub { animation: none; opacity: 1; transform: none; }
+    }
+
+    /* SHOW GRID */
+    .page-wrap { max-width: 1100px; margin: 0 auto; padding: 56px 40px 72px; }
+    .section-label { font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-dim); margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+    .shows-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .show-card { background: var(--bg-card); border: 1px solid var(--border); padding: 22px 24px; transition: border-color 0.2s, background 0.2s; display: block; }
+    .show-card:hover { border-color: var(--gold); background: #2a3248; }
+    .show-card-name { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--text); margin-bottom: 6px; line-height: 1.3; }
+    .show-card-meta { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 10px; }
+    .show-card-where { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); }
+    .platform-btn { display: inline-block; margin-top: 10px; font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); border: 1px solid rgba(201,169,110,0.5); background: transparent; padding: 6px 12px; border-radius: 2px; transition: background 0.2s, color 0.2s; text-decoration: none; }
+    .show-card:hover .platform-btn { background: var(--gold); color: var(--bg-dark); border-color: var(--gold); }
+    .coming-soon { border-style: dashed; opacity: 0.7; cursor: default; }
+    .coming-soon:hover { border-color: var(--border); background: var(--bg-card); }
+    .coming-soon .show-card-name { color: #b0b8cc; }
+    .coming-soon .show-card-where { color: #7a8090; }
+
+    /* NEWSLETTER + ETSY */
+    .cta-strip { background: var(--bg-dark); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 64px 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; max-width: 100%; }
+    .cta-block { max-width: 520px; }
+    .cta-eyebrow { font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #c9a96e; margin-bottom: 14px; }
+    .cta-title { font-family: 'Playfair Display', serif; font-size: 30px; font-weight: 400; color: var(--text); margin-bottom: 10px; line-height: 1.3; }
+    .cta-sub { font-family: 'Crimson Text', serif; font-size: 18px; font-style: italic; color: var(--text-muted); margin-bottom: 24px; line-height: 1.6; }
+    .nl-row { display: flex; gap: 0; }
+    .nl-input { background: #2c3345; border: 1px solid var(--border); color: var(--text); padding: 13px 16px; font-family: 'Crimson Text', serif; font-size: 17px; flex: 1; outline: none; }
+    .nl-input:focus { border-color: var(--gold); }
+    .nl-btn { background: var(--red); border: none; color: #f5e8d0; padding: 13px 22px; font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; white-space: nowrap; }
+    .nl-btn:hover { background: #a01f36; }
+    .nl-note { font-family: 'Raleway', sans-serif; font-size: 11px; color: #6070a0; margin-top: 10px; letter-spacing: 0.5px; }
+    .etsy-box { border: 1px solid var(--border); padding: 28px 30px; background: #1e2433; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+    .etsy-tag { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .etsy-title { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 400; color: var(--text); margin-bottom: 10px; line-height: 1.3; }
+    .etsy-desc { font-family: 'Crimson Text', serif; font-size: 17px; font-style: italic; color: var(--text-muted); line-height: 1.6; margin-bottom: 20px; }
+    .etsy-btn{ display: inline-block; background: var(--gold); color: #1a2135; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; padding: 12px 24px; font-weight: 600; text-decoration: none; text-align: center; }
+    .etsy-btn:hover { background: #e0c080; color: #1a2135; }
+
+    /* FOOTER */
+    footer { background: var(--bg-dark); border-top: 1px solid var(--border); padding: 28px 40px; text-align: center; }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-bottom: 14px; }
+    .footer-links a { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); text-decoration: none; }
+    .footer-links a:hover { color: #e0c080; }
+    .footer-brand { font-family: 'Raleway', sans-serif; font-size: 11px; color: #c1cadd; letter-spacing: 1px; margin-bottom: 10px; }
+    .footer-legal { font-family: 'Raleway', sans-serif; font-size: 15px; color: #b0bcd4; letter-spacing: 0.5px; line-height: 1.6;}
+
+    @media (max-width: 800px) {
+      nav { padding: 0 12px; flex-wrap: wrap; }
+      .nav-links { overflow-x: auto; width: 100%; padding-bottom: 2px; }
+      .nlink { padding: 14px 10px; font-size: 11px; }
+      .nav-guide-btn, .nav-nl-btn { font-size: 11px !important; padding: 8px 12px !important; }
+      .page-hero { grid-template-columns: 1fr; min-height: 0; }
+      .page-hero-text { padding: 24px 20px 18px; }
+      .page-hero-img { height: 140px; }
+      .page-hero-img::after { background: linear-gradient(to bottom, rgba(19,25,38,0.2) 0%, rgba(19,25,38,0.1) 100%); }
+      .hero-title { font-size: 28px; }
+      .hero-sub { font-size: 18px; }
+      .page-wrap { padding: 36px 20px 56px; }
+      .cta-strip { grid-template-columns: 1fr; padding: 40px 20px; gap: 36px; }
+      footer { padding: 24px 20px; }
+    }
+  
+
+  
+
+/* AGGRESSIVE Mobile optimization - SMALLER sizes */
+@media (max-width: 480px) {
+  /* Make logo TINY on mobile */
+  .nav-brand,
+  .nav-brand img {
+    height: 40px !important;
+    width: auto !important;
+    max-width: 100% !important;
+  }
+  
+/* Reduce nav padding and gaps */
+  .site-nav-std {
+    padding: 6px 12px !important;
+    gap: 4px !important;
+  }
+  
+  .nav-links {
+    gap: 4px !important;
+  }
+  
+  /* Smaller nav text */
+  .nlink {
+    font-size: 11px !important;
+    padding: 12px 6px !important;
+  }
+}
+@media (max-width: 480px) {
+  /* Make logo smaller on mobile */
+  .nav-brand img {
+    height: 50px !important;
+  }
+  
+/* Reduce nav padding */
+  .site-nav-std {
+    padding: 8px 16px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Tablet: medium logo */
+  .nav-brand img {
+    height: 60px !important;
+  }
+  
+}
+
+
+/* Hide eyebrows on mobile */
+@media (max-width: 768px) {
+  .hero-eyebrow,
+  .page-hero-eyebrow,
+  [class*="eyebrow"] {
+    display: none !important;
+  }
+}
+
+.site-card{border-radius:12px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.site-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,0.3);border-color:#c9a96e;}
+</style>
+<link rel="stylesheet" href="/listing-shared.css">
+
+
+
+
+
+
+
+
+
+
+
 <script src="/search-index.js" defer></script>
 <script src="/site-search.js" defer></script>
-<link rel="stylesheet" href="/listing-shared.css">
+
+
+
+
+<style>
+.continue-reading{margin:64px auto 56px;max-width:1100px;}
+.cr-heading{font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--text);margin:0 0 10px;}
+.cr-sub{font-family:'Crimson Text',serif;font-style:italic;font-size:15px;color:var(--text-muted);margin:0 0 36px;}
+.cr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;}
+@media (max-width:860px){.cr-grid{grid-template-columns:1fr;}}
+.cr-card{display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid var(--border);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.cr-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 12px 32px rgba(0,0,0,0.3);}
+.cr-body{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;}
+.cr-title{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text);margin:0 0 10px;line-height:1.3;}
+.cr-desc{font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;}
+.cr-link{ display:inline-block; align-self:flex-start; margin-top:auto; font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #1a2135; background: var(--gold); border-radius: 2px; padding: 12px 24px; text-decoration: none; }
+</style>
+<style>
+.genre-chip{font-family:'Raleway',sans-serif;font-size: 11px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;background:#c9a96e;color:#1a2332;padding: 12px 24px;text-decoration:none;border-radius:3px;display:inline-block;border:1px solid #c9a96e;transition:transform .15s ease,background .15s ease;}
+.genre-chip:hover{background:#dab870;transform:translateY(-2px);}
+</style>
+<style>
+.editorial-card{ max-width: 1100px; margin: 0 auto 60px; background: linear-gradient(135deg,#3a4566 0%,#28304e 100%); border: 1px solid #5a6a90; border-radius: 12px; padding: 40px 44px; text-align: left; display: flex; gap: 44px; align-items: center; box-shadow: 0 12px 36px rgba(0,0,0,0.45); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+    .editorial-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.3); }
+.editorial-card-logo{width:92px;height:92px;object-fit:contain;flex-shrink:0;}
+.editorial-card-divider{width:44px;height:2px;background:#c9a96e;margin:10px 0 16px;border:none;}
+.editorial-card-stat{display:flex;align-items:baseline;gap:10px;margin-top:20px;}
+.editorial-card-stat .stat-num{font-family:'Playfair Display',serif;font-size:32px;color:#c9a96e;line-height:1;}
+.editorial-card-stat .stat-label{font-family:'Raleway',sans-serif;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#a8a494;}
+/* Nav link underline on hover + sticky shrink */
+.nlink{position:relative;}
+.nlink::after{content:'';position:absolute;left:11px;right:11px;bottom:8px;height:2px;background:#c9a96e;transform:scaleX(0);transform-origin:left;transition:transform .25s cubic-bezier(.4,0,.2,1);}
+.nlink:hover::after{transform:scaleX(1);}
+.nlink.on::after{transform:scaleX(1);}
+.nav-brand img{transition:height .25s ease, filter .3s ease !important;}
+nav.site-nav-std.nav-scrolled .nav-brand img{height:48px !important;}
+nav.site-nav-std.nav-scrolled .nlink{padding-top:12px !important;padding-bottom:12px !important;}
+nav.site-nav-std{transition:box-shadow .25s ease;}
+nav.site-nav-std.nav-scrolled{box-shadow:0 6px 18px rgba(0,0,0,0.35);}
+@media (prefers-reduced-motion: reduce){
+  .nlink::after{transition:none;}
+  nav.site-nav-std .nav-brand img,nav.site-nav-std .nlink{transition:none;}
+}
+.hero-divider{width:0;height:3px;background:#c9a96e;margin:0 auto 40px;border:none;border-radius:2px;transition:width .8s cubic-bezier(.4,0,.2,1);}
+.hero-divider.hd-visible{width:60px;}
+.editorial-card.ec-hidden{opacity:0;transform:translateY(30px);}
+.editorial-card{transition:opacity .7s ease,transform .7s ease,box-shadow .2s ease,border-color .2s ease;}
+@media (prefers-reduced-motion: reduce){
+  .hero-divider{transition:none;width:60px;}
+  .editorial-card.ec-hidden{opacity:1;transform:none;}
+}
+@media (max-width:600px){
+  .editorial-card{flex-direction:column;align-items:flex-start;padding:30px;gap:20px;}
+  .editorial-card-logo{width:72px;height:72px;}
+}
+</style>
+
 
 <style>
 /* ===== Mobile hamburger menu (overrides older wrap-based mobile nav) ===== */
@@ -212,12 +442,13 @@ gtag('config', 'G-P1L8CVNKS6');
   }
 }
 </style>
+<link rel="stylesheet" href="/hub-cards.css">
 <link rel="stylesheet" href="/accessibility.css?v=1">
 <script src="/accessibility.js?v=1" defer></script>
 </head>
 <body>
 <a class="hub-skip-link" href="#hub-content-start">Skip to content</a>
-
+    
 
 <nav class="site-nav-std" aria-label="Main navigation">
   <div class="nav-top-row">
@@ -285,7 +516,7 @@ gtag('config', 'G-P1L8CVNKS6');
 </div>
     </div>
 </nav>
-<main class="hub-main-landmark">
+<div role="main" class="hub-main-landmark">
 <script>
 function toggleMobileNav(){
   var nav = document.querySelector('nav.site-nav-std');
@@ -311,278 +542,60 @@ document.addEventListener('click', function(e){
 });
 </script>
 
-<div class="breadcrumb-container">
-  <div class="breadcrumb page-body">
-    <span class="breadcrumb-item"><a href="/">Home</a></span>
-    <span class="breadcrumb-separator">/</span>
-    <span class="breadcrumb-item active">Crime &amp; Police Drama Hub</span>
+<link rel="stylesheet" href="/hub-pages.css">
+<!-- HERO -->
+<div class="page-hero lib-hero">
+  <div class="page-hero-text">
+    <h1 class="hero-title" id="hub-content-start" tabindex="-1">British Crime &amp; Police Dramas</h1>
+    <p class="hero-sub">Every crime and police guide on the site, in one place.</p>
+    <div class="ww-jump" role="navigation" aria-label="On this page"><a href="#styles">Styles</a><a href="#detectives">Detectives</a><a href="#guides">Guides and rankings</a></div>
   </div>
+  <div class="page-hero-img"><img src="/british-crime-dramas-hero.webp" alt="A UK police car parked above a Cornish fishing village overlooking the sea at dusk" fetchpriority="high"></div>
 </div>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://britishtvhub.com/"},
-    {"@type": "ListItem", "position": 2, "name": "Crime & Police Drama Hub", "item": "https://britishtvhub.com/crime-drama-hub.html"}
-  ]
-}
-</script>
-<div style="position:relative;overflow:hidden;min-height:400px;display:flex;align-items:center;border-bottom:1px solid rgba(201,168,76,0.15);">
-  <img src="/british-crime-dramas-hero.webp" alt="A UK police car parked above a Cornish fishing village overlooking the sea at dusk" style="position:absolute;right:0;top:0;width:55%;height:100%;object-fit:cover;object-position:center;filter:brightness(1.05);">
-  <div style="position:absolute;inset:0;background:linear-gradient(to right,#1a2332 40%,rgba(26,35,50,0.75) 60%,rgba(26,35,50,0.05) 100%);"></div>
-  <div style="position:relative;z-index:2;padding:56px 40px 40px;max-width:620px;">
-    <div class="hero-eyebrow">Guides &middot; Discover</div>
-    <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2.4rem,5vw,3.8rem);font-weight:700;color:var(--cream);line-height:1.15;margin-bottom:1.5rem;" id="hub-content-start" tabindex="-1">British Crime &amp; Police <em style="font-style:italic;color:var(--gold-light);">Drama Hub</em></h1>
-    <p class="hero-intro">Every crime and police drama guide on British TV Hub, gathered in one place &mdash; from classic detectives to today's most talked-about procedurals.</p>
+
+<section class="lib-wrap" id="styles" aria-labelledby="h41">
+  <h2 id="h41">Pick a style</h2>
+  <div class="lib-moods">
+    <a href="/top10.html"><img loading="lazy" src="/top10-hero.webp" alt=""><span>The top 10 cop shows</span></a>
+    <a href="/british-crime-dramas.html"><img loading="lazy" src="/british-crime-dramas-hero.webp" alt=""><span>Crime dramas</span></a>
+    <a href="/tense-british-crime-drama.html"><img loading="lazy" src="/tense-british-crime-drama-hero.webp" alt=""><span>Tense crime drama</span></a>
+    <a href="/modern-crime-procedurals.html"><img loading="lazy" src="/modern-crime-procedurals-hero.webp" alt=""><span>Modern procedurals</span></a>
+    <a href="/classic-british-detective-shows.html"><img loading="lazy" src="/classic-british-detective-shows-hero.webp" alt=""><span>Classic detectives</span></a>
+    <a href="/british-female-detectives.html"><img loading="lazy" src="/shows-like-vera-hero.webp" alt=""><span>Female detectives</span></a>
+    <a href="/detective-partnerships.html"><img loading="lazy" src="/detective-partnerships-hero.webp" alt=""><span>Detective partnerships</span></a>
+    <a href="/cozy.html"><img loading="lazy" src="/cozy-hero.webp" alt=""><span>Cozy mysteries</span></a>
   </div>
-</div>
-<div class="page-body">
+</section>
 
-<div style="max-width:900px;margin:40px auto 8px;">
-  <h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--cream);margin:0 0 8px;">Guides by <em style="font-style:italic;color:var(--gold-light);">Style</em></h2>
-</div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:16px 0 48px;max-width:1100px;margin-left:auto;margin-right:auto;">
+<section class="lib-wrap" id="detectives" aria-labelledby="h42">
+  <h2 id="h42">Favourite detectives</h2>
+  <div class="lib-moods">
+    <a href="/shows/vera.html"><img loading="lazy" src="/shows-like-vera-hero.webp" alt=""><span>Vera</span></a>
+    <a href="/shows/shetland.html"><img loading="lazy" src="/shows-like-shetland-hero.webp" alt=""><span>Shetland</span></a>
+    <a href="/shows/line-of-duty.html"><img loading="lazy" src="/shows-like-line-of-duty-hero.webp" alt=""><span>Line of Duty</span></a>
+    <a href="/shows/poirot.html"><img loading="lazy" src="/agatha-christie-hero.webp" alt=""><span>Poirot</span></a>
+    <a href="/shows/inspector-morse.html"><img loading="lazy" src="/inspector-morse-hero.webp" alt=""><span>Inspector Morse</span></a>
+    <a href="/shows/midsomer-murders.html"><img loading="lazy" src="/shows-like-midsomer-murders-hero.webp" alt=""><span>Midsomer Murders</span></a>
+    <a href="/shows/miss-marple.html"><img loading="lazy" src="/miss-marple-hero.webp" alt=""><span>Miss Marple</span></a>
+    <a href="/shows/happy-valley.html"><img loading="lazy" src="/tense-british-crime-drama-hero.webp" alt=""><span>Happy Valley</span></a>
+  </div>
+</section>
 
-  <a href="/top10.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img loading="lazy" src="/top10-hero.webp" alt="Best British Police Procedurals" style="width:100%;height:170px;object-fit:cover;display:block;">
-    <div style="padding:24px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:22px;color:var(--cream);margin-bottom:10px;">Best British Police Procedurals</div>
-      <p style="font-size:15px;color:var(--text-light);line-height:1.6;margin:0 0 16px;">From Inspector Morse and Line of Duty to Happy Valley and Blue Lights, a curated top-tier lineup.</p>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:9px 18px;border-radius:2px;">Explore &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/british-crime-dramas.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img loading="lazy" src="/british-crime-dramas-hero.webp" alt="Best British Crime Dramas" style="width:100%;height:170px;object-fit:cover;display:block;">
-    <div style="padding:24px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:22px;color:var(--cream);margin-bottom:10px;">Best British Crime Dramas</div>
-      <p style="font-size:15px;color:var(--text-light);line-height:1.6;margin:0 0 16px;">The flagship serialized dramas — Line of Duty, Happy Valley, Unforgotten, Shetland, Vera, and more.</p>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:9px 18px;border-radius:2px;">Explore &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/tense-british-crime-drama.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img loading="lazy" src="/tense-british-crime-drama-hero.webp" alt="Tense British Crime Drama" style="width:100%;height:170px;object-fit:cover;display:block;">
-    <div style="padding:24px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:22px;color:var(--cream);margin-bottom:10px;">Tense British Crime Drama</div>
-      <p style="font-size:15px;color:var(--text-light);line-height:1.6;margin:0 0 16px;">Dark, psychological thrillers that get inside the minds of detectives and killers alike.</p>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:9px 18px;border-radius:2px;">Explore &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/modern-crime-procedurals.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img loading="lazy" src="/modern-crime-procedurals-hero.webp" alt="Modern Crime Procedurals" style="width:100%;height:170px;object-fit:cover;display:block;">
-    <div style="padding:24px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:22px;color:var(--cream);margin-bottom:10px;">Modern Crime Procedurals</div>
-      <p style="font-size:15px;color:var(--text-light);line-height:1.6;margin:0 0 16px;">Present-day cases — Professor T, Trigger Point, Blue Lights, Line of Duty, and Unforgotten.</p>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:9px 18px;border-radius:2px;">Explore &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/classic-british-detective-shows.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img loading="lazy" src="/classic-british-detective-shows-hero.webp" alt="Classic British Detective Shows" style="width:100%;height:170px;object-fit:cover;display:block;">
-    <div style="padding:24px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:22px;color:var(--cream);margin-bottom:10px;">Classic British Detective Shows</div>
-      <p style="font-size:15px;color:var(--text-light);line-height:1.6;margin:0 0 16px;">The 70s-90s golden era — Bergerac, Prime Suspect, Taggart, Cracker, and more.</p>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:9px 18px;border-radius:2px;">Explore &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/classic-british-tv.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img loading="lazy" src="/classic-british-tv-hero.webp" alt="Classic British TV" style="width:100%;height:170px;object-fit:cover;display:block;">
-    <div style="padding:24px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:22px;color:var(--cream);margin-bottom:10px;">Classic British TV</div>
-      <p style="font-size:15px;color:var(--text-light);line-height:1.6;margin:0 0 16px;">The broader classic era — Foyle's War, Cadfael, Jonathan Creek, and other landmark shows.</p>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:9px 18px;border-radius:2px;">Explore &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/detective-partnerships.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img loading="lazy" src="/detective-partnerships-hero.webp" alt="British Detective Partnerships" style="width:100%;height:170px;object-fit:cover;display:block;">
-    <div style="padding:24px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:22px;color:var(--cream);margin-bottom:10px;">British Detective Partnerships</div>
-      <p style="font-size:15px;color:var(--text-light);line-height:1.6;margin:0 0 16px;">The great mismatched pairs — mentor and protege, brains and brawn.</p>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:9px 18px;border-radius:2px;">Explore &rarr;</span>
-    </div>
-  </a>
-
-</div>
-
-<div style="max-width:900px;margin:0 auto 8px;">
-  <h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--cream);margin:0 0 8px;">Flagship <em style="font-style:italic;color:var(--gold-light);">Detectives</em></h2>
-  <p style="font-family:'Crimson Text',serif;font-size:15px;color:var(--text-muted, #c1cadd);margin:0 0 8px;">Full show guides for the site's most-covered detectives.</p>
-</div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:16px 0 48px;max-width:1100px;margin-left:auto;margin-right:auto;">
-
-  <a href="/shows/vera.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img src="/shows-like-vera-hero.webp" alt="Vera" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Vera</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Brenda Blethyn's complete 14-series run.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/shows/shetland.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img src="/shows-like-shetland-hero.webp" alt="Shetland" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Shetland</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Two eras, one windswept island community.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/shows/line-of-duty.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img src="/shows-like-line-of-duty-hero.webp" alt="Line of Duty" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Line of Duty</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">AC-12's biggest mystery, Series 7 coming 2027.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/shows/poirot.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img src="/poirot-hero.webp" alt="Agatha Christie's Poirot" loading="lazy" style="width:100%;height:130px;object-fit:cover;object-position:center top;display:block;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Agatha Christie's Poirot</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">David Suchet's definitive 13-series run.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/shows/inspector-morse.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img src="/inspector-morse-hero.webp" alt="Inspector Morse" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Inspector Morse</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">The gold standard of British detective drama.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/shows/midsomer-murders.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img src="/shows-like-midsomer-murders-hero.webp" alt="Midsomer Murders" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Midsomer Murders</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">25 series and counting of village mysteries.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/shows/miss-marple.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img src="/miss-marple-hero.webp" alt="Miss Marple" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Miss Marple</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Joan Hickson's definitive turn as Christie's amateur sleuth.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/shows/happy-valley.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <img src="/tense-british-crime-drama-hero.webp" alt="Happy Valley" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Happy Valley</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Sarah Lancashire's BAFTA-winning Yorkshire drama.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-</div>
-
-<div style="max-width:900px;margin:0 auto 8px;">
-  <h2 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--cream);margin:0 0 8px;">Beginner's Guides &amp; <em style="font-style:italic;color:var(--gold-light);">Episode Rankers</em></h2>
-</div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:16px 0 48px;max-width:1100px;margin-left:auto;margin-right:auto;">
-
-  <a href="/vera-beginners-guide.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">New to Vera?</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">A complete beginner's guide now that the show has ended.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/midsomer-murders-beginners-guide.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">New to Midsomer Murders?</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Tom Barnaby vs. John Barnaby, and where to start.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/line-of-duty-beginners-guide.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">New to Line of Duty?</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Where to start and the AC-12 basics.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/happy-valley-season-guide.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Happy Valley Season Guide</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">A series-by-series breakdown, spoiler-light.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/line-of-duty-series-ranked.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Best Series of Line of Duty</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Ranked, with Series 1 as the top pick.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/shetland-dvds.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Best Seasons of Shetland</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Ranked across both the Perez and Calder eras.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/poirot-dvds.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Best Seasons of Poirot</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Ranked across the complete 13-series run.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/inspector-morse-episodes-ranked.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Best Episodes of Inspector Morse</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">A top seven, from the pilot to the finale.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-  <a href="/miss-marple-episode-ranker.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-    <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-      <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Best Episodes of Miss Marple</div>
-      <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">The top five, from Hickson's complete 12-episode run.</div>
-      <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-    </div>
-  </a>
-
-</div>
-
-<div style="max-width:900px;margin:0 auto 40px;background:rgba(201,169,110,0.08);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:20px 24px;">
-  <p style="font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--cream);margin:0 0 8px;">For Readers</p>
-</div>
-
-<style>
-.bookmark-toggle summary{list-style:none;}
-.bookmark-toggle summary::-webkit-details-marker{display:none;}
-.bookmark-toggle summary::marker{content:"";}
-@media (max-width:600px){
-  .stay-connected-cols{flex-direction:column;}
-  .stay-connected-cols .stay-connected-divider{width:auto !important;height:1px;background:#3d4a60;margin:28px 24px;}
-  .stay-connected-cols > div:not(.stay-connected-divider){padding:0 12px !important;}
-}
-</style>
-
+<section class="lib-wrap hp-end" id="guides" aria-labelledby="h43">
+  <h2 id="h43">Beginner’s guides and rankings</h2>
+  <ul class="hp-short hp-names">
+    <li><a href="/vera-beginners-guide.html">New to Vera?</a></li>
+    <li><a href="/midsomer-murders-beginners-guide.html">New to Midsomer Murders?</a></li>
+    <li><a href="/line-of-duty-beginners-guide.html">New to Line of Duty?</a></li>
+    <li><a href="/happy-valley-season-guide.html">Happy Valley, season by season</a></li>
+    <li><a href="/line-of-duty-series-ranked.html">Line of Duty, ranked</a></li>
+    <li><a href="/shetland-dvds.html">Best seasons of Shetland</a></li>
+    <li><a href="/poirot-dvds.html">Best seasons of Poirot</a></li>
+    <li><a href="/inspector-morse-episodes-ranked.html">Best episodes of Inspector Morse</a></li>
+    <li><a href="/miss-marple-episode-ranker.html">Best episodes of Miss Marple</a></li>
+  </ul>
+</section>
+<!-- COMMUNITY -->
 <div style="background:#1e2433;border-bottom:1px solid #3d4a60;padding:56px 40px;text-align:center;">
   <div style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;margin-bottom:12px;">Join The Conversation</div>
   <h2 style="font-family:'Playfair Display',serif;font-size:32px;font-weight:400;color:#e8dfc8;margin:0 0 10px;">Join the British TV Hub Community</h2>
@@ -637,16 +650,14 @@ document.addEventListener('click', function(e){
   </div>
 </div>
 
-
-</main><!-- hub main landmark -->
-</div>
+</div><!-- hub main landmark -->
 <footer style="background:#0d1830;border-top:1px solid #3d4a60;">
   <div style="text-align:center;padding:20px 20px 18px;font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;font-weight:700;border-bottom:1px solid rgba(201,169,110,0.25);">
     British Mysteries. Dramas. Cozy Viewing.
     <span style="display:block;margin:10px auto 0;width:7px;height:7px;background:#c9a96e;transform:rotate(45deg);"></span>
   </div>
 
-  <style>.breadcrumb{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:'Raleway',sans-serif;font-size:14px !important;letter-spacing:0.6px;}.breadcrumb-item{display:flex;align-items:center;gap:8px;}.breadcrumb-item a{color:#e3c890 !important;font-weight:600 !important;text-decoration:none;}.breadcrumb-item a:hover{color:#f3ede2 !important;text-decoration:underline;}.breadcrumb-item.active{color:#f3ede2 !important;font-weight:600;}.breadcrumb-separator{color:rgba(201,168,76,0.7) !important;}.breadcrumb > a{color:#e3c890 !important;font-weight:600 !important;text-decoration:none;}.breadcrumb > a:hover{color:#f3ede2 !important;text-decoration:underline;}.breadcrumb > span:not([class]){color:rgba(201,168,76,0.7) !important;}@media (max-width:768px){.breadcrumb{font-size:13px !important;}}@media (max-width:760px){.site-footer-grid{grid-template-columns:1fr 1fr !important;padding:30px 20px !important;}}@media (max-width:460px){.site-footer-grid{grid-template-columns:1fr !important;}}@media (max-width:700px){img[style*="width:100%;height:130px"]{height:auto !important;aspect-ratio:16/10;}}</style>
+  <style>@media (max-width:760px){.site-footer-grid{grid-template-columns:1fr 1fr !important;padding:30px 20px !important;}}@media (max-width:460px){.site-footer-grid{grid-template-columns:1fr !important;}}@media (max-width:700px){img[style*="width:100%;height:130px"]{height:auto !important;aspect-ratio:16/10;}}</style>
   <div class="site-footer-grid" style="display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:26px;max-width:1100px;margin:0 auto;padding:36px 32px;text-align:left;">
     <div>
       <style>.tm-wrap{position:relative;display:inline-flex;align-items:center;justify-content:center;width:72px;height:72px;margin:24px 0 12px;border-radius:50%;background:radial-gradient(circle at 50% 38%,#fbf6ec,#e9dfc9 75%);border:2px solid #c9a96e;box-shadow:0 0 0 4px rgba(201,169,110,0.15),0 6px 18px rgba(0,0,0,0.35);}.tm-wrap img{width:50px !important;height:auto !important;margin-top:4px;}.tm-steam{position:absolute;left:29px;top:-6px;width:14px;height:24px;pointer-events:none;}.tm-steam i{position:absolute;bottom:0;width:7px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 24'%3E%3Cpath d='M5 23c-3-4 3-7 0-11s3-7 0-11' fill='none' stroke='%23c9a96e' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;opacity:0;animation:tm-rise 3.6s ease-in-out infinite;}.tm-steam i:nth-child(2){left:7px;animation-delay:1.8s;}@keyframes tm-rise{0%{transform:translateY(4px) scaleX(1);opacity:0;}25%{opacity:1;}60%{transform:translateY(-6px) scaleX(-1);opacity:.5;}100%{transform:translateY(-14px) scaleX(1);opacity:0;}}@media (prefers-reduced-motion: reduce){.tm-steam{display:none;}}</style><span class="tm-wrap"><img loading="lazy" src="/footer-teacup-mark.png" alt="British TV Hub" width="34" height="31" style="display:block;"><span class="tm-steam" aria-hidden="true"><i></i><i></i></span></span>
@@ -702,13 +713,10 @@ document.addEventListener('click', function(e){
   </div>
 </footer>
 
-
 <script>
-(function() {
-  var year = new Date().getFullYear();
-  document.querySelectorAll('.js-year').forEach(function(el) { el.textContent = year; });
-})();
+  document.querySelectorAll('.js-year').forEach(el => el.textContent = new Date().getFullYear());
 </script>
+
 <button id="backToTop" onclick="scrollToTop()" title="Back to top" style="display:none;position:fixed;bottom:30px;right:30px;width:48px;height:48px;background:#c9a96e;color:#1a2135;border:none;border-radius:50%;font-size:24px;cursor:pointer;z-index:99;transition:all 0.3s ease;box-shadow:0 4px 12px rgba(0,0,0,0.2);" onmouseover="this.style.background='#d4b47a';this.style.transform='scale(1.1)';this.style.boxShadow='0 6px 16px rgba(201,168,76,0.3)'" onmouseout="this.style.background='#c9a96e';this.style.transform='scale(1)';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.2)'">↑</button>
 
 <script>
@@ -754,17 +762,17 @@ document.addEventListener('DOMContentLoaded', function() {
 
   // Find all elements to reveal
   const revealElements = document.querySelectorAll('.scroll-reveal');
-
+  
   // If no explicit scroll-reveal elements, auto-add to show cards
   if (revealElements.length === 0) {
     const showCards = document.querySelectorAll('[style*="border:1px solid #3d4a60"]');
     const textSections = document.querySelectorAll('section, article, .show-grid, .content-section');
-
+    
     showCards.forEach(card => {
       card.classList.add('scroll-reveal');
       observer.observe(card);
     });
-
+    
     textSections.forEach(section => {
       section.classList.add('scroll-reveal');
       observer.observe(section);
@@ -776,5 +784,56 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 });
 </script>
+
+<script>
+// Sticky nav shrink on scroll
+(function(){
+  var nav = document.querySelector('nav.site-nav-std');
+  if (!nav) return;
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 80) nav.classList.add('nav-scrolled');
+    else nav.classList.remove('nav-scrolled');
+  }, { passive: true });
+})();
+
+// Divider draw-in + editorial card reveal + stat count-up
+(function(){
+  var divider = document.getElementById('heroDivider');
+  var card = document.getElementById('editorialCard');
+  var statNum = document.getElementById('statNum');
+  if (!divider && !card) return;
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var counted = false;
+
+  function countUp(el, target, duration){
+    if (reduceMotion){ el.textContent = target + '+'; return; }
+    var start = null;
+    function step(ts){
+      if (!start) start = ts;
+      var progress = Math.min((ts - start) / duration, 1);
+      el.textContent = Math.floor(progress * target) + '+';
+      if (progress < 1) requestAnimationFrame(step);
+      else el.textContent = target + '+';
+    }
+    requestAnimationFrame(step);
+  }
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if (!entry.isIntersecting) return;
+      if (entry.target === divider) divider.classList.add('hd-visible');
+      if (entry.target === card){
+        card.classList.remove('ec-hidden');
+        if (!counted && statNum){ counted = true; countUp(statNum, 26, 1400); }
+      }
+      io.unobserve(entry.target);
+    });
+  }, { threshold: 0.3 });
+
+  if (divider) io.observe(divider);
+  if (card) io.observe(card);
+})();
+</script>
 </body>
 </html>
+

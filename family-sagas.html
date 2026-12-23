@@ -69,103 +69,185 @@ gtag('config', 'G-P1L8CVNKS6');
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="Sweeping British family sagas — Downton Abbey, the new Forsytes, Poldark, and more — with where to watch and read each one in the US.">
 <link rel="canonical" href="https://britishtvhub.com/family-sagas.html">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "British Family Sagas: TV Shows & Books | British TV Hub",
-  "description": "Sweeping British family sagas — Downton Abbey, the new Forsytes, Poldark, and more — with where to watch and read each one in the US.",
-  "url": "https://britishtvhub.com/family-sagas.html",
-  "dateModified": "2026-08-22",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "British TV Hub",
-    "url": "https://britishtvhub.com/"
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "British Family Sagas: TV Shows & Books | British TV Hub", "description": "Sweeping British family sagas — Downton Abbey, the new Forsytes, Poldark, and more — with where to watch and read each one in the US.", "url": "https://britishtvhub.com/family-sagas.html", "dateModified": "2026-08-22", "isPartOf": {"@type": "WebSite", "name": "British TV Hub", "url": "https://britishtvhub.com/"}}</script>
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://britishtvhub.com/"}, {"@type": "ListItem", "position": 2, "name": "Shows", "item": "https://britishtvhub.com/shows.html"}, {"@type": "ListItem", "position": 3, "name": "British Family Sagas", "item": "https://britishtvhub.com/family-sagas.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What makes a show a \"family saga\"?", "acceptedAnswer": {"@type": "Answer", "text": "A family saga follows one family — or two rival families — across years or generations, tracing how fortune, class, and relationships shift over time. It's less about a single plot than about watching a family change as the world around it changes."}}, {"@type": "Question", "name": "Which family saga shows are streaming on BritBox?", "acceptedAnswer": {"@type": "Answer", "text": "Downton Abbey, the original Upstairs, Downstairs and Brideshead Revisited are on BritBox in the US. All Creatures Great and Small is on PBS Masterpiece."}}, {"@type": "Question", "name": "Is The Forsytes based on a book?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is a new take on John Galsworthy’s The Forsyte Saga. Galsworthy won the Nobel Prize in Literature in 1932."}}, {"@type": "Question", "name": "What should I watch after Downton Abbey?", "acceptedAnswer": {"@type": "Answer", "text": "The original Upstairs, Downstairs covers similar ground with the same above-stairs/below-stairs structure, and All Creatures Great and Small offers a gentler, rural take on found family across generations."}}, {"@type": "Question", "name": "Are Poldark and The Forsytes connected?", "acceptedAnswer": {"@type": "Answer", "text": "Not in story, but in pedigree: The Forsytes comes from Poldark's creator, Debbie Horsfield, who returns to the family-saga genre with a new adaptation of Galsworthy's novels."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    .show-card { transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; border-radius: 12px; }
+    .show-card:hover { background: #2c3345 !important; transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
+    :root {
+      --bg: #1a2135;
+      --bg-dark: #131926;
+      --bg-card: #363f58;
+      --border: #3d4a60;
+      --gold: #c9a96e;
+      --red: #8b1a2e;
+      --text: #e8dfc8;
+      --text-muted: #c8b99a;
+      --text-dim: #a0aec8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: 'Crimson Text', serif; font-size: 18px; line-height: 1.7; }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { color: #e0c080; }
+
+    /* NAV */
+    nav { background: rgba(35,42,58,0.98); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; padding: 0 32px; position: sticky; top: 0; z-index: 100; backdrop-filter: blur(8px); }
+    .nav-brand { padding: 16px 0; }
+    .nav-title { font-family: 'Playfair Display', serif; font-size: 16px; color: var(--text); }
+    .nav-sub { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; margin-top: 2px; opacity: 0.7; font-style: italic; color: #c1cadd; }
+    .nav-links { display: flex; align-items: center; }
+    .nlink { padding: 20px 11px; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); cursor: pointer; border: none; background: transparent; border-bottom: 2px solid transparent; transition: all 0.2s; white-space: nowrap; font-weight: 500; text-decoration: none; display: inline-block; }
+    .nlink:hover { color: #ffffff; }
+    .nlink.on { color: #ffffff; border-bottom: 2px solid var(--gold); }
+    .nav-guide-btn { background: var(--red) !important; color: #f5e8d0 !important; border: none !important; border-bottom: none !important; margin: 10px 0 10px 6px; padding: 11px 14px !important; font-size: 11px !important; letter-spacing: 1px !important; font-family: 'Raleway', sans-serif !important; text-transform: uppercase !important; white-space: nowrap; cursor: pointer; text-decoration: none; display: inline-block; }
+    .nav-guide-btn:hover { background: #a01f36 !important; color: #fff !important; }
+    .nav-nl-btn { border: 1px solid var(--gold) !important; color: var(--gold) !important; background: #1a2135 !important; margin: 10px 0 10px 4px; padding: 11px 12px !important; font-size: 11px !important; letter-spacing: 1px !important; font-family: 'Raleway', sans-serif !important; text-transform: uppercase !important; white-space: nowrap; text-decoration: none; display: inline-block; }
+    .nav-nl-btn:hover { border-color: #ffffff !important; color: #ffffff !important; background: #2c3a50 !important; }
+
+    /* HERO */
+    .page-hero { background: var(--bg-dark); border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; min-height: 270px; }
+    .page-hero-text { padding: 32px 40px 28px; display: flex; flex-direction: column; justify-content: center; }
+    .page-hero-img { position: relative; overflow: hidden; }
+    .page-hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; animation: heroZoom 24s ease-in-out infinite alternate; transform-origin: 60% 35%; }
+    .page-hero-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to right, var(--bg-dark) 0%, rgba(19,25,38,0.35) 30%, rgba(19,25,38,0.1) 100%); }
+    @keyframes heroZoom { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.1) translate(-1.5%, -1%); } }
+    .hero-eyebrow { font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #c9a96e; margin-bottom: 14px; }
+    .hero-title { font-family: 'Playfair Display', serif; font-size: 40px; font-weight: 400; color: var(--text); margin-bottom: 12px; line-height: 1.15; opacity: 0; transform: translateY(18px); animation: heroFadeUp 0.8s ease forwards 0.15s; }
+    .hero-sub { font-family: 'Crimson Text', serif; font-size: 21px; color: var(--text-muted); max-width: 620px; font-style: italic; line-height: 1.6; opacity: 0; transform: translateY(18px); animation: heroFadeUp 0.8s ease forwards 0.4s; }
+    @keyframes heroFadeUp { to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) {
+      .page-hero-img img { animation: none; }
+      .hero-title, .hero-sub { animation: none; opacity: 1; transform: none; }
+    }
+
+    /* SHOW GRID */
+    .page-wrap { max-width: 1100px; margin: 0 auto; padding: 56px 40px 72px; }
+    .section-label { font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-dim); margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+    .shows-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .show-card { background: var(--bg-card); border: 1px solid var(--border); padding: 22px 24px; transition: border-color 0.2s, background 0.2s; display: block; }
+    .show-card:hover { border-color: var(--gold); background: #2a3248; }
+    .show-card-name { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--text); margin-bottom: 6px; line-height: 1.3; }
+    .show-card-meta { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 10px; }
+    .show-card-where { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); }
+    .platform-btn { display: inline-block; margin-top: 10px; font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); border: 1px solid rgba(201,169,110,0.5); background: transparent; padding: 6px 12px; border-radius: 2px; transition: background 0.2s, color 0.2s; text-decoration: none; }
+    .show-card:hover .platform-btn { background: var(--gold); color: var(--bg-dark); border-color: var(--gold); }
+    .coming-soon { border-style: dashed; opacity: 0.7; cursor: default; }
+    .coming-soon:hover { border-color: var(--border); background: var(--bg-card); }
+    .coming-soon .show-card-name { color: #b0b8cc; }
+    .coming-soon .show-card-where { color: #7a8090; }
+
+    /* NEWSLETTER + ETSY */
+    .cta-strip { background: var(--bg-dark); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 64px 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; max-width: 100%; }
+    .cta-block { max-width: 520px; }
+    .cta-eyebrow { font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #c9a96e; margin-bottom: 14px; }
+    .cta-title { font-family: 'Playfair Display', serif; font-size: 30px; font-weight: 400; color: var(--text); margin-bottom: 10px; line-height: 1.3; }
+    .cta-sub { font-family: 'Crimson Text', serif; font-size: 18px; font-style: italic; color: var(--text-muted); margin-bottom: 24px; line-height: 1.6; }
+    .nl-row { display: flex; gap: 0; }
+    .nl-input { background: #2c3345; border: 1px solid var(--border); color: var(--text); padding: 13px 16px; font-family: 'Crimson Text', serif; font-size: 17px; flex: 1; outline: none; }
+    .nl-input:focus { border-color: var(--gold); }
+    .nl-btn { background: var(--red); border: none; color: #f5e8d0; padding: 13px 22px; font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; white-space: nowrap; }
+    .nl-btn:hover { background: #a01f36; }
+    .nl-note { font-family: 'Raleway', sans-serif; font-size: 11px; color: #6070a0; margin-top: 10px; letter-spacing: 0.5px; }
+    .etsy-box { border: 1px solid var(--border); padding: 28px 30px; background: #1e2433; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+    .etsy-tag { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .etsy-title { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 400; color: var(--text); margin-bottom: 10px; line-height: 1.3; }
+    .etsy-desc { font-family: 'Crimson Text', serif; font-size: 17px; font-style: italic; color: var(--text-muted); line-height: 1.6; margin-bottom: 20px; }
+    .etsy-btn{ display: inline-block; background: var(--gold); color: #1a2135; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; padding: 12px 24px; font-weight: 600; text-decoration: none; text-align: center; }
+    .etsy-btn:hover { background: #e0c080; color: #1a2135; }
+
+    /* FOOTER */
+    footer { background: var(--bg-dark); border-top: 1px solid var(--border); padding: 28px 40px; text-align: center; }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-bottom: 14px; }
+    .footer-links a { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); text-decoration: none; }
+    .footer-links a:hover { color: #e0c080; }
+    .footer-brand { font-family: 'Raleway', sans-serif; font-size: 11px; color: #c1cadd; letter-spacing: 1px; margin-bottom: 10px; }
+    .footer-legal { font-family: 'Raleway', sans-serif; font-size: 15px; color: #b0bcd4; letter-spacing: 0.5px; line-height: 1.6;}
+
+    @media (max-width: 800px) {
+      nav { padding: 0 12px; flex-wrap: wrap; }
+      .nav-links { overflow-x: auto; width: 100%; padding-bottom: 2px; }
+      .nlink { padding: 14px 10px; font-size: 11px; }
+      .nav-guide-btn, .nav-nl-btn { font-size: 11px !important; padding: 8px 12px !important; }
+      .page-hero { grid-template-columns: 1fr; min-height: 0; }
+      .page-hero-text { padding: 24px 20px 18px; }
+      .page-hero-img { height: 140px; }
+      .page-hero-img::after { background: linear-gradient(to bottom, rgba(19,25,38,0.2) 0%, rgba(19,25,38,0.1) 100%); }
+      .hero-title { font-size: 28px; }
+      .hero-sub { font-size: 18px; }
+      .page-wrap { padding: 36px 20px 56px; }
+      .cta-strip { grid-template-columns: 1fr; padding: 40px 20px; gap: 36px; }
+      footer { padding: 24px 20px; }
+    }
+  
+
+  
+
+/* AGGRESSIVE Mobile optimization - SMALLER sizes */
+@media (max-width: 480px) {
+  /* Make logo TINY on mobile */
+  .nav-brand,
+  .nav-brand img {
+    height: 40px !important;
+    width: auto !important;
+    max-width: 100% !important;
+  }
+  
+/* Reduce nav padding and gaps */
+  .site-nav-std {
+    padding: 6px 12px !important;
+    gap: 4px !important;
+  }
+  
+  .nav-links {
+    gap: 4px !important;
+  }
+  
+  /* Smaller nav text */
+  .nlink {
+    font-size: 11px !important;
+    padding: 12px 6px !important;
   }
 }
-</script>
+@media (max-width: 480px) {
+  /* Make logo smaller on mobile */
+  .nav-brand img {
+    height: 50px !important;
+  }
+  
+/* Reduce nav padding */
+  .site-nav-std {
+    padding: 8px 16px !important;
+  }
+}
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "British Family Sagas",
-  "description": "Sweeping multi-generational British family drama, and where to watch each show in the US.",
-  "url": "https://britishtvhub.com/family-sagas.html",
-  "numberOfItems": 6,
-  "itemListElement": [
-    {"@type":"ListItem","position":1,"item":{"@type":"TVSeries","name":"Downton Abbey","description":"The Crawley family and the servants who keep their estate running navigate the social upheavals of the early 20th century.","startDate":"2010","endDate":"2015","numberOfSeasons":6,"actor":[{"@type":"Person","name":"Hugh Bonneville"},{"@type":"Person","name":"Michelle Dockery"},{"@type":"Person","name":"Maggie Smith"}],"genre":["Drama","Period"],"countryOfOrigin":{"@type":"Country","name":"United Kingdom"}}},
-    {"@type":"ListItem","position":2,"item":{"@type":"TVSeries","name":"The Forsytes","description":"A new adaptation of John Galsworthy's novels following four generations of a formidable Victorian-era stockbroking family.","startDate":"2025","genre":["Drama","Period"],"countryOfOrigin":{"@type":"Country","name":"United Kingdom"}}},
-    {"@type":"ListItem","position":3,"item":{"@type":"TVSeries","name":"All Creatures Great and Small","description":"A young vet joins the Skeldale House practice in the Yorkshire Dales, becoming part of the Farnon household's found family.","startDate":"2020","actor":[{"@type":"Person","name":"Nicholas Ralph"},{"@type":"Person","name":"Samuel West"}],"genre":["Drama","Period"],"countryOfOrigin":{"@type":"Country","name":"United Kingdom"}}},
-    {"@type":"ListItem","position":4,"item":{"@type":"TVSeries","name":"Poldark","description":"Ross Poldark and his descendants navigate fortune, rivalry, and love across generations in 18th-century Cornwall.","startDate":"2015","endDate":"2019","numberOfSeasons":5,"actor":[{"@type":"Person","name":"Aidan Turner"},{"@type":"Person","name":"Eleanor Tomlinson"}],"genre":["Drama","Period"],"countryOfOrigin":{"@type":"Country","name":"United Kingdom"}}},
-    {"@type":"ListItem","position":5,"item":{"@type":"TVSeries","name":"Upstairs, Downstairs","description":"The Bellamy family and their servants at 165 Eaton Place, across three decades of change from the Edwardian era through WWI.","startDate":"1971","endDate":"1975","numberOfSeasons":5,"genre":["Drama","Period"],"countryOfOrigin":{"@type":"Country","name":"United Kingdom"}}},
-    {"@type":"ListItem","position":6,"item":{"@type":"TVSeries","name":"Brideshead Revisited","description":"The decline of the aristocratic, devoutly Catholic Flyte family, seen through the eyes of an outsider drawn into their world.","startDate":"1981","numberOfSeasons":1,"actor":[{"@type":"Person","name":"Jeremy Irons"},{"@type":"Person","name":"Anthony Andrews"}],"genre":["Drama","Period"],"countryOfOrigin":{"@type":"Country","name":"United Kingdom"}}}
-  ]
+@media (max-width: 768px) {
+  /* Tablet: medium logo */
+  .nav-brand img {
+    height: 60px !important;
+  }
+  
 }
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://britishtvhub.com/"},
-    {"@type": "ListItem", "position": 2, "name": "Shows", "item": "https://britishtvhub.com/shows.html"},
-    {"@type": "ListItem", "position": 3, "name": "British Family Sagas", "item": "https://britishtvhub.com/family-sagas.html"}
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What makes a show a \"family saga\"?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A family saga follows one family — or two rival families — across years or generations, tracing how fortune, class, and relationships shift over time. It's less about a single plot than about watching a family change as the world around it changes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which family saga shows are streaming on BritBox?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Downton Abbey, All Creatures Great and Small, the original Upstairs, Downstairs, and Brideshead Revisited are all available on BritBox in the US."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is The Forsytes based on a book?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. The Forsytes is a new adaptation of John Galsworthy's The Forsyte Saga, the novel sequence that won Galsworthy the Nobel Prize in Literature."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What should I watch after Downton Abbey?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The original Upstairs, Downstairs covers similar ground with the same above-stairs/below-stairs structure, and All Creatures Great and Small offers a gentler, rural take on found family across generations."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are Poldark and The Forsytes connected?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Not in story, but in pedigree: The Forsytes comes from Poldark's creator, Debbie Horsfield, who returns to the family-saga genre with a new adaptation of Galsworthy's novels."
-      }
-    }
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;500;600&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
+
+/* Hide eyebrows on mobile */
+@media (max-width: 768px) {
+  .hero-eyebrow,
+  .page-hero-eyebrow,
+  [class*="eyebrow"] {
+    display: none !important;
+  }
+}
+
+.site-card{border-radius:12px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.site-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,0.3);border-color:#c9a96e;}
+</style>
+<link rel="stylesheet" href="/listing-shared.css">
 
 
 
@@ -183,8 +265,59 @@ gtag('config', 'G-P1L8CVNKS6');
 
 
 
+<style>
+.continue-reading{margin:64px auto 56px;max-width:1100px;}
+.cr-heading{font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--text);margin:0 0 10px;}
+.cr-sub{font-family:'Crimson Text',serif;font-style:italic;font-size:15px;color:var(--text-muted);margin:0 0 36px;}
+.cr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;}
+@media (max-width:860px){.cr-grid{grid-template-columns:1fr;}}
+.cr-card{display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid var(--border);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.cr-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 12px 32px rgba(0,0,0,0.3);}
+.cr-body{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;}
+.cr-title{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text);margin:0 0 10px;line-height:1.3;}
+.cr-desc{font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;}
+.cr-link{ display:inline-block; align-self:flex-start; margin-top:auto; font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #1a2135; background: var(--gold); border-radius: 2px; padding: 12px 24px; text-decoration: none; }
+</style>
+<style>
+.genre-chip{font-family:'Raleway',sans-serif;font-size: 11px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;background:#c9a96e;color:#1a2332;padding: 12px 24px;text-decoration:none;border-radius:3px;display:inline-block;border:1px solid #c9a96e;transition:transform .15s ease,background .15s ease;}
+.genre-chip:hover{background:#dab870;transform:translateY(-2px);}
+</style>
+<style>
+.editorial-card{ max-width: 1100px; margin: 0 auto 60px; background: linear-gradient(135deg,#3a4566 0%,#28304e 100%); border: 1px solid #5a6a90; border-radius: 12px; padding: 40px 44px; text-align: left; display: flex; gap: 44px; align-items: center; box-shadow: 0 12px 36px rgba(0,0,0,0.45); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+    .editorial-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.3); }
+.editorial-card-logo{width:92px;height:92px;object-fit:contain;flex-shrink:0;}
+.editorial-card-divider{width:44px;height:2px;background:#c9a96e;margin:10px 0 16px;border:none;}
+.editorial-card-stat{display:flex;align-items:baseline;gap:10px;margin-top:20px;}
+.editorial-card-stat .stat-num{font-family:'Playfair Display',serif;font-size:32px;color:#c9a96e;line-height:1;}
+.editorial-card-stat .stat-label{font-family:'Raleway',sans-serif;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#a8a494;}
+/* Nav link underline on hover + sticky shrink */
+.nlink{position:relative;}
+.nlink::after{content:'';position:absolute;left:11px;right:11px;bottom:8px;height:2px;background:#c9a96e;transform:scaleX(0);transform-origin:left;transition:transform .25s cubic-bezier(.4,0,.2,1);}
+.nlink:hover::after{transform:scaleX(1);}
+.nlink.on::after{transform:scaleX(1);}
+.nav-brand img{transition:height .25s ease, filter .3s ease !important;}
+nav.site-nav-std.nav-scrolled .nav-brand img{height:48px !important;}
+nav.site-nav-std.nav-scrolled .nlink{padding-top:12px !important;padding-bottom:12px !important;}
+nav.site-nav-std{transition:box-shadow .25s ease;}
+nav.site-nav-std.nav-scrolled{box-shadow:0 6px 18px rgba(0,0,0,0.35);}
+@media (prefers-reduced-motion: reduce){
+  .nlink::after{transition:none;}
+  nav.site-nav-std .nav-brand img,nav.site-nav-std .nlink{transition:none;}
+}
+.hero-divider{width:0;height:3px;background:#c9a96e;margin:0 auto 40px;border:none;border-radius:2px;transition:width .8s cubic-bezier(.4,0,.2,1);}
+.hero-divider.hd-visible{width:60px;}
+.editorial-card.ec-hidden{opacity:0;transform:translateY(30px);}
+.editorial-card{transition:opacity .7s ease,transform .7s ease,box-shadow .2s ease,border-color .2s ease;}
+@media (prefers-reduced-motion: reduce){
+  .hero-divider{transition:none;width:60px;}
+  .editorial-card.ec-hidden{opacity:1;transform:none;}
+}
+@media (max-width:600px){
+  .editorial-card{flex-direction:column;align-items:flex-start;padding:30px;gap:20px;}
+  .editorial-card-logo{width:72px;height:72px;}
+}
+</style>
 
-<link rel="stylesheet" href="/listing-shared.css">
 
 <style>
 /* ===== Mobile hamburger menu (overrides older wrap-based mobile nav) ===== */
@@ -318,7 +451,6 @@ gtag('config', 'G-P1L8CVNKS6');
 <body>
 <a class="hub-skip-link" href="#hub-content-start">Skip to content</a>
     
-    
 
 <nav class="site-nav-std" aria-label="Main navigation">
   <div class="nav-top-row">
@@ -411,351 +543,62 @@ document.addEventListener('click', function(e){
   }
 });
 </script>
-<div class="breadcrumb-container">
-  <div class="breadcrumb page-body">
-    <span class="breadcrumb-item"><a href="/">Home</a></span>
-    <span class="breadcrumb-separator">/</span>
-    <span class="breadcrumb-item"><a href="/shows.html">Shows</a></span>
-    <span class="breadcrumb-separator">/</span>
-    <span class="breadcrumb-item active">British Family Sagas</span>
+
+<link rel="stylesheet" href="/hub-pages.css">
+<!-- HERO -->
+<div class="page-hero lib-hero">
+  <div class="page-hero-text">
+    <h1 class="hero-title" id="hub-content-start" tabindex="-1">British Family Sagas</h1>
+    <p class="hero-sub">Big families, old houses and a great deal of history, with where to stream each one in the US.</p>
+    <div class="ww-jump" role="navigation" aria-label="On this page"><a href="#the-list">The sagas</a><a href="#books">From the page</a><a href="#faq">Questions</a></div>
   </div>
-</div>
-<div style="position:relative;overflow:hidden;min-height:400px;display:flex;align-items:center;border-bottom:1px solid rgba(201,168,76,0.15);">
-  <img src="/family-sagas-hero.webp" alt="An antique embossed leather family album on a wooden table beside a lace curtain" style="position:absolute;right:0;top:0;width:55%;height:100%;object-fit:cover;object-position:center;filter:brightness(1.05);">
-  <div style="position:absolute;inset:0;background:linear-gradient(to right,#1a2332 40%,rgba(26,35,50,0.75) 60%,rgba(26,35,50,0.05) 100%);"></div>
-  <div style="position:relative;z-index:2;padding:56px 40px 40px;max-width:620px;">
-    <div class="hero-eyebrow">Guides &middot; Period Drama</div>
-    <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4.5vw,3.6rem);font-weight:700;color:var(--cream);line-height:1.15;margin-bottom:1.5rem;" id="hub-content-start" tabindex="-1">British <em style="font-style:italic;color:var(--gold-light);">Family Sagas</em></h1>
-    <p class="hero-intro">Some stories need more than one season, or one generation, to tell properly. These are the British dramas &mdash; and the novels behind them &mdash; that follow a family through fortune, scandal, and change, and where to find each one in the US.</p>
-  </div>
-</div>
-<div class="jump-nav">
-  <div class="jump-nav-inner">
-    <span class="jump-label">Jump to</span>
-    <a href="#downton-abbey">Downton Abbey</a>
-    <a href="#the-forsytes">The Forsytes</a>
-    <a href="#all-creatures">All Creatures Great and Small</a>
-    <a href="#poldark">Poldark</a>
-    <a href="#upstairs-downstairs">Upstairs, Downstairs</a>
-    <a href="#the-page">From the Page</a>
-    <a href="#where-to-watch">Streaming Guide</a>
-    <a href="#faq">FAQ</a>
-  </div>
-</div>
-<div class="page-body">
-<div class="hub-card"><div style="max-width:760px;margin:0 0 2.5rem;">
-  <h2 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--cream);margin:0 0 0.75rem;">What Makes a Great <em style="font-style:italic;color:var(--gold-light);">Family Saga</em>?</h2>
-  <p style="font-size:1.05rem;color:var(--text-light);line-height:1.75;margin:0;">The best family sagas aren't really about any single event &mdash; they're about watching a family change shape over years, or generations, as the world around them shifts. Money comes and goes, marriages are made for the wrong reasons, and the house itself often outlasts everyone who lives in it.</p>
-</div></div>
-
-  <div class="section-header" id="downton-abbey">
-    <h2>1. Downton <em>Abbey</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-essential">Fan Favourite</div>
-        <h3 class="show-title">Downton Abbey</h3>
-        <div class="show-meta">2010–2015 <span>·</span> ITV <span>·</span> BritBox</div>
-        <p class="show-desc">Julian Fellowes' Edwardian saga follows the aristocratic Crawley family and the servants who keep their estate running, across the social upheavals of the early 20th century, from the sinking of the Titanic through the aftermath of WWI.</p>
-        <div class="show-tags"><span class="tag">Edwardian era</span><span class="tag">6 series</span><span class="tag">Aristocrats & servants</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Family</span><span class="aside-val">The Crawleys</span></div><div class="aside-row"><span class="aside-key">Setting</span><span class="aside-val">Yorkshire country estate</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">First-time family saga viewers</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Warm, soapy, ensemble-driven</span></div><div class="aside-row"><span class="aside-key">Similar Shows</span><span class="aside-val">Upstairs, Downstairs</span></div><div class="aside-row"><span class="aside-key">Available On</span><span class="aside-val">BritBox</span></div>
-        <a href="https://www.amazon.com/Downton-Abbey-Complete-Hugh-Bonneville/dp/B08HBJR4N1?tag=britishtvhub-20" class="aside-link">Buy the Series &rarr;</a>
-        <a href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" class="aside-link-secondary">Watch via BritBox on Prime Video &rarr;</a>
-        <a href="/shows/downton-abbey.html" class="aside-link-secondary">Full Show Guide &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-
-  <div class="section-header" id="the-forsytes">
-    <h2>2. The <em>Forsytes</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-new">New for 2026</div>
-        <h3 class="show-title">The Forsytes</h3>
-        <div class="show-meta">2025–2026 <span>·</span> Channel 5 <span>·</span> PBS Masterpiece</div>
-        <p class="show-desc">Poldark creator Debbie Horsfield returns to the genre with a reimagining of John Galsworthy's The Forsyte Saga, set as a prequel to the novels and following four generations of a formidable Victorian-era stockbroking family caught between duty and desire.</p>
-        <div class="show-tags"><span class="tag">Victorian era</span><span class="tag">From Poldark's creator</span><span class="tag">Based on Galsworthy's novels</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Family</span><span class="aside-val">The Forsytes</span></div><div class="aside-row"><span class="aside-key">Setting</span><span class="aside-val">Victorian London</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Poldark & Downton fans wanting something new</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Sweeping, romantic, ambitious</span></div><div class="aside-row"><span class="aside-key">Similar Shows</span><span class="aside-val">Poldark, Downton Abbey</span></div><div class="aside-row"><span class="aside-key">Available On</span><span class="aside-val">PBS Masterpiece</span></div>
-        <a href="https://amzn.to/4zyAYx6" class="aside-link">Get the Book &rarr;</a>
-        <a href="https://www.pbs.org/passport" class="aside-link-secondary">Watch on PBS Masterpiece &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-
-  <div class="section-header" id="all-creatures">
-    <h2>3. All Creatures <em>Great and Small</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Found Family</div>
-        <h3 class="show-title">All Creatures Great and Small</h3>
-        <div class="show-meta">2020–present <span>·</span> Channel 5 <span>·</span> BritBox</div>
-        <p class="show-desc">Based on James Herriot's memoirs, a young vet joins the Skeldale House practice in the Yorkshire Dales and gradually becomes part of the Farnon household's found family, across the changing decades leading into WWII.</p>
-        <div class="show-tags"><span class="tag">Yorkshire Dales</span><span class="tag">Based on James Herriot</span><span class="tag">6 seasons</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Family</span><span class="aside-val">The Farnon household</span></div><div class="aside-row"><span class="aside-key">Setting</span><span class="aside-val">1930s–40s Yorkshire Dales</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Gentler, rural found-family stories</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Cozy, heartwarming</span></div><div class="aside-row"><span class="aside-key">Similar Shows</span><span class="aside-val">Cranford</span></div><div class="aside-row"><span class="aside-key">Available On</span><span class="aside-val">BritBox</span></div>
-        <a href="https://www.amazon.com/s?k=All+Creatures+Great+and+Small+TV+series&tag=britishtvhub-20" class="aside-link">Buy the Series &rarr;</a>
-        <a href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" class="aside-link-secondary">Watch via BritBox on Prime Video &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-
-  <div class="section-header" id="poldark">
-    <h2>4. <em>Poldark</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Rival Families</div>
-        <h3 class="show-title">Poldark</h3>
-        <div class="show-meta">2015–2019 <span>·</span> BBC <span>·</span> PBS Masterpiece</div>
-        <p class="show-desc">Based on Winston Graham's novels, Ross Poldark returns from war to a ruined estate and a lost love, and the generations that follow him and his rivals, the Warleggans, play out across 18th-century Cornwall.</p>
-        <div class="show-tags"><span class="tag">18th-century Cornwall</span><span class="tag">Based on Winston Graham</span><span class="tag">5 series</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Families</span><span class="aside-val">Poldark & Warleggan</span></div><div class="aside-row"><span class="aside-key">Setting</span><span class="aside-val">Cornwall coast</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Sweeping romance & rivalry</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Romantic, dramatic, scenic</span></div><div class="aside-row"><span class="aside-key">Similar Shows</span><span class="aside-val">The Forsytes</span></div><div class="aside-row"><span class="aside-key">Available On</span><span class="aside-val">PBS Masterpiece</span></div>
-        <a href="https://www.amazon.com/Poldark-Seasons-Complete-Collection-Masterpiece/dp/B07TNVXKJH?tag=britishtvhub-20" class="aside-link">Buy the Series &rarr;</a>
-        <a href="https://www.pbs.org/passport" class="aside-link-secondary">Watch on PBS Masterpiece &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-
-  <div class="section-header" id="upstairs-downstairs">
-    <h2>5. Upstairs, <em>Downstairs</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">The Original</div>
-        <h3 class="show-title">Upstairs, Downstairs</h3>
-        <div class="show-meta">1971–1975 <span>·</span> ITV <span>·</span> BritBox</div>
-        <p class="show-desc">The original above-stairs, below-stairs family saga, following the Bellamy family and their servants at 165 Eaton Place across three decades of change, from the Edwardian era through WWI and beyond.</p>
-        <div class="show-tags"><span class="tag">Belgravia townhouse</span><span class="tag">5 series</span><span class="tag">The template for Downton</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Family</span><span class="aside-val">The Bellamys</span></div><div class="aside-row"><span class="aside-key">Setting</span><span class="aside-val">Belgravia, London</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Downton fans wanting the original</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Classic, character-driven</span></div><div class="aside-row"><span class="aside-key">Similar Shows</span><span class="aside-val">Downton Abbey</span></div><div class="aside-row"><span class="aside-key">Available On</span><span class="aside-val">BritBox</span></div>
-        <a href="https://www.amazon.com/s?k=Upstairs+Downstairs+1971+TV+series&tag=britishtvhub-20" class="aside-link">Buy the Series &rarr;</a>
-        <a href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" class="aside-link-secondary">Watch via BritBox on Prime Video &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-
-  <div class="section-header" id="hidden-gem-family-saga">
-    <h2>Hidden Gem: <em>Brideshead Revisited</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Hidden Gem</div>
-        <h3 class="show-title">Brideshead Revisited</h3>
-        <div class="show-meta">1981 <span>·</span> ITV <span>·</span> BritBox</div>
-        <p class="show-desc">Evelyn Waugh's novel, adapted as a landmark miniseries, follows the decline of the aristocratic, devoutly Catholic Flyte family across two generations, seen through the eyes of an outsider drawn into their world at Oxford and beyond.</p>
-        <div class="show-tags"><span class="tag">Oxford & country estate</span><span class="tag">Miniseries</span><span class="tag">Based on Evelyn Waugh</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Family</span><span class="aside-val">The Flytes</span></div><div class="aside-row"><span class="aside-key">Setting</span><span class="aside-val">Oxford & a country estate</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Literary, melancholic drama</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Elegiac, atmospheric</span></div><div class="aside-row"><span class="aside-key">Similar Shows</span><span class="aside-val">The Forsytes</span></div><div class="aside-row"><span class="aside-key">Available On</span><span class="aside-val">BritBox</span></div>
-        <a href="https://amzn.to/45E5FDk" class="aside-link">Get the Book &rarr;</a>
-        <a href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" class="aside-link-secondary">Watch via BritBox on Prime Video &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="section-header" id="the-page">
-    <h2>From the <em>Page</em></h2>
-    <p>The novels behind the genre &mdash; several of these are the source material for the shows above.</p>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">The Original Saga</div>
-        <h3 class="show-title">The Forsyte Saga <span style="font-weight:400;">by John Galsworthy</span></h3>
-        <div class="show-meta">1906–1921 <span>·</span> Nine novels & interludes</div>
-        <p class="show-desc">The sprawling original: three generations of the wealthy Forsyte family across Victorian and Edwardian England, now reimagined as a prequel in The Forsytes on PBS Masterpiece. Galsworthy won the Nobel Prize in Literature for his body of work.</p>
-        <div class="show-tags"><span class="tag">Nobel Prize–winning author</span><span class="tag">Source for The Forsytes</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Author</span><span class="aside-val">John Galsworthy</span></div><div class="aside-row"><span class="aside-key">Family</span><span class="aside-val">The Forsytes</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Readers who loved The Forsytes</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Wry, sweeping, satirical</span></div>
-        <a href="https://amzn.to/4zyAYx6" class="aside-link">Get the Book &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Source Material</div>
-        <h3 class="show-title">The Poldark Novels <span style="font-weight:400;">by Winston Graham</span></h3>
-        <div class="show-meta">1945–2002 <span>·</span> Twelve novels</div>
-        <p class="show-desc">The source material for the Poldark TV series: twelve novels following Ross Poldark and his descendants through fortune, rivalry, and love in Cornwall, written across more than five decades.</p>
-        <div class="show-tags"><span class="tag">Source for Poldark</span><span class="tag">12-book series</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Author</span><span class="aside-val">Winston Graham</span></div><div class="aside-row"><span class="aside-key">Family</span><span class="aside-val">Poldark & Warleggan</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Readers who loved the Poldark series</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Romantic, dramatic</span></div>
-        <a href="https://amzn.to/4hL6jpU" class="aside-link">Get the Book &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">WWII-Era Saga</div>
-        <h3 class="show-title">The Cazalet Chronicles <span style="font-weight:400;">by Elizabeth Jane Howard</span></h3>
-        <div class="show-meta">1990–2013 <span>·</span> Five novels</div>
-        <p class="show-desc">A five-book saga following the extended Cazalet family &mdash; three generations of them &mdash; through the years surrounding WWII, praised for its close, unsentimental attention to family life.</p>
-        <div class="show-tags"><span class="tag">WWII era</span><span class="tag">5-book series</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Author</span><span class="aside-val">Elizabeth Jane Howard</span></div><div class="aside-row"><span class="aside-key">Family</span><span class="aside-val">The Cazalets</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Fans of Call the Midwife-era England</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Warm, intimate, unsentimental</span></div>
-        <a href="https://amzn.to/4wACw6P" class="aside-link">Get the Book &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Literary Classic</div>
-        <h3 class="show-title">Brideshead Revisited <span style="font-weight:400;">by Evelyn Waugh</span></h3>
-        <div class="show-meta">1945 <span>·</span> Novel</div>
-        <p class="show-desc">The novel behind the 1981 miniseries above: an outsider's view of the aristocratic, Catholic Flyte family's slow decline, and one of the defining British novels of the 20th century.</p>
-        <div class="show-tags"><span class="tag">Source for Brideshead Revisited</span><span class="tag">20th-century classic</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Author</span><span class="aside-val">Evelyn Waugh</span></div><div class="aside-row"><span class="aside-key">Family</span><span class="aside-val">The Flytes</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Readers who loved the miniseries</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Elegiac, literary</span></div>
-        <a href="https://amzn.to/45E5FDk" class="aside-link">Get the Book &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="section-header" id="where-to-watch">
-    <h2>Where to <em>Stream</em> in the US</h2>
-    <p>Every saga on this page lives on BritBox or PBS Masterpiece.</p>
-  </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:0 0 2rem;">
-    <a href="/britbox.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/britbox-guide-card.webp" alt="BritBox Guide" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">BritBox Guide</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;">Home to Downton Abbey, All Creatures Great and Small, Upstairs Downstairs, and Brideshead Revisited.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-    <a href="/masterpiece2026.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/masterpiece-hero.webp" alt="PBS Masterpiece Guide" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">PBS Masterpiece Guide</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;">Home to The Forsytes and Poldark.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-    <a href="/streaming.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/streaming-hero.webp" alt="Full Streaming Guide" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Full Streaming Guide</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;">Every service British TV Hub recommends, all in one place.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-  </div>
-
-  <hr class="section-divider" style="border:none;border-top:1px solid rgba(201,168,76,0.15);margin:2rem 0;">
-
-  <div class="section-header">
-    <h2>Explore <em>More</em></h2>
-  </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:0 0 2rem;">
-    <a href="/british-period-dramas.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/cozy-hero.webp" alt="British Period Dramas" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">British Period Dramas</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;">The full lineup of British period drama, beyond just family sagas.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-    <a href="/page-to-screen.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/page-to-screen-hero.webp" alt="From Page to Screen" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">From Page to Screen</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;">More British novels adapted for television, beyond the sagas here.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-    <a href="/sunday-night-dramas.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/sunday-night-dramas-hero.webp" alt="Sunday Night Dramas" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Sunday Night Dramas</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;">The unhurried, cozy dramas made for a slow Sunday evening.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-  </div>
-
-  <hr class="section-divider" style="border:none;border-top:1px solid rgba(201,168,76,0.15);margin:2rem 0;">
-
-  <div class="hub-card"><div class="section-header" id="faq">
-    <h2>What Readers <em>Ask Most</em></h2>
-      </div>
-  <div style="max-width:760px;margin:0 0 2rem;border-top:1px solid rgba(201,168,76,0.15);">
-    <div style="padding:22px 0;border-bottom:1px solid rgba(201,168,76,0.15);">
-      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:var(--cream);margin:0 0 8px;">What makes a show a &ldquo;family saga&rdquo;?</h3>
-      <p style="font-size:16px;color:var(--text-light);line-height:1.7;margin:0;">A family saga follows one family &mdash; or two rival families &mdash; across years or generations, tracing how fortune, class, and relationships shift over time. It's less about a single plot than about watching a family change as the world around it changes.</p>
-    </div>
-    <div style="padding:22px 0;border-bottom:1px solid rgba(201,168,76,0.15);">
-      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:var(--cream);margin:0 0 8px;">Which family saga shows are streaming on BritBox?</h3>
-      <p style="font-size:16px;color:var(--text-light);line-height:1.7;margin:0;"><a href="#downton-abbey" style="color:var(--gold);">Downton Abbey</a>, <a href="#all-creatures" style="color:var(--gold);">All Creatures Great and Small</a>, the original <a href="#upstairs-downstairs" style="color:var(--gold);">Upstairs, Downstairs</a>, and <a href="#hidden-gem-family-saga" style="color:var(--gold);">Brideshead Revisited</a> are all available on BritBox in the US.</p>
-    </div>
-    <div style="padding:22px 0;border-bottom:1px solid rgba(201,168,76,0.15);">
-      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:var(--cream);margin:0 0 8px;">Is The Forsytes based on a book?</h3>
-      <p style="font-size:16px;color:var(--text-light);line-height:1.7;margin:0;">Yes. <a href="#the-forsytes" style="color:var(--gold);">The Forsytes</a> is a new adaptation of John Galsworthy's The Forsyte Saga, the novel sequence that won Galsworthy the Nobel Prize in Literature.</p>
-    </div>
-    <div style="padding:22px 0;border-bottom:1px solid rgba(201,168,76,0.15);">
-      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:var(--cream);margin:0 0 8px;">What should I watch after Downton Abbey?</h3>
-      <p style="font-size:16px;color:var(--text-light);line-height:1.7;margin:0;">The original <a href="#upstairs-downstairs" style="color:var(--gold);">Upstairs, Downstairs</a> covers similar ground with the same above-stairs/below-stairs structure, and <a href="#all-creatures" style="color:var(--gold);">All Creatures Great and Small</a> offers a gentler, rural take on found family across generations.</p>
-    </div>
-    <div style="padding:22px 0;">
-      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:var(--cream);margin:0 0 8px;">Are Poldark and The Forsytes connected?</h3>
-      <p style="font-size:16px;color:var(--text-light);line-height:1.7;margin:0;">Not in story, but in pedigree: <a href="#the-forsytes" style="color:var(--gold);">The Forsytes</a> comes from <a href="#poldark" style="color:var(--gold);">Poldark</a>'s creator, Debbie Horsfield, who returns to the family-saga genre with a new adaptation of Galsworthy's novels.</p>
-    </div>
-  </div></div>
-
-  <p style="font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:0.08em;color:var(--text-muted);text-align:center;padding:2rem 0 1rem;line-height:1.8;">
-    Affiliate disclosure: British TV Hub is a participant in the Amazon Associates program and earns from qualifying purchases. Some links on this page may be affiliate links to BritBox. This never affects the recommendations &mdash; these are genuine editorial favourites.
-  </p>
-
+  <div class="page-hero-img"><img src="/family-sagas-hero.webp" alt="An antique embossed leather family album on a wooden table beside a lace curtain" fetchpriority="high"></div>
 </div>
 
+<section class="lib-wrap" id="the-list" aria-labelledby="h13">
+  <h2 id="h13">The sagas</h2>
+  <ul class="tt-list tt-more">
+    <li class="tt-item" id="downton-abbey"><div class="tt-main"><h3><a href="/shows/downton-abbey.html">Downton Abbey</a></h3><p class="ww-r tt-meta">2010–2015</p><p>The Crawley family and the servants who keep their Yorkshire estate running, from the sinking of the Titanic to the 1920s. Written by Julian Fellowes.</p><p class="ww-r tt-best">Best for: First-time family saga viewers</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: Downton Abbey (opens in a new tab)">Watch on BritBox</a><a href="/shows/downton-abbey.html" aria-label="Full guide: Downton Abbey">Full guide</a><a href="https://www.amazon.com/Downton-Abbey-Complete-Hugh-Bonneville/dp/B08HBJR4N1?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Buy the series: Downton Abbey (opens in a new tab)">Buy the series</a><a href="/shows-like-downton-abbey-tv.html" aria-label="Shows like this: Downton Abbey">Shows like this</a></div></li>
+    <li class="tt-item" id="the-forsytes"><div class="tt-main"><h3><a href="/shows/the-forsytes.html">The Forsytes</a></h3><p class="ww-r tt-meta">2025–present</p><p>Poldark creator Debbie Horsfield returns to the genre with a reimagining of John Galsworthy's The Forsyte Saga, set as a prequel to the novels and following four generations of a formidable Victorian-era stockbroking family caught between duty and desire.</p><p class="ww-r tt-best">Best for: Poldark &amp; Downton fans wanting something new</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/cf297d60-2200-420a-b036-5b78d653da5a?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on PBS Masterpiece: The Forsytes (opens in a new tab)">Watch on PBS Masterpiece</a><a href="/shows/the-forsytes.html" aria-label="Full guide: The Forsytes">Full guide</a></div></li>
+    <li class="tt-item" id="all-creatures"><div class="tt-main"><h3><a href="/shows/all-creatures-great-and-small.html">All Creatures Great and Small</a></h3><p class="ww-r tt-meta">2020–present</p><p>A young vet joins a practice in the Yorkshire Dales in the 1930s and gradually becomes part of the Farnon household. Based on James Herriot’s books.</p><p class="ww-r tt-best">Best for: Gentler, rural found-family stories</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/cf297d60-2200-420a-b036-5b78d653da5a?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on PBS Masterpiece: All Creatures Great and Small (opens in a new tab)">Watch on PBS Masterpiece</a><a href="/shows/all-creatures-great-and-small.html" aria-label="Full guide: All Creatures Great and Small">Full guide</a><a href="https://www.amazon.com/s?k=All+Creatures+Great+and+Small+TV+series&amp;tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Buy the series: All Creatures Great and Small (opens in a new tab)">Buy the series</a><a href="/shows-like-all-creatures-great-and-small-tv.html" aria-label="Shows like this: All Creatures Great and Small">Shows like this</a></div></li>
+    <li class="tt-item" id="poldark"><div class="tt-main"><h3><a href="/shows/poldark.html">Poldark</a></h3><p class="ww-r tt-meta">2015–2019</p><p>Based on Winston Graham's novels, Ross Poldark returns from war to a ruined estate and a lost love, and the generations that follow him and his rivals, the Warleggans, play out across 18th-century Cornwall.</p><p class="ww-r tt-best">Best for: Sweeping romance &amp; rivalry</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/cf297d60-2200-420a-b036-5b78d653da5a?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on PBS Masterpiece: Poldark (opens in a new tab)">Watch on PBS Masterpiece</a><a href="/shows/poldark.html" aria-label="Full guide: Poldark">Full guide</a><a href="https://www.amazon.com/Poldark-Seasons-Complete-Collection-Masterpiece/dp/B07TNVXKJH?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Buy the series: Poldark (opens in a new tab)">Buy the series</a><a href="/shows-like-poldark-tv.html" aria-label="Shows like this: Poldark">Shows like this</a></div></li>
+    <li class="tt-item" id="upstairs-downstairs"><div class="tt-main"><h3>Upstairs, Downstairs</h3><p class="ww-r tt-meta">1971–1975</p><p>The Bellamy family and their servants at 165 Eaton Place, from 1903 to 1930. If you love Downton Abbey, this is where to go next.</p><p class="ww-r tt-best">Best for: Downton fans wanting the original</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: Upstairs, Downstairs (opens in a new tab)">Watch on BritBox</a><a href="https://www.amazon.com/s?k=Upstairs+Downstairs+1971+TV+series&amp;tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Buy the series: Upstairs, Downstairs (opens in a new tab)">Buy the series</a></div></li>
+    <li class="tt-item" id="hidden-gem-family-saga"><div class="tt-main"><h3>Brideshead Revisited</h3><p class="ww-r tt-meta">1981</p><p>Evelyn Waugh's novel, adapted as a landmark miniseries, follows the decline of the aristocratic, devoutly Catholic Flyte family across two generations, seen through the eyes of an outsider drawn into their world at Oxford and beyond.</p><p class="ww-r tt-best">Best for: Literary, melancholic drama</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: Brideshead Revisited (opens in a new tab)">Watch on BritBox</a></div></li>
+  </ul>
+</section>
+
+<section class="lib-wrap" id="books" aria-labelledby="h14">
+  <h2 id="h14">From the page</h2>
+  <ul class="tt-list tt-more">
+    <li class="tt-item" id="the-forsyte-saga"><div class="tt-main"><h3>The Forsyte Saga</h3><p class="ww-r tt-meta">By John Galsworthy</p><p>Three novels and two linking interludes about a wealthy London family, published between 1906 and 1921. Galsworthy won the Nobel Prize in Literature in 1932.</p></div><div class="tt-links"><a class="ww-btn" href="https://amzn.to/4zyAYx6" target="_blank" rel="noopener sponsored" aria-label="Get the book: The Forsyte Saga (opens in a new tab)">Get the book</a></div></li>
+    <li class="tt-item" id="the-poldark-novels"><div class="tt-main"><h3>The Poldark Novels</h3><p class="ww-r tt-meta">By Winston Graham</p><p>Twelve novels, written between 1945 and 2002, that follow Ross Poldark and his family through love and rivalry in Cornwall.</p></div><div class="tt-links"><a class="ww-btn" href="https://amzn.to/4hL6jpU" target="_blank" rel="noopener sponsored" aria-label="Get the book: The Poldark Novels (opens in a new tab)">Get the book</a></div></li>
+    <li class="tt-item" id="the-cazalet-chronicles"><div class="tt-main"><h3>The Cazalet Chronicles</h3><p class="ww-r tt-meta">By Elizabeth Jane Howard</p><p>Five novels about one extended English family in the years around World War II.</p></div><div class="tt-links"><a class="ww-btn" href="https://amzn.to/4wACw6P" target="_blank" rel="noopener sponsored" aria-label="Get the book: The Cazalet Chronicles (opens in a new tab)">Get the book</a></div></li>
+    <li class="tt-item" id="brideshead-revisited"><div class="tt-main"><h3>Brideshead Revisited</h3><p class="ww-r tt-meta">By Evelyn Waugh</p><p>The 1945 novel behind the series, about an outsider drawn into an aristocratic Catholic family.</p></div><div class="tt-links"><a class="ww-btn" href="https://amzn.to/45E5FDk" target="_blank" rel="noopener sponsored" aria-label="Get the book: Brideshead Revisited (opens in a new tab)">Get the book</a></div></li>
+  </ul>
+</section>
+
+<section class="lib-wrap" id="faq" aria-labelledby="h15">
+  <h2 id="h15">What readers ask most</h2>
+  <div class="ww-faq">
+    <details><summary>What makes a show a &quot;family saga&quot;?</summary><p>A family saga follows one family — or two rival families — across years or generations, tracing how fortune, class, and relationships shift over time. It&#x27;s less about a single plot than about watching a family change as the world around it changes.</p></details>
+    <details><summary>Which family saga shows are streaming on BritBox?</summary><p>Downton Abbey, the original Upstairs, Downstairs and Brideshead Revisited are on BritBox in the US. All Creatures Great and Small is on PBS Masterpiece.</p></details>
+    <details><summary>Is The Forsytes based on a book?</summary><p>Yes. It is a new take on John Galsworthy’s The Forsyte Saga. Galsworthy won the Nobel Prize in Literature in 1932.</p></details>
+    <details><summary>What should I watch after Downton Abbey?</summary><p>The original Upstairs, Downstairs covers similar ground with the same above-stairs/below-stairs structure, and All Creatures Great and Small offers a gentler, rural take on found family across generations.</p></details>
+    <details><summary>Are Poldark and The Forsytes connected?</summary><p>Not in story, but in pedigree: The Forsytes comes from Poldark&#x27;s creator, Debbie Horsfield, who returns to the family-saga genre with a new adaptation of Galsworthy&#x27;s novels.</p></details>
+  </div>
+</section>
+
+<section class="lib-wrap hp-end" aria-labelledby="h16">
+  <h2 id="h16">Keep browsing</h2>
+  <div class="lib-moods">
+    <a href="/british-period-dramas.html"><img loading="lazy" src="/shows-like-downton-abbey-hero.webp" alt=""><span>Period dramas</span></a>
+    <a href="/hidden-dramas.html"><img loading="lazy" src="/teacup-window.webp" alt=""><span>Hidden dramas</span></a>
+    <a href="/masterpiece2026.html"><img loading="lazy" src="/masterpiece-hero.webp" alt=""><span>PBS Masterpiece</span></a>
+    <a href="/shows-index.html"><img loading="lazy" src="/shows-index-hero.webp" alt=""><span>Every show, A to Z</span></a>
+  </div>
+  <p class="lib-checked ww-r">Streaming details are for US viewers and can change, so check each service before signing up. British TV Hub may earn a commission from some links on this page, at no extra cost to you.</p>
+</section>
+<!-- COMMUNITY -->
 <div style="background:#1e2433;border-bottom:1px solid #3d4a60;padding:56px 40px;text-align:center;">
   <div style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;margin-bottom:12px;">Join The Conversation</div>
   <h2 style="font-family:'Playfair Display',serif;font-size:32px;font-weight:400;color:#e8dfc8;margin:0 0 10px;">Join the British TV Hub Community</h2>
@@ -810,7 +653,6 @@ document.addEventListener('click', function(e){
   </div>
 </div>
 
-
 </div><!-- hub main landmark -->
 <footer style="background:#0d1830;border-top:1px solid #3d4a60;">
   <div style="text-align:center;padding:20px 20px 18px;font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;font-weight:700;border-bottom:1px solid rgba(201,169,110,0.25);">
@@ -818,7 +660,7 @@ document.addEventListener('click', function(e){
     <span style="display:block;margin:10px auto 0;width:7px;height:7px;background:#c9a96e;transform:rotate(45deg);"></span>
   </div>
 
-  <style>.breadcrumb{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:'Raleway',sans-serif;font-size:14px !important;letter-spacing:0.6px;}.breadcrumb-item{display:flex;align-items:center;gap:8px;}.breadcrumb-item a{color:#e3c890 !important;font-weight:600 !important;text-decoration:none;}.breadcrumb-item a:hover{color:#f3ede2 !important;text-decoration:underline;}.breadcrumb-item.active{color:#f3ede2 !important;font-weight:600;}.breadcrumb-separator{color:rgba(201,168,76,0.7) !important;}.breadcrumb > a{color:#e3c890 !important;font-weight:600 !important;text-decoration:none;}.breadcrumb > a:hover{color:#f3ede2 !important;text-decoration:underline;}.breadcrumb > span:not([class]){color:rgba(201,168,76,0.7) !important;}@media (max-width:768px){.breadcrumb{font-size:13px !important;}}@media (max-width:760px){.site-footer-grid{grid-template-columns:1fr 1fr !important;padding:30px 20px !important;}}@media (max-width:460px){.site-footer-grid{grid-template-columns:1fr !important;}}@media (max-width:700px){img[style*="width:100%;height:130px"]{height:auto !important;aspect-ratio:16/10;}}</style>
+  <style>@media (max-width:760px){.site-footer-grid{grid-template-columns:1fr 1fr !important;padding:30px 20px !important;}}@media (max-width:460px){.site-footer-grid{grid-template-columns:1fr !important;}}@media (max-width:700px){img[style*="width:100%;height:130px"]{height:auto !important;aspect-ratio:16/10;}}</style>
   <div class="site-footer-grid" style="display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:26px;max-width:1100px;margin:0 auto;padding:36px 32px;text-align:left;">
     <div>
       <style>.tm-wrap{position:relative;display:inline-flex;align-items:center;justify-content:center;width:72px;height:72px;margin:24px 0 12px;border-radius:50%;background:radial-gradient(circle at 50% 38%,#fbf6ec,#e9dfc9 75%);border:2px solid #c9a96e;box-shadow:0 0 0 4px rgba(201,169,110,0.15),0 6px 18px rgba(0,0,0,0.35);}.tm-wrap img{width:50px !important;height:auto !important;margin-top:4px;}.tm-steam{position:absolute;left:29px;top:-6px;width:14px;height:24px;pointer-events:none;}.tm-steam i{position:absolute;bottom:0;width:7px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 24'%3E%3Cpath d='M5 23c-3-4 3-7 0-11s3-7 0-11' fill='none' stroke='%23c9a96e' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;opacity:0;animation:tm-rise 3.6s ease-in-out infinite;}.tm-steam i:nth-child(2){left:7px;animation-delay:1.8s;}@keyframes tm-rise{0%{transform:translateY(4px) scaleX(1);opacity:0;}25%{opacity:1;}60%{transform:translateY(-6px) scaleX(-1);opacity:.5;}100%{transform:translateY(-14px) scaleX(1);opacity:0;}}@media (prefers-reduced-motion: reduce){.tm-steam{display:none;}}</style><span class="tm-wrap"><img loading="lazy" src="/footer-teacup-mark.png" alt="British TV Hub" width="34" height="31" style="display:block;"><span class="tm-steam" aria-hidden="true"><i></i><i></i></span></span>
@@ -874,13 +716,10 @@ document.addEventListener('click', function(e){
   </div>
 </footer>
 
-
 <script>
-(function() {
-  var year = new Date().getFullYear();
-  document.querySelectorAll('.js-year').forEach(function(el) { el.textContent = year; });
-})();
+  document.querySelectorAll('.js-year').forEach(el => el.textContent = new Date().getFullYear());
 </script>
+
 <button id="backToTop" onclick="scrollToTop()" title="Back to top" style="display:none;position:fixed;bottom:30px;right:30px;width:48px;height:48px;background:#c9a96e;color:#1a2135;border:none;border-radius:50%;font-size:24px;cursor:pointer;z-index:99;transition:all 0.3s ease;box-shadow:0 4px 12px rgba(0,0,0,0.2);" onmouseover="this.style.background='#d4b47a';this.style.transform='scale(1.1)';this.style.boxShadow='0 6px 16px rgba(201,168,76,0.3)'" onmouseout="this.style.background='#c9a96e';this.style.transform='scale(1)';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.2)'">↑</button>
 
 <script>
@@ -948,5 +787,56 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 });
 </script>
+
+<script>
+// Sticky nav shrink on scroll
+(function(){
+  var nav = document.querySelector('nav.site-nav-std');
+  if (!nav) return;
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 80) nav.classList.add('nav-scrolled');
+    else nav.classList.remove('nav-scrolled');
+  }, { passive: true });
+})();
+
+// Divider draw-in + editorial card reveal + stat count-up
+(function(){
+  var divider = document.getElementById('heroDivider');
+  var card = document.getElementById('editorialCard');
+  var statNum = document.getElementById('statNum');
+  if (!divider && !card) return;
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var counted = false;
+
+  function countUp(el, target, duration){
+    if (reduceMotion){ el.textContent = target + '+'; return; }
+    var start = null;
+    function step(ts){
+      if (!start) start = ts;
+      var progress = Math.min((ts - start) / duration, 1);
+      el.textContent = Math.floor(progress * target) + '+';
+      if (progress < 1) requestAnimationFrame(step);
+      else el.textContent = target + '+';
+    }
+    requestAnimationFrame(step);
+  }
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if (!entry.isIntersecting) return;
+      if (entry.target === divider) divider.classList.add('hd-visible');
+      if (entry.target === card){
+        card.classList.remove('ec-hidden');
+        if (!counted && statNum){ counted = true; countUp(statNum, 26, 1400); }
+      }
+      io.unobserve(entry.target);
+    });
+  }, { threshold: 0.3 });
+
+  if (divider) io.observe(divider);
+  if (card) io.observe(card);
+})();
+</script>
 </body>
 </html>
+

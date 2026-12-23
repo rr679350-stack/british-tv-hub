@@ -69,104 +69,185 @@ gtag('config', 'G-P1L8CVNKS6');
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="Classic British detective shows from the 70s-90s — Bergerac, Prime Suspect, Cracker, A Touch of Frost, Taggart, and more — where to watch each in the US.">
 <link rel="canonical" href="https://britishtvhub.com/classic-british-detective-shows.html">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "Classic British Detective Shows | British TV Hub",
-  "description": "Classic British detective shows from the 70s-90s — Bergerac, Prime Suspect, Cracker, A Touch of Frost, Taggart, and more — where to watch each in the US.",
-  "url": "https://britishtvhub.com/classic-british-detective-shows.html",
-  "dateModified": "2026-09-10",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "British TV Hub",
-    "url": "https://britishtvhub.com/"
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Classic British Detective Shows | British TV Hub", "description": "Classic British detective shows from the 70s-90s — Bergerac, Prime Suspect, Cracker, A Touch of Frost, Taggart, and more — where to watch each in the US.", "url": "https://britishtvhub.com/classic-british-detective-shows.html", "dateModified": "2026-09-10", "isPartOf": {"@type": "WebSite", "name": "British TV Hub", "url": "https://britishtvhub.com/"}}</script>
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://britishtvhub.com/"}, {"@type": "ListItem", "position": 2, "name": "Shows", "item": "https://britishtvhub.com/shows.html"}, {"@type": "ListItem", "position": 3, "name": "Classic British Detective Shows", "item": "https://britishtvhub.com/classic-british-detective-shows.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What counts as a “classic” British detective show?", "acceptedAnswer": {"@type": "Answer", "text": "For this guide, shows that first aired between 1978 and 1996. Inspector Morse, Poirot and Midsomer Murders have guides of their own."}}, {"@type": "Question", "name": "Are these shows all streaming somewhere in the US?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All seven are on BritBox."}}, {"@type": "Question", "name": "John Nettles played Bergerac before Midsomer Murders — is that the same actor?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. John Nettles played DS Jim Bergerac from 1981 to 1991, then went on to play DCI Tom Barnaby in Midsomer Murders for its first 13 series."}}, {"@type": "Question", "name": "Is Rumpole of the Bailey really a detective show?", "acceptedAnswer": {"@type": "Answer", "text": "Not strictly — Horace Rumpole is a defense barrister, not a detective. It's included here because it's a beloved fixture of the same classic British mystery era, with courtroom sleuthing standing in for police work."}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    .show-card { transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; border-radius: 12px; }
+    .show-card:hover { background: #2c3345 !important; transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
+    :root {
+      --bg: #1a2135;
+      --bg-dark: #131926;
+      --bg-card: #363f58;
+      --border: #3d4a60;
+      --gold: #c9a96e;
+      --red: #8b1a2e;
+      --text: #e8dfc8;
+      --text-muted: #c8b99a;
+      --text-dim: #a0aec8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: 'Crimson Text', serif; font-size: 18px; line-height: 1.7; }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { color: #e0c080; }
+
+    /* NAV */
+    nav { background: rgba(35,42,58,0.98); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; padding: 0 32px; position: sticky; top: 0; z-index: 100; backdrop-filter: blur(8px); }
+    .nav-brand { padding: 16px 0; }
+    .nav-title { font-family: 'Playfair Display', serif; font-size: 16px; color: var(--text); }
+    .nav-sub { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; margin-top: 2px; opacity: 0.7; font-style: italic; color: #c1cadd; }
+    .nav-links { display: flex; align-items: center; }
+    .nlink { padding: 20px 11px; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); cursor: pointer; border: none; background: transparent; border-bottom: 2px solid transparent; transition: all 0.2s; white-space: nowrap; font-weight: 500; text-decoration: none; display: inline-block; }
+    .nlink:hover { color: #ffffff; }
+    .nlink.on { color: #ffffff; border-bottom: 2px solid var(--gold); }
+    .nav-guide-btn { background: var(--red) !important; color: #f5e8d0 !important; border: none !important; border-bottom: none !important; margin: 10px 0 10px 6px; padding: 11px 14px !important; font-size: 11px !important; letter-spacing: 1px !important; font-family: 'Raleway', sans-serif !important; text-transform: uppercase !important; white-space: nowrap; cursor: pointer; text-decoration: none; display: inline-block; }
+    .nav-guide-btn:hover { background: #a01f36 !important; color: #fff !important; }
+    .nav-nl-btn { border: 1px solid var(--gold) !important; color: var(--gold) !important; background: #1a2135 !important; margin: 10px 0 10px 4px; padding: 11px 12px !important; font-size: 11px !important; letter-spacing: 1px !important; font-family: 'Raleway', sans-serif !important; text-transform: uppercase !important; white-space: nowrap; text-decoration: none; display: inline-block; }
+    .nav-nl-btn:hover { border-color: #ffffff !important; color: #ffffff !important; background: #2c3a50 !important; }
+
+    /* HERO */
+    .page-hero { background: var(--bg-dark); border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; min-height: 270px; }
+    .page-hero-text { padding: 32px 40px 28px; display: flex; flex-direction: column; justify-content: center; }
+    .page-hero-img { position: relative; overflow: hidden; }
+    .page-hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; animation: heroZoom 24s ease-in-out infinite alternate; transform-origin: 60% 35%; }
+    .page-hero-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to right, var(--bg-dark) 0%, rgba(19,25,38,0.35) 30%, rgba(19,25,38,0.1) 100%); }
+    @keyframes heroZoom { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.1) translate(-1.5%, -1%); } }
+    .hero-eyebrow { font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #c9a96e; margin-bottom: 14px; }
+    .hero-title { font-family: 'Playfair Display', serif; font-size: 40px; font-weight: 400; color: var(--text); margin-bottom: 12px; line-height: 1.15; opacity: 0; transform: translateY(18px); animation: heroFadeUp 0.8s ease forwards 0.15s; }
+    .hero-sub { font-family: 'Crimson Text', serif; font-size: 21px; color: var(--text-muted); max-width: 620px; font-style: italic; line-height: 1.6; opacity: 0; transform: translateY(18px); animation: heroFadeUp 0.8s ease forwards 0.4s; }
+    @keyframes heroFadeUp { to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) {
+      .page-hero-img img { animation: none; }
+      .hero-title, .hero-sub { animation: none; opacity: 1; transform: none; }
+    }
+
+    /* SHOW GRID */
+    .page-wrap { max-width: 1100px; margin: 0 auto; padding: 56px 40px 72px; }
+    .section-label { font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-dim); margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+    .shows-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .show-card { background: var(--bg-card); border: 1px solid var(--border); padding: 22px 24px; transition: border-color 0.2s, background 0.2s; display: block; }
+    .show-card:hover { border-color: var(--gold); background: #2a3248; }
+    .show-card-name { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--text); margin-bottom: 6px; line-height: 1.3; }
+    .show-card-meta { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 10px; }
+    .show-card-where { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); }
+    .platform-btn { display: inline-block; margin-top: 10px; font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); border: 1px solid rgba(201,169,110,0.5); background: transparent; padding: 6px 12px; border-radius: 2px; transition: background 0.2s, color 0.2s; text-decoration: none; }
+    .show-card:hover .platform-btn { background: var(--gold); color: var(--bg-dark); border-color: var(--gold); }
+    .coming-soon { border-style: dashed; opacity: 0.7; cursor: default; }
+    .coming-soon:hover { border-color: var(--border); background: var(--bg-card); }
+    .coming-soon .show-card-name { color: #b0b8cc; }
+    .coming-soon .show-card-where { color: #7a8090; }
+
+    /* NEWSLETTER + ETSY */
+    .cta-strip { background: var(--bg-dark); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 64px 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; max-width: 100%; }
+    .cta-block { max-width: 520px; }
+    .cta-eyebrow { font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #c9a96e; margin-bottom: 14px; }
+    .cta-title { font-family: 'Playfair Display', serif; font-size: 30px; font-weight: 400; color: var(--text); margin-bottom: 10px; line-height: 1.3; }
+    .cta-sub { font-family: 'Crimson Text', serif; font-size: 18px; font-style: italic; color: var(--text-muted); margin-bottom: 24px; line-height: 1.6; }
+    .nl-row { display: flex; gap: 0; }
+    .nl-input { background: #2c3345; border: 1px solid var(--border); color: var(--text); padding: 13px 16px; font-family: 'Crimson Text', serif; font-size: 17px; flex: 1; outline: none; }
+    .nl-input:focus { border-color: var(--gold); }
+    .nl-btn { background: var(--red); border: none; color: #f5e8d0; padding: 13px 22px; font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; white-space: nowrap; }
+    .nl-btn:hover { background: #a01f36; }
+    .nl-note { font-family: 'Raleway', sans-serif; font-size: 11px; color: #6070a0; margin-top: 10px; letter-spacing: 0.5px; }
+    .etsy-box { border: 1px solid var(--border); padding: 28px 30px; background: #1e2433; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+    .etsy-tag { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .etsy-title { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 400; color: var(--text); margin-bottom: 10px; line-height: 1.3; }
+    .etsy-desc { font-family: 'Crimson Text', serif; font-size: 17px; font-style: italic; color: var(--text-muted); line-height: 1.6; margin-bottom: 20px; }
+    .etsy-btn{ display: inline-block; background: var(--gold); color: #1a2135; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; padding: 12px 24px; font-weight: 600; text-decoration: none; text-align: center; }
+    .etsy-btn:hover { background: #e0c080; color: #1a2135; }
+
+    /* FOOTER */
+    footer { background: var(--bg-dark); border-top: 1px solid var(--border); padding: 28px 40px; text-align: center; }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-bottom: 14px; }
+    .footer-links a { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); text-decoration: none; }
+    .footer-links a:hover { color: #e0c080; }
+    .footer-brand { font-family: 'Raleway', sans-serif; font-size: 11px; color: #c1cadd; letter-spacing: 1px; margin-bottom: 10px; }
+    .footer-legal { font-family: 'Raleway', sans-serif; font-size: 15px; color: #b0bcd4; letter-spacing: 0.5px; line-height: 1.6;}
+
+    @media (max-width: 800px) {
+      nav { padding: 0 12px; flex-wrap: wrap; }
+      .nav-links { overflow-x: auto; width: 100%; padding-bottom: 2px; }
+      .nlink { padding: 14px 10px; font-size: 11px; }
+      .nav-guide-btn, .nav-nl-btn { font-size: 11px !important; padding: 8px 12px !important; }
+      .page-hero { grid-template-columns: 1fr; min-height: 0; }
+      .page-hero-text { padding: 24px 20px 18px; }
+      .page-hero-img { height: 140px; }
+      .page-hero-img::after { background: linear-gradient(to bottom, rgba(19,25,38,0.2) 0%, rgba(19,25,38,0.1) 100%); }
+      .hero-title { font-size: 28px; }
+      .hero-sub { font-size: 18px; }
+      .page-wrap { padding: 36px 20px 56px; }
+      .cta-strip { grid-template-columns: 1fr; padding: 40px 20px; gap: 36px; }
+      footer { padding: 24px 20px; }
+    }
+  
+
+  
+
+/* AGGRESSIVE Mobile optimization - SMALLER sizes */
+@media (max-width: 480px) {
+  /* Make logo TINY on mobile */
+  .nav-brand,
+  .nav-brand img {
+    height: 40px !important;
+    width: auto !important;
+    max-width: 100% !important;
+  }
+  
+/* Reduce nav padding and gaps */
+  .site-nav-std {
+    padding: 6px 12px !important;
+    gap: 4px !important;
+  }
+  
+  .nav-links {
+    gap: 4px !important;
+  }
+  
+  /* Smaller nav text */
+  .nlink {
+    font-size: 11px !important;
+    padding: 12px 6px !important;
   }
 }
-</script>
+@media (max-width: 480px) {
+  /* Make logo smaller on mobile */
+  .nav-brand img {
+    height: 50px !important;
+  }
+  
+/* Reduce nav padding */
+  .site-nav-std {
+    padding: 8px 16px !important;
+  }
+}
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "Classic British Detective Shows",
-  "description": "Classic British detective dramas from the 1970s through 1990s, and where to watch each show in the US.",
-  "url": "https://britishtvhub.com/classic-british-detective-shows.html",
-  "numberOfItems": 7,
-  "itemListElement": [
-    {"@type":"ListItem","position":1,"item":{"@type":"TVSeries","name":"Rumpole of the Bailey","description":"An aging, cigar-smoking London barrister defends underdog clients and battles his own chambers as much as the prosecution.","startDate":"1978","endDate":"1992","numberOfSeasons":7,"actor":[{"@type":"Person","name":"Leo McKern"}],"genre":["Crime","Drama","Courtroom"],"countryOfOrigin":{"@type":"Country","name":"United Kingdom"}}},
-    {"@type":"ListItem","position":2,"item":{"@type":"TVSeries","name":"Bergerac","description":"A recovering alcoholic detective sergeant investigates crime on the island of Jersey, doing things very much his own way.","startDate":"1981","endDate":"1991","numberOfSeasons":9,"actor":[{"@type":"Person","name":"John Nettles"}],"genre":["Crime","Drama","Mystery"],"countryOfOrigin":{"@type":"Country","name":"United Kingdom"}}},
-    {"@type":"ListItem","position":3,"item":{"@type":"TVSeries","name":"Taggart","description":"Glasgow's Maryhill CID investigates gruesome murders against the backdrop of the city, in Britain's longest-running detective drama.","startDate":"1983","endDate":"2010","numberOfSeasons":27,"actor":[{"@type":"Person","name":"Mark McManus"}],"genre":["Crime","Drama"],"countryOfOrigin":{"@type":"Country","name":"United Kingdom"}}},
-    {"@type":"ListItem","position":4,"item":{"@type":"TVSeries","name":"Prime Suspect","description":"DCI Jane Tennison fights entrenched sexism within the force while leading a murder investigation nobody thought she'd get.","startDate":"1991","endDate":"2006","numberOfSeasons":7,"actor":[{"@type":"Person","name":"Helen Mirren"}],"genre":["Crime","Drama"],"countryOfOrigin":{"@type":"Country","name":"United Kingdom"}}},
-    {"@type":"ListItem","position":5,"item":{"@type":"TVSeries","name":"A Touch of Frost","description":"A scruffy, unconventional detective inspector solves cases in the fictional town of Denton with sympathy for the underdog.","startDate":"1992","endDate":"2010","numberOfSeasons":15,"actor":[{"@type":"Person","name":"David Jason"}],"genre":["Crime","Drama","Mystery"],"countryOfOrigin":{"@type":"Country","name":"United Kingdom"}}},
-    {"@type":"ListItem","position":6,"item":{"@type":"TVSeries","name":"Cracker","description":"A brilliant, self-destructive criminal psychologist helps Manchester police get inside the minds of killers.","startDate":"1993","endDate":"1996","numberOfSeasons":3,"actor":[{"@type":"Person","name":"Robbie Coltrane"}],"genre":["Crime","Drama","Psychological"],"countryOfOrigin":{"@type":"Country","name":"United Kingdom"}}},
-    {"@type":"ListItem","position":7,"item":{"@type":"TVSeries","name":"Dalziel and Pascoe","description":"A gruff Yorkshire detective superintendent and his more cerebral inspector investigate crimes across the county together.","startDate":"1996","endDate":"2007","numberOfSeasons":12,"actor":[{"@type":"Person","name":"Warren Clarke"},{"@type":"Person","name":"Colin Buchanan"}],"genre":["Crime","Drama","Mystery"],"countryOfOrigin":{"@type":"Country","name":"United Kingdom"}}}
-  ]
+@media (max-width: 768px) {
+  /* Tablet: medium logo */
+  .nav-brand img {
+    height: 60px !important;
+  }
+  
 }
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://britishtvhub.com/"},
-    {"@type": "ListItem", "position": 2, "name": "Shows", "item": "https://britishtvhub.com/shows.html"},
-    {"@type": "ListItem", "position": 3, "name": "Classic British Detective Shows", "item": "https://britishtvhub.com/classic-british-detective-shows.html"}
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What counts as a \"classic\" British detective show?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "For this guide, shows that debuted between the late 1970s and mid-1990s — the era before Inspector Morse, Poirot, and Midsomer Murders became the genre's most familiar faces, when British TV detectives had a rougher, more idiosyncratic edge."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are these shows all streaming somewhere in the US?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Rumpole of the Bailey, Bergerac, Taggart, Prime Suspect, A Touch of Frost, Cracker, and Dalziel and Pascoe are all currently available on BritBox. Rumpole of the Bailey is also free with ads on PBS."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is Taggart really the longest-running British detective show?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It's often cited as the longest-running British or European detective drama, and the second-longest worldwide behind Columbo, having run 27 series from 1983 to 2010."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "John Nettles played Bergerac before Midsomer Murders — is that the same actor?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. John Nettles played DS Jim Bergerac from 1981 to 1991, then went on to play DCI Tom Barnaby in Midsomer Murders for its first 13 series."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is Rumpole of the Bailey really a detective show?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Not strictly — Horace Rumpole is a defense barrister, not a detective. It's included here because it's a beloved fixture of the same classic British mystery era, with courtroom sleuthing standing in for police work."
-      }
-    }
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;500;600&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
+
+/* Hide eyebrows on mobile */
+@media (max-width: 768px) {
+  .hero-eyebrow,
+  .page-hero-eyebrow,
+  [class*="eyebrow"] {
+    display: none !important;
+  }
+}
+
+.site-card{border-radius:12px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.site-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,0.3);border-color:#c9a96e;}
+</style>
+<link rel="stylesheet" href="/listing-shared.css">
 
 
 
@@ -184,8 +265,59 @@ gtag('config', 'G-P1L8CVNKS6');
 
 
 
+<style>
+.continue-reading{margin:64px auto 56px;max-width:1100px;}
+.cr-heading{font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--text);margin:0 0 10px;}
+.cr-sub{font-family:'Crimson Text',serif;font-style:italic;font-size:15px;color:var(--text-muted);margin:0 0 36px;}
+.cr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;}
+@media (max-width:860px){.cr-grid{grid-template-columns:1fr;}}
+.cr-card{display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid var(--border);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.cr-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 12px 32px rgba(0,0,0,0.3);}
+.cr-body{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;}
+.cr-title{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text);margin:0 0 10px;line-height:1.3;}
+.cr-desc{font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;}
+.cr-link{ display:inline-block; align-self:flex-start; margin-top:auto; font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #1a2135; background: var(--gold); border-radius: 2px; padding: 12px 24px; text-decoration: none; }
+</style>
+<style>
+.genre-chip{font-family:'Raleway',sans-serif;font-size: 11px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;background:#c9a96e;color:#1a2332;padding: 12px 24px;text-decoration:none;border-radius:3px;display:inline-block;border:1px solid #c9a96e;transition:transform .15s ease,background .15s ease;}
+.genre-chip:hover{background:#dab870;transform:translateY(-2px);}
+</style>
+<style>
+.editorial-card{ max-width: 1100px; margin: 0 auto 60px; background: linear-gradient(135deg,#3a4566 0%,#28304e 100%); border: 1px solid #5a6a90; border-radius: 12px; padding: 40px 44px; text-align: left; display: flex; gap: 44px; align-items: center; box-shadow: 0 12px 36px rgba(0,0,0,0.45); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+    .editorial-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.3); }
+.editorial-card-logo{width:92px;height:92px;object-fit:contain;flex-shrink:0;}
+.editorial-card-divider{width:44px;height:2px;background:#c9a96e;margin:10px 0 16px;border:none;}
+.editorial-card-stat{display:flex;align-items:baseline;gap:10px;margin-top:20px;}
+.editorial-card-stat .stat-num{font-family:'Playfair Display',serif;font-size:32px;color:#c9a96e;line-height:1;}
+.editorial-card-stat .stat-label{font-family:'Raleway',sans-serif;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#a8a494;}
+/* Nav link underline on hover + sticky shrink */
+.nlink{position:relative;}
+.nlink::after{content:'';position:absolute;left:11px;right:11px;bottom:8px;height:2px;background:#c9a96e;transform:scaleX(0);transform-origin:left;transition:transform .25s cubic-bezier(.4,0,.2,1);}
+.nlink:hover::after{transform:scaleX(1);}
+.nlink.on::after{transform:scaleX(1);}
+.nav-brand img{transition:height .25s ease, filter .3s ease !important;}
+nav.site-nav-std.nav-scrolled .nav-brand img{height:48px !important;}
+nav.site-nav-std.nav-scrolled .nlink{padding-top:12px !important;padding-bottom:12px !important;}
+nav.site-nav-std{transition:box-shadow .25s ease;}
+nav.site-nav-std.nav-scrolled{box-shadow:0 6px 18px rgba(0,0,0,0.35);}
+@media (prefers-reduced-motion: reduce){
+  .nlink::after{transition:none;}
+  nav.site-nav-std .nav-brand img,nav.site-nav-std .nlink{transition:none;}
+}
+.hero-divider{width:0;height:3px;background:#c9a96e;margin:0 auto 40px;border:none;border-radius:2px;transition:width .8s cubic-bezier(.4,0,.2,1);}
+.hero-divider.hd-visible{width:60px;}
+.editorial-card.ec-hidden{opacity:0;transform:translateY(30px);}
+.editorial-card{transition:opacity .7s ease,transform .7s ease,box-shadow .2s ease,border-color .2s ease;}
+@media (prefers-reduced-motion: reduce){
+  .hero-divider{transition:none;width:60px;}
+  .editorial-card.ec-hidden{opacity:1;transform:none;}
+}
+@media (max-width:600px){
+  .editorial-card{flex-direction:column;align-items:flex-start;padding:30px;gap:20px;}
+  .editorial-card-logo{width:72px;height:72px;}
+}
+</style>
 
-<link rel="stylesheet" href="/listing-shared.css">
 
 <style>
 /* ===== Mobile hamburger menu (overrides older wrap-based mobile nav) ===== */
@@ -319,7 +451,6 @@ gtag('config', 'G-P1L8CVNKS6');
 <body>
 <a class="hub-skip-link" href="#hub-content-start">Skip to content</a>
     
-    
 
 <nav class="site-nav-std" aria-label="Main navigation">
   <div class="nav-top-row">
@@ -412,296 +543,52 @@ document.addEventListener('click', function(e){
   }
 });
 </script>
-<div class="breadcrumb-container">
-  <div class="breadcrumb page-body">
-    <span class="breadcrumb-item"><a href="/">Home</a></span>
-    <span class="breadcrumb-separator">/</span>
-    <span class="breadcrumb-item"><a href="/shows.html">Shows</a></span>
-    <span class="breadcrumb-separator">/</span>
-    <span class="breadcrumb-item active">Classic British Detective Shows</span>
-  </div>
-</div>
-<div style="position:relative;overflow:hidden;min-height:400px;display:flex;align-items:center;border-bottom:1px solid rgba(201,168,76,0.15);">
-  <img src="/classic-british-detective-shows-hero.webp" alt="A modern British police estate car parked on a misty country lane beside a stone Cotswolds cottage" style="position:absolute;right:0;top:0;width:55%;height:100%;object-fit:cover;object-position:center;filter:brightness(1.05);">
-  <div style="position:absolute;inset:0;background:linear-gradient(to right,#1a2332 40%,rgba(26,35,50,0.75) 60%,rgba(26,35,50,0.05) 100%);"></div>
-  <div style="position:relative;z-index:2;padding:56px 40px 40px;max-width:620px;">
-    <div class="hero-eyebrow">Guides &middot; Classic TV</div>
-    <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2rem,4.2vw,3.4rem);font-weight:700;color:var(--cream);line-height:1.15;margin-bottom:1.5rem;" id="hub-content-start" tabindex="-1">Classic British <em style="font-style:italic;color:var(--gold-light);">Detective Shows</em></h1>
-    <p class="hero-intro">Before Morse, before Poirot's TV heyday, before Midsomer's postcard villages, there was a rougher, scrappier era of British detective drama. Here's where it started &mdash; and where to find it now.</p>
-  </div>
-</div>
-<div class="jump-nav">
-  <div class="jump-nav-inner">
-    <span class="jump-label">Jump to</span>
-    <a href="#rumpole">Rumpole of the Bailey</a>
-    <a href="#bergerac">Bergerac</a>
-    <a href="#taggart">Taggart</a>
-    <a href="#prime-suspect">Prime Suspect</a>
-    <a href="#a-touch-of-frost">A Touch of Frost</a>
-    <a href="#cracker">Cracker</a>
-    <a href="#dalziel-and-pascoe">Dalziel and Pascoe</a>
-    <a href="#where-to-watch">Where to Watch</a>
-    <a href="#faq">FAQ</a>
-  </div>
-</div>
-<div class="page-body">
-<div class="hub-card"><div style="max-width:760px;margin:0 0 2.5rem;">
-  <h2 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--cream);margin:0 0 0.75rem;">What Makes These <em style="font-style:italic;color:var(--gold-light);">Classics</em>?</h2>
-  <p style="font-size:1.05rem;color:var(--text-light);line-height:1.75;margin:0;">These are the shows that shaped the genre long before streaming existed &mdash; detectives with real flaws, feature-length or near-feature-length episodes, and a slower, more character-driven pace than modern procedurals. Every one of them is still watchable today, and every one of them is streaming in the US right now.</p>
-</div></div>
 
-  <div class="section-header" id="rumpole">
-    <h2>1. Rumpole of the <em>Bailey</em></h2>
+<link rel="stylesheet" href="/hub-pages.css">
+<!-- HERO -->
+<div class="page-hero lib-hero">
+  <div class="page-hero-text">
+    <h1 class="hero-title" id="hub-content-start" tabindex="-1">Classic British Detective Shows</h1>
+    <p class="hero-sub">Seven shows that first aired between 1978 and 1996, with detectives who are flawed, funny and hard to forget.</p>
+    
   </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">The Courtroom Classic</div>
-        <h3 class="show-title">Rumpole of the Bailey</h3>
-        <div class="show-meta">1978&ndash;1992 <span>&middot;</span> ITV/Thames <span>&middot;</span> BritBox &amp; PBS</div>
-        <p class="show-desc">Leo McKern plays Horace Rumpole, a cigar-chomping, Wordsworth-quoting London barrister who defends underdogs the legal establishment would rather ignore &mdash; while sparring endlessly with his own chambers and his formidable wife, Hilda, at home. Based on John Mortimer's novels and short stories.</p>
-        <div class="show-tags"><span class="tag">Courtroom Drama</span><span class="tag">7 series</span><span class="tag">Based on the novels</span><a href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" class="tag tag-stream britbox">BritBox</a></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Lead</span><span class="aside-val">Horace Rumpole</span></div><div class="aside-row"><span class="aside-key">Setting</span><span class="aside-val">London's Old Bailey</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Witty, character-driven drama</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Dry, warm, sharply funny</span></div><div class="aside-row"><span class="aside-key">Available On</span><span class="aside-val">BritBox &amp; PBS</span></div>
-        <a href="https://www.amazon.com/s?k=Rumpole+of+the+Bailey+TV+series&tag=britishtvhub-20" class="aside-link">Buy the Series &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="section-header" id="bergerac">
-    <h2>2. <em>Bergerac</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-essential">Where It All Began</div>
-        <h3 class="show-title">Bergerac</h3>
-        <div class="show-meta">1981&ndash;1991 <span>&middot;</span> BBC One <span>&middot;</span> BritBox</div>
-        <p class="show-desc">John Nettles stars as DS Jim Bergerac, a recovering alcoholic detective on the island of Jersey who does things very much his own way, much to his superiors' frustration. Nettles later became a household name all over again as DCI Tom Barnaby in Midsomer Murders.</p>
-        <div class="show-tags"><span class="tag">Jersey</span><span class="tag">9 series</span><span class="tag">87 episodes</span><a href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" class="tag tag-stream britbox">BritBox</a></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Detective</span><span class="aside-val">DS Jim Bergerac</span></div><div class="aside-row"><span class="aside-key">Setting</span><span class="aside-val">Jersey, Channel Islands</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Fans of Midsomer Murders</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Breezy, character-led</span></div><div class="aside-row"><span class="aside-key">Similar Shows</span><span class="aside-val">Midsomer Murders</span></div><div class="aside-row"><span class="aside-key">Available On</span><span class="aside-val">BritBox</span></div>
-        <a href="https://www.amazon.com/s?k=Bergerac+TV+series&tag=britishtvhub-20" class="aside-link">Buy the Series &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="section-header" id="taggart">
-    <h2>3. <em>Taggart</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-essential">Longest-Running Detective Drama</div>
-        <h3 class="show-title">Taggart</h3>
-        <div class="show-meta">1983&ndash;2010 <span>&middot;</span> STV/ITV <span>&middot;</span> BritBox</div>
-        <p class="show-desc">Mark McManus starred as the tough, no-nonsense DCI Jim Taggart of Glasgow's Maryhill CID until his death in 1994, after which the show continued under new lead detectives for well over a decade. Often cited as the longest-running British or European detective drama, and the second-longest worldwide behind Columbo.</p>
-        <div class="show-tags"><span class="tag">Glasgow</span><span class="tag">27 series</span><span class="tag">193 episodes</span><a href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" class="tag tag-stream britbox">BritBox</a></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Detective</span><span class="aside-val">DCI Jim Taggart</span></div><div class="aside-row"><span class="aside-key">Setting</span><span class="aside-val">Glasgow</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Gritty, long-form procedurals</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Hard-edged, atmospheric</span></div><div class="aside-row"><span class="aside-key">Similar Shows</span><span class="aside-val">Tartan Noir dramas</span></div><div class="aside-row"><span class="aside-key">Available On</span><span class="aside-val">BritBox</span></div>
-        <a href="https://www.amazon.com/s?k=Taggart+TV+series&tag=britishtvhub-20" class="aside-link">Buy the Series &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="section-header" id="prime-suspect">
-    <h2>4. Prime <em>Suspect</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-essential">Career-Defining Role</div>
-        <h3 class="show-title">Prime Suspect</h3>
-        <div class="show-meta">1991&ndash;2006 <span>&middot;</span> ITV/Granada <span>&middot;</span> BritBox</div>
-        <p class="show-desc">Helen Mirren plays DCI Jane Tennison, who fights her way to leading a murder investigation despite entrenched sexism from the male officers around her. Created by Lynda La Plante, the series ran across seven installments and helped redefine the female-led police procedural.</p>
-        <div class="show-tags"><span class="tag">London</span><span class="tag">7 series</span><span class="tag">Female-Led Procedural</span><a href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" class="tag tag-stream britbox">BritBox</a></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Detective</span><span class="aside-val">DCI Jane Tennison</span></div><div class="aside-row"><span class="aside-key">Setting</span><span class="aside-val">London</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Fans of Vera, Happy Valley</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Tense, groundbreaking</span></div><div class="aside-row"><span class="aside-key">Similar Shows</span><span class="aside-val">Vera</span></div><div class="aside-row"><span class="aside-key">Available On</span><span class="aside-val">BritBox</span></div>
-        <a href="https://www.amazon.com/s?k=Prime+Suspect+TV+series&tag=britishtvhub-20" class="aside-link">Buy the Series &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="section-header" id="a-touch-of-frost">
-    <h2>5. A Touch of <em>Frost</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">The Beloved Curmudgeon</div>
-        <h3 class="show-title">A Touch of Frost</h3>
-        <div class="show-meta">1992&ndash;2010 <span>&middot;</span> ITV <span>&middot;</span> BritBox</div>
-        <p class="show-desc">David Jason plays DI Jack Frost, a sloppy, disorganized, but deeply compassionate detective in the fictional town of Denton, based on R. D. Wingfield's Frost novels. The role reinvented Jason's public image from comedic actor to dramatic lead.</p>
-        <div class="show-tags"><span class="tag">Denton</span><span class="tag">15 series</span><span class="tag">Based on the novels</span><a href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" class="tag tag-stream britbox">BritBox</a></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Detective</span><span class="aside-val">DI Jack Frost</span></div><div class="aside-row"><span class="aside-key">Setting</span><span class="aside-val">Denton (fictional)</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Warm, character-driven mystery</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Wry, sympathetic</span></div><div class="aside-row"><span class="aside-key">Similar Shows</span><span class="aside-val">Inspector Morse</span></div><div class="aside-row"><span class="aside-key">Available On</span><span class="aside-val">BritBox</span></div>
-        <a href="https://www.amazon.com/s?k=A+Touch+of+Frost+TV+series&tag=britishtvhub-20" class="aside-link">Buy the Series &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="section-header" id="cracker">
-    <h2>6. <em>Cracker</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Psychological Thriller Pioneer</div>
-        <h3 class="show-title">Cracker</h3>
-        <div class="show-meta">1993&ndash;1996 <span>&middot;</span> ITV/Granada <span>&middot;</span> BritBox</div>
-        <p class="show-desc">Robbie Coltrane plays Dr. Edward "Fitz" Fitzgerald, a brilliant but self-destructive criminal psychologist who helps Manchester police get inside the minds of killers, even as his own personal life falls apart. Created by Jimmy McGovern, the show won the BAFTA for Best Drama Series twice.</p>
-        <div class="show-tags"><span class="tag">Manchester</span><span class="tag">3 series + specials</span><span class="tag">BAFTA-winning</span><a href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" class="tag tag-stream britbox">BritBox</a></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Lead</span><span class="aside-val">Dr. Edward "Fitz" Fitzgerald</span></div><div class="aside-row"><span class="aside-key">Setting</span><span class="aside-val">Manchester</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Dark, psychological crime drama</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Bleak, intense</span></div><div class="aside-row"><span class="aside-key">Similar Shows</span><span class="aside-val">Luther</span></div><div class="aside-row"><span class="aside-key">Available On</span><span class="aside-val">BritBox</span></div>
-        <a href="https://www.amazon.com/s?k=Cracker+Robbie+Coltrane+TV+series&tag=britishtvhub-20" class="aside-link">Buy the Series &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="section-header" id="dalziel-and-pascoe">
-    <h2>7. Dalziel and <em>Pascoe</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Yorkshire Grit</div>
-        <h3 class="show-title">Dalziel and Pascoe</h3>
-        <div class="show-meta">1996&ndash;2007 <span>&middot;</span> BBC One <span>&middot;</span> BritBox</div>
-        <p class="show-desc">Warren Clarke and Colin Buchanan star as, respectively, the gruff Detective Superintendent Andy Dalziel and the more thoughtful Detective Inspector Peter Pascoe, investigating crimes across Yorkshire together. Based on Reginald Hill's long-running novel series.</p>
-        <div class="show-tags"><span class="tag">Yorkshire</span><span class="tag">12 series</span><span class="tag">Based on the novels</span><a href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" class="tag tag-stream britbox">BritBox</a></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Detectives</span><span class="aside-val">Dalziel &amp; Pascoe</span></div><div class="aside-row"><span class="aside-key">Setting</span><span class="aside-val">Yorkshire</span></div><div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Fans of detective partnerships</span></div><div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Grounded, character-driven</span></div><div class="aside-row"><span class="aside-key">Similar Shows</span><span class="aside-val">Inspector Morse</span></div><div class="aside-row"><span class="aside-key">Available On</span><span class="aside-val">BritBox</span></div>
-        <a href="https://www.amazon.com/s?k=Dalziel+and+Pascoe+TV+series&tag=britishtvhub-20" class="aside-link">Buy the Series &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="section-header" id="where-to-watch">
-    <h2>Where to <em>Stream</em> in the US</h2>
-    <p>All seven shows on this page are available on BritBox, with one also free on PBS.</p>
-  </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:0 0 2rem;">
-    <a href="/britbox.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/britbox-guide-card.webp" alt="BritBox Guide" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">BritBox Guide</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;">Home to all seven classic detective shows on this page.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-    <a href="/streaming.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/streaming-hero.webp" alt="Full Streaming Guide" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Full Streaming Guide</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;">Every service British TV Hub recommends, all in one place.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-    <a href="/detective-partnerships.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/detective-partnerships-hero.webp" alt="British Detective Partnerships" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">British Detective Partnerships</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;">More iconic detective duos, classic and modern.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-  </div>
-
-  <hr class="section-divider" style="border:none;border-top:1px solid rgba(201,168,76,0.15);margin:2rem 0;">
-
-  <div class="section-header">
-    <h2>Explore <em>More</em></h2>
-  </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin:0 0 2rem;">
-    <a href="/tense-british-crime-drama.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/tense-british-crime-drama-hero.webp" alt="Tense British Crime Drama" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Tense British Crime Drama</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;">The modern, dark, psychological heirs to these classics.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-    <a href="/classic-british-tv.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/classic-british-tv-hero.webp" alt="Classic British TV" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Classic British TV</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;">The broader classic era &mdash; Foyle's War, Upstairs Downstairs, and more.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-    <a href="/shows/inspector-morse.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/inspector-morse-hero.webp" alt="Inspector Morse Show Guide" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Inspector Morse</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;">The gold standard of British detective drama, from 1987.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-    <a href="/shows/midsomer-murders.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/shows-like-midsomer-murders-hero.webp" alt="Midsomer Murders Show Guide" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;">Midsomer Murders</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;">John Nettles' next role after Bergerac, still going strong today.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-  </div>
-
-  <hr class="section-divider" style="border:none;border-top:1px solid rgba(201,168,76,0.15);margin:2rem 0;">
-
-  <div class="hub-card"><div class="section-header" id="faq">
-    <h2>What Readers <em>Ask Most</em></h2>
-      </div>
-  <div style="max-width:760px;margin:0 0 2rem;border-top:1px solid rgba(201,168,76,0.15);">
-    <div style="padding:22px 0;border-bottom:1px solid rgba(201,168,76,0.15);">
-      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:var(--cream);margin:0 0 8px;">What counts as a &ldquo;classic&rdquo; British detective show?</h3>
-      <p style="font-size:16px;color:var(--text-light);line-height:1.7;margin:0;">For this guide, shows that debuted between the late 1970s and mid-1990s &mdash; the era before Inspector Morse, Poirot, and Midsomer Murders became the genre's most familiar faces, when British TV detectives had a rougher, more idiosyncratic edge.</p>
-    </div>
-    <div style="padding:22px 0;border-bottom:1px solid rgba(201,168,76,0.15);">
-      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:var(--cream);margin:0 0 8px;">Are these shows all streaming somewhere in the US?</h3>
-      <p style="font-size:16px;color:var(--text-light);line-height:1.7;margin:0;">Yes. <a href="#rumpole" style="color:var(--gold);">Rumpole of the Bailey</a>, <a href="#bergerac" style="color:var(--gold);">Bergerac</a>, <a href="#taggart" style="color:var(--gold);">Taggart</a>, <a href="#prime-suspect" style="color:var(--gold);">Prime Suspect</a>, <a href="#a-touch-of-frost" style="color:var(--gold);">A Touch of Frost</a>, <a href="#cracker" style="color:var(--gold);">Cracker</a>, and <a href="#dalziel-and-pascoe" style="color:var(--gold);">Dalziel and Pascoe</a> are all currently available on BritBox. Rumpole of the Bailey is also free with ads on PBS.</p>
-    </div>
-    <div style="padding:22px 0;border-bottom:1px solid rgba(201,168,76,0.15);">
-      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:var(--cream);margin:0 0 8px;">Is Taggart really the longest-running British detective show?</h3>
-      <p style="font-size:16px;color:var(--text-light);line-height:1.7;margin:0;">It's often cited as the longest-running British or European detective drama, and the second-longest worldwide behind Columbo, having run 27 series from 1983 to 2010.</p>
-    </div>
-    <div style="padding:22px 0;border-bottom:1px solid rgba(201,168,76,0.15);">
-      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:var(--cream);margin:0 0 8px;">John Nettles played Bergerac before Midsomer Murders &mdash; is that the same actor?</h3>
-      <p style="font-size:16px;color:var(--text-light);line-height:1.7;margin:0;">Yes. John Nettles played DS Jim Bergerac from 1981 to 1991, then went on to play <a href="/shows/midsomer-murders.html" style="color:var(--gold);">DCI Tom Barnaby in Midsomer Murders</a> for its first 13 series.</p>
-    </div>
-    <div style="padding:22px 0;">
-      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:var(--cream);margin:0 0 8px;">Is Rumpole of the Bailey really a detective show?</h3>
-      <p style="font-size:16px;color:var(--text-light);line-height:1.7;margin:0;">Not strictly &mdash; Horace Rumpole is a defense barrister, not a detective. It's included here because it's a beloved fixture of the same classic British mystery era, with courtroom sleuthing standing in for police work.</p>
-    </div>
-  </div></div>
-
-  <p style="font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:0.08em;color:var(--text-muted);text-align:center;padding:2rem 0 1rem;line-height:1.8;">
-    Affiliate disclosure: British TV Hub is a participant in the Amazon Associates program and earns from qualifying purchases. Some links on this page may be affiliate links to BritBox. This never affects the recommendations &mdash; these are genuine editorial favourites.
-  </p>
-
+  <div class="page-hero-img"><img src="/classic-british-detective-shows-hero.webp" alt="A modern British police estate car parked on a misty country lane beside a stone Cotswolds cottage" fetchpriority="high"></div>
 </div>
 
+<section class="lib-wrap" id="the-list" aria-labelledby="h20">
+  <h2 id="h20">The classics</h2>
+  <ul class="tt-list tt-more">
+    <li class="tt-item" id="rumpole"><div class="tt-main"><h3>Rumpole of the Bailey</h3><p class="ww-r tt-meta">1978–1992</p><p>Leo McKern plays Horace Rumpole, a cigar-chomping, Wordsworth-quoting London barrister who defends underdogs the legal establishment would rather ignore &mdash; while sparring endlessly with his own chambers and his formidable wife, Hilda, at home. Based on John Mortimer's novels and short stories.</p><p class="ww-r tt-best">Best for: Witty, character-driven drama</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: Rumpole of the Bailey (opens in a new tab)">Watch on BritBox</a><a href="https://www.amazon.com/s?k=Rumpole+of+the+Bailey+TV+series&amp;tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Buy the series: Rumpole of the Bailey (opens in a new tab)">Buy the series</a></div></li>
+    <li class="tt-item" id="bergerac"><div class="tt-main"><h3>Bergerac</h3><p class="ww-r tt-meta">1981–1991</p><p>John Nettles stars as DS Jim Bergerac, a recovering alcoholic detective on the island of Jersey who does things very much his own way, much to his superiors' frustration. Nettles later became a household name all over again as DCI Tom Barnaby in Midsomer Murders.</p><p class="ww-r tt-best">Best for: Fans of Midsomer Murders</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: Bergerac (opens in a new tab)">Watch on BritBox</a><a href="https://www.amazon.com/s?k=Bergerac+TV+series&amp;tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Buy the series: Bergerac (opens in a new tab)">Buy the series</a></div></li>
+    <li class="tt-item" id="taggart"><div class="tt-main"><h3>Taggart</h3><p class="ww-r tt-meta">1983–2010</p><p>Mark McManus plays the tough Glasgow detective Jim Taggart. The show carried on with new leads for more than a decade after his death in 1994.</p><p class="ww-r tt-best">Best for: Gritty, long-form procedurals</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: Taggart (opens in a new tab)">Watch on BritBox</a><a href="https://www.amazon.com/s?k=Taggart+TV+series&amp;tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Buy the series: Taggart (opens in a new tab)">Buy the series</a></div></li>
+    <li class="tt-item" id="prime-suspect"><div class="tt-main"><h3>Prime Suspect</h3><p class="ww-r tt-meta">1991–2006</p><p>Helen Mirren plays DCI Jane Tennison, who has to win over a hostile squad room before she can solve anything. Created by Lynda La Plante.</p><p class="ww-r tt-best">Best for: Fans of Vera, Happy Valley</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: Prime Suspect (opens in a new tab)">Watch on BritBox</a><a href="https://www.amazon.com/s?k=Prime+Suspect+TV+series&amp;tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Buy the series: Prime Suspect (opens in a new tab)">Buy the series</a></div></li>
+    <li class="tt-item" id="a-touch-of-frost"><div class="tt-main"><h3>A Touch of Frost</h3><p class="ww-r tt-meta">1992–2010</p><p>David Jason plays DI Jack Frost, a sloppy, disorganized, but deeply compassionate detective in the fictional town of Denton, based on R. D. Wingfield's Frost novels. The role reinvented Jason's public image from comedic actor to dramatic lead.</p><p class="ww-r tt-best">Best for: Warm, character-driven mystery</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: A Touch of Frost (opens in a new tab)">Watch on BritBox</a><a href="https://www.amazon.com/s?k=A+Touch+of+Frost+TV+series&amp;tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Buy the series: A Touch of Frost (opens in a new tab)">Buy the series</a></div></li>
+    <li class="tt-item" id="cracker"><div class="tt-main"><h3>Cracker</h3><p class="ww-r tt-meta">1993–1996</p><p>Robbie Coltrane plays Fitz, a brilliant criminal psychologist whose own life is a mess. Created by Jimmy McGovern, and set in Manchester.</p><p class="ww-r tt-best">Best for: Dark, psychological crime drama</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: Cracker (opens in a new tab)">Watch on BritBox</a><a href="https://www.amazon.com/s?k=Cracker+Robbie+Coltrane+TV+series&amp;tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Buy the series: Cracker (opens in a new tab)">Buy the series</a></div></li>
+    <li class="tt-item" id="dalziel-and-pascoe"><div class="tt-main"><h3>Dalziel and Pascoe</h3><p class="ww-r tt-meta">1996–2007</p><p>Warren Clarke and Colin Buchanan star as, respectively, the gruff Detective Superintendent Andy Dalziel and the more thoughtful Detective Inspector Peter Pascoe, investigating crimes across Yorkshire together. Based on Reginald Hill's long-running novel series.</p><p class="ww-r tt-best">Best for: Fans of detective partnerships</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: Dalziel and Pascoe (opens in a new tab)">Watch on BritBox</a><a href="https://www.amazon.com/s?k=Dalziel+and+Pascoe+TV+series&amp;tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Buy the series: Dalziel and Pascoe (opens in a new tab)">Buy the series</a></div></li>
+  </ul>
+</section>
+
+<section class="lib-wrap" id="faq" aria-labelledby="h21">
+  <h2 id="h21">What readers ask most</h2>
+  <div class="ww-faq">
+    <details><summary>What counts as a “classic” British detective show?</summary><p>For this guide, shows that first aired between 1978 and 1996. Inspector Morse, Poirot and Midsomer Murders have guides of their own.</p></details>
+    <details><summary>Are these shows all streaming somewhere in the US?</summary><p>Yes. All seven are on BritBox.</p></details>
+    <details><summary>John Nettles played Bergerac before Midsomer Murders — is that the same actor?</summary><p>Yes. John Nettles played DS Jim Bergerac from 1981 to 1991, then went on to play DCI Tom Barnaby in Midsomer Murders for its first 13 series.</p></details>
+    <details><summary>Is Rumpole of the Bailey really a detective show?</summary><p>Not strictly — Horace Rumpole is a defense barrister, not a detective. It&#x27;s included here because it&#x27;s a beloved fixture of the same classic British mystery era, with courtroom sleuthing standing in for police work.</p></details>
+  </div>
+</section>
+
+<section class="lib-wrap hp-end" aria-labelledby="h22">
+  <h2 id="h22">Keep browsing</h2>
+  <div class="lib-moods">
+    <a href="/classic-british-tv.html"><img loading="lazy" src="/classic-british-tv-hero.webp" alt=""><span>Classic British TV</span></a>
+    <a href="/top10.html"><img loading="lazy" src="/top10-hero.webp" alt=""><span>British cop shows</span></a>
+    <a href="/detective-partnerships.html"><img loading="lazy" src="/detective-partnerships-hero.webp" alt=""><span>Detective partnerships</span></a>
+    <a href="/agatha-christie.html"><img loading="lazy" src="/agatha-christie-hero.webp" alt=""><span>Agatha Christie</span></a>
+  </div>
+  <p class="lib-checked ww-r">Streaming details are for US viewers and can change, so check each service before signing up. British TV Hub may earn a commission from some links on this page, at no extra cost to you.</p>
+</section>
+<!-- COMMUNITY -->
 <div style="background:#1e2433;border-bottom:1px solid #3d4a60;padding:56px 40px;text-align:center;">
   <div style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;margin-bottom:12px;">Join The Conversation</div>
   <h2 style="font-family:'Playfair Display',serif;font-size:32px;font-weight:400;color:#e8dfc8;margin:0 0 10px;">Join the British TV Hub Community</h2>
@@ -756,7 +643,6 @@ document.addEventListener('click', function(e){
   </div>
 </div>
 
-
 </div><!-- hub main landmark -->
 <footer style="background:#0d1830;border-top:1px solid #3d4a60;">
   <div style="text-align:center;padding:20px 20px 18px;font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;font-weight:700;border-bottom:1px solid rgba(201,169,110,0.25);">
@@ -764,7 +650,7 @@ document.addEventListener('click', function(e){
     <span style="display:block;margin:10px auto 0;width:7px;height:7px;background:#c9a96e;transform:rotate(45deg);"></span>
   </div>
 
-  <style>.breadcrumb{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:'Raleway',sans-serif;font-size:14px !important;letter-spacing:0.6px;}.breadcrumb-item{display:flex;align-items:center;gap:8px;}.breadcrumb-item a{color:#e3c890 !important;font-weight:600 !important;text-decoration:none;}.breadcrumb-item a:hover{color:#f3ede2 !important;text-decoration:underline;}.breadcrumb-item.active{color:#f3ede2 !important;font-weight:600;}.breadcrumb-separator{color:rgba(201,168,76,0.7) !important;}.breadcrumb > a{color:#e3c890 !important;font-weight:600 !important;text-decoration:none;}.breadcrumb > a:hover{color:#f3ede2 !important;text-decoration:underline;}.breadcrumb > span:not([class]){color:rgba(201,168,76,0.7) !important;}@media (max-width:768px){.breadcrumb{font-size:13px !important;}}@media (max-width:760px){.site-footer-grid{grid-template-columns:1fr 1fr !important;padding:30px 20px !important;}}@media (max-width:460px){.site-footer-grid{grid-template-columns:1fr !important;}}@media (max-width:700px){img[style*="width:100%;height:130px"]{height:auto !important;aspect-ratio:16/10;}}</style>
+  <style>@media (max-width:760px){.site-footer-grid{grid-template-columns:1fr 1fr !important;padding:30px 20px !important;}}@media (max-width:460px){.site-footer-grid{grid-template-columns:1fr !important;}}@media (max-width:700px){img[style*="width:100%;height:130px"]{height:auto !important;aspect-ratio:16/10;}}</style>
   <div class="site-footer-grid" style="display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:26px;max-width:1100px;margin:0 auto;padding:36px 32px;text-align:left;">
     <div>
       <style>.tm-wrap{position:relative;display:inline-flex;align-items:center;justify-content:center;width:72px;height:72px;margin:24px 0 12px;border-radius:50%;background:radial-gradient(circle at 50% 38%,#fbf6ec,#e9dfc9 75%);border:2px solid #c9a96e;box-shadow:0 0 0 4px rgba(201,169,110,0.15),0 6px 18px rgba(0,0,0,0.35);}.tm-wrap img{width:50px !important;height:auto !important;margin-top:4px;}.tm-steam{position:absolute;left:29px;top:-6px;width:14px;height:24px;pointer-events:none;}.tm-steam i{position:absolute;bottom:0;width:7px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 24'%3E%3Cpath d='M5 23c-3-4 3-7 0-11s3-7 0-11' fill='none' stroke='%23c9a96e' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;opacity:0;animation:tm-rise 3.6s ease-in-out infinite;}.tm-steam i:nth-child(2){left:7px;animation-delay:1.8s;}@keyframes tm-rise{0%{transform:translateY(4px) scaleX(1);opacity:0;}25%{opacity:1;}60%{transform:translateY(-6px) scaleX(-1);opacity:.5;}100%{transform:translateY(-14px) scaleX(1);opacity:0;}}@media (prefers-reduced-motion: reduce){.tm-steam{display:none;}}</style><span class="tm-wrap"><img loading="lazy" src="/footer-teacup-mark.png" alt="British TV Hub" width="34" height="31" style="display:block;"><span class="tm-steam" aria-hidden="true"><i></i><i></i></span></span>
@@ -820,13 +706,10 @@ document.addEventListener('click', function(e){
   </div>
 </footer>
 
-
 <script>
-(function() {
-  var year = new Date().getFullYear();
-  document.querySelectorAll('.js-year').forEach(function(el) { el.textContent = year; });
-})();
+  document.querySelectorAll('.js-year').forEach(el => el.textContent = new Date().getFullYear());
 </script>
+
 <button id="backToTop" onclick="scrollToTop()" title="Back to top" style="display:none;position:fixed;bottom:30px;right:30px;width:48px;height:48px;background:#c9a96e;color:#1a2135;border:none;border-radius:50%;font-size:24px;cursor:pointer;z-index:99;transition:all 0.3s ease;box-shadow:0 4px 12px rgba(0,0,0,0.2);" onmouseover="this.style.background='#d4b47a';this.style.transform='scale(1.1)';this.style.boxShadow='0 6px 16px rgba(201,168,76,0.3)'" onmouseout="this.style.background='#c9a96e';this.style.transform='scale(1)';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.2)'">↑</button>
 
 <script>
@@ -894,5 +777,56 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 });
 </script>
+
+<script>
+// Sticky nav shrink on scroll
+(function(){
+  var nav = document.querySelector('nav.site-nav-std');
+  if (!nav) return;
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 80) nav.classList.add('nav-scrolled');
+    else nav.classList.remove('nav-scrolled');
+  }, { passive: true });
+})();
+
+// Divider draw-in + editorial card reveal + stat count-up
+(function(){
+  var divider = document.getElementById('heroDivider');
+  var card = document.getElementById('editorialCard');
+  var statNum = document.getElementById('statNum');
+  if (!divider && !card) return;
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var counted = false;
+
+  function countUp(el, target, duration){
+    if (reduceMotion){ el.textContent = target + '+'; return; }
+    var start = null;
+    function step(ts){
+      if (!start) start = ts;
+      var progress = Math.min((ts - start) / duration, 1);
+      el.textContent = Math.floor(progress * target) + '+';
+      if (progress < 1) requestAnimationFrame(step);
+      else el.textContent = target + '+';
+    }
+    requestAnimationFrame(step);
+  }
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if (!entry.isIntersecting) return;
+      if (entry.target === divider) divider.classList.add('hd-visible');
+      if (entry.target === card){
+        card.classList.remove('ec-hidden');
+        if (!counted && statNum){ counted = true; countUp(statNum, 26, 1400); }
+      }
+      io.unobserve(entry.target);
+    });
+  }, { threshold: 0.3 });
+
+  if (divider) io.observe(divider);
+  if (card) io.observe(card);
+})();
+</script>
 </body>
 </html>
+
