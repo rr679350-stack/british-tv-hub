@@ -187,3 +187,39 @@ section.lib-wrap .hp-prose p:last-child{margin:0;}
 .hp-table tr:last-child th,.hp-table tr:last-child td{border-bottom:0;}
 @media (max-width:760px){.hp-table th,.hp-table td{padding:12px 12px;font-size:16px;}}
 @media (max-width:360px){.hp-table th,.hp-table td{padding:10px 7px;font-size:15px;overflow-wrap:anywhere;}}
+/* Show guides */
+.sg-facts{font:600 15px/1.6 'Raleway',sans-serif;color:#c1cadd;margin:0 0 18px;}
+.sg-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px;}
+.sg-cta .ww-btn{margin:0;}
+.sg-cta .wl-dropdown{position:relative;}
+.sg-cta .wl-dd-toggle{min-height:46px;padding:0 18px;background:transparent;border:1px solid #c9a96e;border-radius:2px;color:#f0e8d4;font:600 15px 'Raleway',sans-serif;cursor:pointer;}
+.sg-cta .wl-dd-toggle.active{background:#363f58;}
+.sg-cta .wl-dd-menu{display:none;position:absolute;top:calc(100% + 4px);left:0;min-width:190px;z-index:20;background:#1a2135;border:1px solid #c9a96e;}
+.sg-cta .wl-dropdown.open .wl-dd-menu{display:block;}
+.sg-cta .wl-dd-item{display:block;width:100%;min-height:44px;padding:0 16px;text-align:left;background:none;border:0;color:#f0e8d4;font:600 15px 'Raleway',sans-serif;cursor:pointer;}
+.sg-cta .wl-dd-item:hover{background:#363f58;}
+.sg-cta .wl-dd-item.active{color:#e3c890;}
+.sg-cta .wl-dd-item.active::before{content:"\2713\00a0";}
+.sg-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0 0;padding:0;list-style:none;}
+.sg-grid.sg-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.sg-grid li{background:#363f58;border-radius:12px;padding:22px 24px;}
+section.lib-wrap .sg-grid h3{font:400 22px/1.25 'Playfair Display',serif;color:#f0e8d4;margin:0 0 4px;}
+section.lib-wrap .sg-grid p{font-size:17px;line-height:1.5;color:#e0dccb;margin:6px 0 0;}
+section.lib-wrap .sg-grid p.sg-meta{font:600 14px/1.5 'Raleway',sans-serif;color:#e3c890;margin:0;}
+.sg-grid a{color:#e3c890;font-weight:600;text-decoration:underline;text-underline-offset:3px;}
+.sg-grid a.sg-more{display:inline-flex;align-items:center;min-height:44px;font:600 15px 'Raleway',sans-serif;}
+.sg-watch{background:#363f58;border:1px solid #c9a96e;border-radius:12px;padding:26px 28px;margin-top:22px;display:flex;gap:28px;align-items:center;justify-content:space-between;}
+section.lib-wrap .sg-watch h3{font:400 28px/1.2 'Playfair Display',serif;color:#f0e8d4;margin:0 0 6px;}
+section.lib-wrap .sg-watch p{font-size:18px;line-height:1.5;color:#e0dccb;margin:0 0 6px;max-width:44em;}
+.sg-watch .ww-btn{flex:none;margin:0;}
+.sg-grid li:only-child{grid-column:1/-1;}
+.sg-video{position:relative;aspect-ratio:16/9;max-width:860px;border-radius:12px;overflow:hidden;margin-top:22px;background:#0f1424;}
+.sg-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+.sg-after{margin:18px 0 0;}
+.sg-puzzle{overflow-x:auto;}
+.sg-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px;}
+.sg-photos figure{margin:0;}
+.sg-photos img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;}
+.sg-photos figcaption{font:16px/1.4 'Crimson Text',serif;color:#c1cadd;margin-top:8px;}
+@media (max-width:1000px){.sg-grid.sg-3{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media (max-width:760px){.sg-grid,.sg-grid.sg-3{grid-template-columns:minmax(0,1fr);gap:12px;}.sg-grid li{padding:18px;}.sg-watch{display:block;padding:20px 18px;}.sg-watch .ww-btn{display:flex;margin-top:14px;}.sg-photos{grid-template-columns:minmax(0,1fr);}section.lib-wrap .sg-grid h3{font-size:21px !important;}section.lib-wrap .sg-grid p,section.lib-wrap .sg-watch p{font-size:17px !important;}section.lib-wrap .sg-grid p.sg-meta{font-size:14px !important;}section.lib-wrap .sg-watch h3{font-size:24px !important;}.lib-hero p.sg-facts{font-size:15px !important;}.sg-cta .wl-dd-toggle,.sg-cta .wl-dd-toggle span,.sg-cta .wl-dd-item{font-size:15px !important;}section.lib-wrap .lib-card p,section.lib-wrap .ww-card p:not(.ww-r){font-size:16px !important;}section.lib-wrap .ww-card p.ww-r,section.lib-wrap .lib-count span{font-size:15px !important;}.sg-puzzle .lcw-btn{font-size:14px !important;}}
