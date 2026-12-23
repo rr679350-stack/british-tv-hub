@@ -216,6 +216,7 @@ section.lib-wrap .sg-watch p{font-size:18px;line-height:1.5;color:#e0dccb;margin
 .sg-video{position:relative;aspect-ratio:16/9;max-width:860px;border-radius:12px;overflow:hidden;margin-top:22px;background:#0f1424;}
 .sg-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
 .sg-after{margin:18px 0 0;}
+section.lib-wrap .sg-watch p a,section.lib-wrap .tt-main p a,section.lib-wrap .lib-lede a{color:#e3c890;text-decoration:underline;text-underline-offset:3px;}
 .sg-puzzle{overflow-x:auto;}
 .sg-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px;}
 .sg-photos figure{margin:0;}

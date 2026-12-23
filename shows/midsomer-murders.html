@@ -53,260 +53,7 @@ gtag('config', 'G-P1L8CVNKS6');
 <meta name="twitter:title" content="Midsomer Murders: Where to Watch in the US | British TV Hub">
 <meta name="twitter:description" content="Where to watch Midsomer Murders in the US, where to start, the best episodes ranked, the Barnabys and their sergeants.">
 <meta name="twitter:image" content="https://britishtvhub.com/midsomer-murders-beginners-guide-hero.webp">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg: #1e2640;
-      --bg-dark: #131926;
-      --bg-card: #363f58;
-      --border: #4a5570;
-      --gold: #c9a96e;
-      --gold-light: #dab870;
-      --gold-muted: #b89860;
-      --red: #8b1a2e;
-      --red-accent: #c0392b;
-      --text: #f0e8d4;
-      --text-muted: #d4c4a4;
-      --text-dim: #b0bcd4;
-      --text-light: #d4c4a4;
-      --navy-light: #2a3450;
-      --white: #ffffff;
-    }
-    .show-card { display: grid; grid-template-columns: 1fr; background: #363f58; border: 1px solid #3d4a60; border-left: 4px solid #3d4a60; padding: 1.5rem; margin-bottom: 1.25rem; border-radius: 12px; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
-    .show-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.3); border-color: var(--gold); border-left-color: var(--gold); }
-    .show-card:last-of-type { margin-bottom: 0; }
-    .show-card-inner { display: grid; grid-template-columns: 1fr 210px; gap: 1.75rem; align-items: start; }
-    .show-badge { display: inline-block; font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; padding: 0.3rem 0.75rem; border-radius: 2px; margin-bottom: 0.75rem; }
-    .badge-classic { background: rgba(201,168,76,0.15); color: var(--gold); border: 1px solid rgba(201,168,76,0.3); }
-    .badge-new { background: rgba(100,160,220,0.12); color: #b8d8f5; border: 1px solid rgba(100,160,220,0.3); }
-    .badge-essential { background: rgba(192,57,43,0.15); color: #f3b0a5; border: 1px solid rgba(192,57,43,0.3); }
-    .badge-gem { background: rgba(80,180,160,0.12); color: #a0e0d3; border: 1px solid rgba(80,180,160,0.3); }
-    .badge-female { background: rgba(200,140,180,0.15); color: #d8a0c0; border: 1px solid rgba(200,140,180,0.3); }
-    .show-card .show-title { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 700; color: var(--gold-light); line-height: 1.2; margin-bottom: 0.35rem; }
-    .show-card .show-meta { font-family: 'Montserrat', sans-serif; font-size: 10px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-dim); margin-bottom: 0.8rem; }
-    .show-card .show-meta span { color: rgba(201,168,76,0.5); margin: 0 0.4rem; }
-    .show-card .show-desc { font-size: 1.05rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 1rem; }
-    .show-card .show-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0; }
-    .show-card .tag { font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-dim); border: 1px solid rgba(255,255,255,0.1); padding: 0.25rem 0.6rem; border-radius: 2px; }
-    .tag-stream { background: var(--red-accent); color: var(--white); border-color: var(--red-accent); font-weight: 600; }
-    .tag-stream.britbox { background: #c0392b; }
-    .tag-stream.acorn { background: #2e7d32; }
-    .show-aside { background: var(--navy-light); border: 1px solid rgba(201,168,76,0.15); border-radius: 3px; padding: 1.1rem; }
-    .show-aside .aside-label { font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-light, #e8c97a); margin-bottom: 0.7rem; padding-bottom: 0.5rem; border-bottom: 1px solid rgba(201,168,76,0.15); }
-    .show-aside .aside-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; padding: 0.3rem 0; border-bottom: 1px solid rgba(255,255,255,0.04); gap: 0.2rem 0.75rem; }
-    .show-aside .aside-row:last-of-type { border-bottom: none; }
-    .show-aside .aside-key { font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-dim); flex-shrink: 0; }
-    .show-aside .aside-val { font-size: 0.85rem; color: var(--text-muted); text-align: right; flex: 1 1 auto; min-width: 70px; overflow-wrap: break-word; word-break: normal; }
-    .show-aside .aside-link { display: block; margin-top: 0.9rem; text-align: center; font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #1a2135; background: var(--gold); padding: 8px 14px; border-radius: 2px; text-decoration: none; transition: background 0.2s; }
-    .show-aside .aside-link:hover { background: var(--gold-light); }
-    @media (max-width: 640px) { .show-card-inner { grid-template-columns: 1fr; } }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { background: var(--bg); color: var(--text); font-family: 'Crimson Text', serif; font-size: 18px; line-height: 1.7; }
-    a { color: var(--gold); text-decoration: none; }
-    a:hover { color: var(--gold-light); }
-
-    nav { background: var(--bg-dark); border-bottom: 1px solid var(--border); padding: 0 40px; display: flex; align-items: center; justify-content: space-between; }
-    .nav-brand { display: flex; flex-direction: column; padding: 14px 0; }
-    .nav-title { font-family: 'Playfair Display', serif; font-size: 16px; color: var(--text); }
-    .nav-sub { font-family: 'Raleway', sans-serif; font-size: 8px; letter-spacing: 2px; text-transform: uppercase; color: var(--text-dim); }
-    .nav-links { display: flex; gap: 4px; align-items: center; }
-    .nlink { background: none; border: none; color: var(--text-dim); font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; padding: 20px 11px; text-decoration: none; }
-    .nlink:hover { color: var(--text); }
-    .nlink.active { color: var(--gold); border-bottom: 2px solid var(--gold); }
-    .nav-guide-btn { background: var(--red); color: #f5e8d0; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; padding: 7px 14px; border-radius: 3px; margin-left: 8px; }
-    .nav-guide-btn:hover { background: #a01f36; color: #f5e8d0; }
-    .nav-nl-btn { background: none; border: 1px solid var(--gold); color: var(--gold); font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; padding: 6px 13px; border-radius: 3px; margin-left: 4px; }
-    .nav-nl-btn:hover { background: var(--gold); color: var(--bg-dark); }
-
-    .breadcrumb { background: var(--bg-dark); border-bottom: 1px solid var(--border); padding: 10px 40px; font-family: 'Raleway', sans-serif; font-size: 11px; color: var(--text-dim); }
-    .breadcrumb a { color: var(--text-dim); }
-    .breadcrumb a:hover { color: var(--gold); }
-    .breadcrumb span { margin: 0 6px; }
-
-    .page-wrap { max-width: 820px; margin: 0 auto; padding: 40px 40px 80px; }
-
-    .show-eyebrow { font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
-    .show-title { font-family: 'Playfair Display', serif; font-size: 52px; line-height: 1.1; color: var(--text); margin-bottom: 16px; }
-    .show-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
-    .tag { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); border: 1px solid var(--border); padding: 4px 12px; border-radius: 2px; }
-
-    .divider { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
-
-    .show-description { font-size: 20px; line-height: 1.75; color: var(--text); margin-bottom: 32px; }
-
-    .watch-card { background: var(--bg-card); border: 1px solid var(--gold); border-radius: 12px; padding: 24px 28px; margin-bottom: 32px; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
-    .watch-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.3); }
-    .watch-label { font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
-    .watch-service { font-family: 'Playfair Display', serif; font-size: 26px; color: var(--text); margin-bottom: 4px; }
-    .watch-detail { font-family: 'Raleway', sans-serif; font-size: 12px; letter-spacing: 1px; color: #d4c4a4; margin-bottom: 16px; }
-    .watch-btn{ display: inline-block; background: var(--gold); color: #1a2135; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 600; padding: 12px 24px; border-radius: 2px; text-decoration: none; margin-right: 10px; }
-    .watch-btn-secondary { display: inline-block; background: transparent; border: 1px solid var(--gold); color: var(--gold); font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 600; padding: 11px 22px; border-radius: 2px; text-decoration: none; }
-    .watch-btn-secondary:hover { background: rgba(201,169,110,0.1); }
-    .watch-btn:hover { background: var(--gold-light); color: var(--bg-dark); }
-    .watch-free { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); font-family: 'Raleway', sans-serif; font-size: 11px; color: var(--text-dim); }
-    .watch-free strong { color: var(--text-muted); }
-    .read-card { background: var(--bg-card); border: 1px solid var(--red); border-radius: 12px; padding: 24px 28px; margin-bottom: 32px; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
-    .read-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.3); }
-    .read-label { font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #c9a96e; margin-bottom: 12px; }
-    .read-title { font-family: 'Playfair Display', serif; font-style: italic; font-size: 22px; color: var(--text); margin-bottom: 4px; }
-    .read-author { font-family: 'Raleway', sans-serif; font-size: 12px; letter-spacing: 1px; color: var(--text-muted); margin-bottom: 16px; }
-    .read-btn{ display: inline-block; background: var(--gold); color: #1a2135; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 600; padding: 12px 24px; border-radius: 2px; text-decoration: none; }
-    .read-btn:hover { opacity: 0.88; }
-    .bookshelf-cta { background: rgba(201,169,110,0.08); border-left: 3px solid var(--gold); border-radius: 0 8px 8px 0; padding: 14px 20px; margin-bottom: 32px; }
-    .bookshelf-cta p { margin: 0 0 8px; font-family: 'Crimson Text', serif; font-size: 15px; line-height: 1.5; color: var(--text-muted); }
-    .bookshelf-cta p:last-child { margin-bottom: 0; }
-    .bookshelf-cta a { color: var(--gold); text-decoration: none; font-weight: 600; }
-    .bookshelf-cta a:hover { text-decoration: underline; }
-
-    .section-label { font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: #b0bcd4; margin-bottom: 16px; }
-    .section-header { position: relative; padding-top: 1.5rem; margin-bottom: 1.5rem; }
-    .section-header::before { content: ""; display: block; width: 48px; height: 3px; background: var(--gold); margin-bottom: 1.25rem; }
-    .section-header h2 { font-family: 'Playfair Display', serif; font-size: clamp(1.9rem, 4vw, 2.7rem); font-weight: 700; color: var(--text); line-height: 1.2; margin-bottom: 0.75rem; }
-    .section-header h2 em { font-style: italic; color: var(--gold-light); }
-    .section-header p { font-size: 1.05rem; color: var(--text-muted); max-width: 600px; line-height: 1.7; }
-    .similar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-bottom: 32px; }
-    .similar-card { background: #2a3450; border: 1px solid #5a6885; border-radius: 12px; padding: 16px 18px; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
-    .similar-card:hover { border-color: var(--gold); transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.3); }
-    .similar-name { font-family: 'Playfair Display', serif; font-size: 17px; color: #f0e8d4; margin-bottom: 5px; }
-    .similar-where { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: #d4b47a; }
-
-    .related-links { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
-    .related-link { font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: #e0d4b8; border: 1px solid #5a6885; padding: 9px 16px; border-radius: 2px; }
-    .related-link:hover { border-color: #d4b47a; color: #f0e8d4; background: #2a3450; }
-
-    footer { background: var(--bg-dark); border-top: 1px solid var(--border); padding: 32px 40px; text-align: center; }
-    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 12px; }
-    .footer-links a { font-family: 'Raleway', sans-serif; font-size: 15px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-dim); padding: 0 6px; }
-    .footer-links a:hover { color: var(--gold); }
-    .footer-links span { color: #c1cadd; font-size: 10px; }
-    .footer-brand { font-family: 'Playfair Display', serif; font-size: 16px; color: var(--text-muted); margin-bottom: 8px; }
-    .footer-legal { font-family: 'Raleway', sans-serif; font-size: 15px; color: #b0bcd4; line-height: 1.6; max-width: 600px; margin: 0 auto; }
-
-    @media (max-width: 700px) {
-      nav { padding: 0 16px; flex-wrap: wrap; }
-      .nav-links { flex-wrap: wrap; gap: 0; }
-      .page-wrap { padding: 24px 20px 60px; }
-      .show-title { font-size: 36px; }
-      footer { padding: 24px 20px; }
-    }
-  
-    /* === STANDARD NAV (canonical) === */
-    nav.site-nav-std { background: rgba(35,42,58,0.98); border-bottom: 1px solid #4a5570; display: flex; align-items: center; justify-content: space-between; padding: 0 32px; position: sticky; top: 0; z-index: 100; backdrop-filter: blur(8px); flex-wrap: nowrap; }
-    nav.site-nav-std .nav-brand { padding: 16px 16px 16px 0; flex-shrink: 0; }
-    nav.site-nav-std .nav-title { font-family: 'Playfair Display', serif; font-size: 16px; color: #f0e8d4; white-space: nowrap; }
-    nav.site-nav-std .nav-sub { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; margin-top: 2px; opacity: 0.7; font-style: italic; color: #c1cadd; white-space: nowrap; }
-    nav.site-nav-std .nav-links { display: flex; align-items: center; flex-wrap: nowrap; }
-    nav.site-nav-std .nlink { padding: 20px 11px; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #c9a96e; cursor: pointer; border: none; background: transparent; border-bottom: 2px solid transparent; transition: all 0.2s; white-space: nowrap; font-weight: 500; text-decoration: none; display: inline-block; }
-    nav.site-nav-std .nlink:hover { color: #ffffff; }
-    nav.site-nav-std .nlink.on { color: #ffffff; border-bottom: 2px solid #c9a96e; }
-    nav.site-nav-std .nav-guide-btn { background: #8b1a2e; color: #f5e8d0; border: none; border-bottom: none; margin: 10px 0 10px 6px; padding: 11px 14px; font-size: 11px; letter-spacing: 1px; font-family: 'Raleway', sans-serif; text-transform: uppercase; white-space: nowrap; cursor: pointer; text-decoration: none; display: inline-block; }
-    nav.site-nav-std .nav-guide-btn:hover { background: #a01f36; color: #fff; }
-    nav.site-nav-std .nav-nl-btn { border: 1px solid #c9a96e; color: #c9a96e; background: #1a2135; margin: 10px 0 10px 4px; padding: 11px 12px; font-size: 11px; letter-spacing: 1px; font-family: 'Raleway', sans-serif; text-transform: uppercase; white-space: nowrap; text-decoration: none; display: inline-block; }
-    nav.site-nav-std .nav-nl-btn:hover { border-color: #ffffff; color: #ffffff; background: #2c3a50; }
-    @media (max-width: 900px) {
-      nav.site-nav-std { padding: 0 12px; flex-wrap: wrap; }
-      nav.site-nav-std .nav-links { overflow-x: auto; width: 100%; padding-bottom: 2px; }
-      nav.site-nav-std .nlink { padding: 14px 9px; font-size: 10px; }
-      nav.site-nav-std .nav-guide-btn, nav.site-nav-std .nav-nl-btn { font-size: 10px; padding: 9px 12px; }
-    }
-
-  
-    .wl-dropdown { position: relative; display: inline-block; margin: 16px 0 0; }
-    .wl-dd-toggle { font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 0.5px; text-transform: uppercase; background: transparent; border: 1px solid var(--border); color: var(--text-dim); padding: 6px 10px; cursor: pointer; border-radius: 2px; display: inline-flex; align-items: center; gap: 6px; transition: border-color 0.2s, color 0.2s; }
-    .wl-dd-toggle:hover { border-color: var(--gold); color: var(--text); }
-    .wl-dd-toggle.active { border-color: var(--gold); color: var(--gold-light); }
-    .wl-dd-caret { font-size: 8px; }
-    .wl-dd-menu { display: none; position: absolute; top: 100%; left: 0; margin-top: 4px; background: var(--bg-dark, #1a2135); border: 1px solid var(--border); min-width: 150px; z-index: 20; }
-    .wl-dropdown.open .wl-dd-menu { display: block; }
-    .wl-dd-item { display: block; width: 100%; text-align: left; font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 0.5px; text-transform: uppercase; background: none; border: none; color: var(--text-dim); padding: 8px 12px; cursor: pointer; }
-    .wl-dd-item:hover { background: rgba(255,255,255,0.05); color: var(--text); }
-    .wl-dd-item.active { color: var(--gold-light); }
-    .wl-dd-item.active::before { content: "¹3  "; }
-</style>
-<style>
-/* Fix: allow header nav to wrap instead of clipping items when it overflows (narrow screens only) */
-@media (max-width: 1300px) {
-  nav.site-nav-std .nav-links, .nav-links { flex-wrap: wrap !important; row-gap: 4px; justify-content: center !important; }
-}
-</style>
-<style>
-/* Two-row nav: primary links + brand on top, action buttons below */
-nav.site-nav-std { flex-direction: column !important; align-items: stretch !important; }
-.nav-top-row { display: grid !important; grid-template-columns: auto 1fr auto; align-items: center !important; width: 100%; gap: 16px; }
-.nav-top-row .nav-links { display: flex !important; justify-content: center !important; }
-.nav-actions-row { display: flex !important; align-items: center !important; justify-content: center !important; gap: 8px; flex-wrap: wrap; width: 100%; padding: 8px 0 10px; border-top: 1px solid rgba(201,168,76,0.15); margin-top: 4px; }
-@media (max-width: 1300px) {
-  .nav-top-row { flex-wrap: wrap; justify-content: center; row-gap: 6px; }
-}
-@media (max-width: 480px) {
-  .nav-actions-row { gap: 6px; }
-  .nav-actions-row a { font-size: 11px !important; padding: 8px 10px !important; }
-}
-</style>
-<style>
-/* Nav search */
-.nav-search { position: relative; justify-self: end; }
-.nav-search-toggle { background: transparent; border: 1px solid #c9a96e; color: #c9a96e; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; font-weight: 600; cursor: pointer; padding: 10px 16px; line-height: 1; white-space: nowrap; }
-.nav-search-toggle:hover { background: #c9a96e; color: #1a2135; }
-.nav-search-box { position: absolute; top: 100%; right: 0; background: #1e2433; border: 1px solid #3d4a60; padding: 10px; width: 280px; z-index: 200; box-shadow: 0 8px 24px rgba(0,0,0,0.35); }
-.nav-search-box input { width: 100%; padding: 10px 12px; background: #2c3345; border: 1px solid #3d4a60; color: #e8dfc8; font-family: 'Crimson Text', serif; font-size: 15px; box-sizing: border-box; outline: none; }
-.nav-search-box input:focus { border-color: #c9a96e; }
-.nav-search-results { margin-top: 8px; max-height: 320px; overflow-y: auto; }
-.nav-search-results a { display: block; padding: 8px 10px; color: #c9a96e; text-decoration: none; font-family: 'Raleway', sans-serif; font-size: 12px; border-bottom: 1px solid rgba(61,74,96,0.5); }
-.nav-search-results a:hover { background: #2c3345; color: #ffffff; }
-.nav-search-empty { padding: 8px 10px; color: #c1cadd; font-size: 12px; font-family: 'Raleway', sans-serif; }
-.nav-actions{display:flex;align-items:center;gap:18px;justify-self:end;}
-.nav-tea{position:relative;display:inline-flex;align-items:center;}
-.nav-tea-link{font-size:25px;text-decoration:none;line-height:1;padding:6px 0;display:inline-block;filter:grayscale(0.35);transition:transform 0.2s ease,filter 0.2s ease;}
-.nav-tea-link:hover,.nav-tea-link:focus{transform:scale(1.15);filter:grayscale(0);outline:none;}
-.nav-tea-tooltip{position:absolute;top:100%;right:0;margin-top:4px;background:#1e2433;border:1px solid #3d4a60;padding:10px 14px;white-space:nowrap;font-family:'Raleway',sans-serif;font-size:11px;color:#e8dfc8;text-align:center;opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity 0.2s ease,transform 0.2s ease;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,0.35);border-radius:2px;pointer-events:none;}
-.nav-tea-tooltip strong{display:block;color:#c9a96e;font-family:'Playfair Display',serif;font-size:13px;font-weight:400;font-style:normal;margin-bottom:2px;}
-.nav-tea:hover .nav-tea-tooltip,.nav-tea-link:focus + .nav-tea-tooltip{opacity:1;visibility:visible;transform:translateY(0);}
-/* Discover dropdown */
-.nav-dropdown{ position:relative; display:inline-block; }
-.nav-dropdown-toggle{ font-family:'Raleway',sans-serif; font-size:13px; padding:22px 14px; letter-spacing:1px; text-transform:uppercase; color:#c9a96e; background:transparent; border:none; cursor:pointer; }
-.nav-dropdown-toggle:hover{ color:#ffffff; }
-.nav-dropdown-menu{ position:absolute; top:100%; left:0; background:#1e2433; border:1px solid #3d4a60; min-width:230px; z-index:200; box-shadow:0 8px 24px rgba(0,0,0,0.35); padding:6px 0; max-height:calc(100vh - 90px); overflow-y:auto; -webkit-overflow-scrolling:touch; flex-direction:column; }
-@media (min-width:641px){
-  .nav-dropdown-menu{ display:none; flex-direction:row; align-items:flex-start; left:auto; right:0; min-width:0; width:max-content; max-width:calc(100vw - 32px); padding:18px 6px; max-height:82vh; }
-  .nav-dropdown-col{ flex:0 1 auto; min-width:150px; padding:0 10px; border-right:1px solid #3d4a60; }
-  .nav-dropdown-col:last-child{ border-right:none; }
-}
-@media (min-width:641px) and (max-width:1200px){ .nav-dropdown-menu{ flex-wrap:wrap; width:min(560px, calc(100vw - 32px)); row-gap:14px; } .nav-dropdown-col{ flex:1 1 45%; border-right:none; } }
-.nav-dropdown-menu a{ display:block; padding:10px 16px; font-family:'Raleway',sans-serif; font-size:12px; letter-spacing:1px; text-transform:uppercase; color:#c9a96e; text-decoration:none; white-space:nowrap; }
-.nav-dropdown-menu a:hover{ background:#2c3345; color:#ffffff; }
-.nav-dropdown-label{ padding:12px 16px 4px; font-family:'Raleway',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:#a8b3cc; border-top:1px solid #3d4a60; margin-top:4px; }
-.nav-dropdown-label:first-child{ border-top:none; margin-top:0; padding-top:6px; }
-@media (max-width: 1300px) {
-  .nav-search-box { right: auto; left: 0; }
-}
-</style>
-<script src="/search-index.js" defer></script>
-<script src="/site-search.js" defer></script>
-<style>
-/* Bigger nav tabs on the top row */
-nav.site-nav-std .nlink, .nlink { font-size: 13px !important; padding: 22px 14px !important; letter-spacing: 1px !important; }
-@media (max-width: 1300px) {
-  nav.site-nav-std .nlink, .nlink { font-size: 12px !important; padding: 12px 10px !important; }
-}
-</style>
-<style>
-/* Nav stays pinned at a constant size while scrolling */
-nav.site-nav-std { position: sticky !important; top: 0 !important; z-index: 100 !important; }
-</style>
-<style>
-/* Larger text sitewide for readability (senior-friendly pass) */
-.section-label { font-size: 13px !important; }
-.show-eyebrow { font-size: 13px !important; }
-.show-card-meta { font-size: 14px !important; }
-.platform-tagline { font-size: 13px !important; }
-.tag, .vpn-badge { font-size: 13px !important; }
-.nav-actions-row a { font-size: 12px !important; }
-.page-hero-meta { font-size: 13px !important; }
-</style>
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "TVSeries",
@@ -326,19 +73,322 @@ nav.site-nav-std { position: sticky !important; top: 0 !important; z-index: 100 
   "url": "https://britishtvhub.com/shows/midsomer-murders.html"
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Midsomer Murders still being made?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. ITV has commissioned Series 26, four new feature-length mysteries, with Neil Dudgeon continuing as DCI John Barnaby."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many episodes of Midsomer Murders are there?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "144 feature-length episodes have been released since the pilot in 1997. Series 26 will add four more, bringing the total to 148."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are Tom Barnaby and John Barnaby related?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, they are cousins. John Barnaby takes over as lead detective after Tom retires at the end of Series 13."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to watch Midsomer Murders in order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Each episode is a self-contained mystery. Watching in order adds context around family life and changes of sergeant, but it is not essential."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Midsomer a real place?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Midsomer is a fictional county, filmed in real towns and villages, mostly in Oxfordshire and Buckinghamshire."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I watch Midsomer Murders in the US?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Acorn TV carries Series 1–25, including through the Acorn TV channel on Prime Video. Pluto TV currently offers Seasons 1–24 free on demand, plus a dedicated Midsomer Murders live channel. Availability can change."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Midsomer Murders based on books?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, on Caroline Graham's seven Chief Inspector Barnaby novels, published between 1987 and 2004. The show adapted them early on and has told original stories ever since."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://britishtvhub.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Browse Shows", "item": "https://britishtvhub.com/shows-index.html"},
+    {"@type": "ListItem", "position": 3, "name": "Midsomer Murders", "item": "https://britishtvhub.com/shows/midsomer-murders.html"}
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    .show-card { transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; border-radius: 12px; }
+    .show-card:hover { background: #2c3345 !important; transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
+    :root {
+      --bg: #1a2135;
+      --bg-dark: #131926;
+      --bg-card: #363f58;
+      --border: #3d4a60;
+      --gold: #c9a96e;
+      --red: #8b1a2e;
+      --text: #e8dfc8;
+      --text-muted: #c8b99a;
+      --text-dim: #a0aec8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: 'Crimson Text', serif; font-size: 18px; line-height: 1.7; }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { color: #e0c080; }
+
+    /* NAV */
+    nav { background: rgba(35,42,58,0.98); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; padding: 0 32px; position: sticky; top: 0; z-index: 100; backdrop-filter: blur(8px); }
+    .nav-brand { padding: 16px 0; }
+    .nav-title { font-family: 'Playfair Display', serif; font-size: 16px; color: var(--text); }
+    .nav-sub { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; margin-top: 2px; opacity: 0.7; font-style: italic; color: #c1cadd; }
+    .nav-links { display: flex; align-items: center; }
+    .nlink { padding: 20px 11px; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); cursor: pointer; border: none; background: transparent; border-bottom: 2px solid transparent; transition: all 0.2s; white-space: nowrap; font-weight: 500; text-decoration: none; display: inline-block; }
+    .nlink:hover { color: #ffffff; }
+    .nlink.on { color: #ffffff; border-bottom: 2px solid var(--gold); }
+    .nav-guide-btn { background: var(--red) !important; color: #f5e8d0 !important; border: none !important; border-bottom: none !important; margin: 10px 0 10px 6px; padding: 11px 14px !important; font-size: 11px !important; letter-spacing: 1px !important; font-family: 'Raleway', sans-serif !important; text-transform: uppercase !important; white-space: nowrap; cursor: pointer; text-decoration: none; display: inline-block; }
+    .nav-guide-btn:hover { background: #a01f36 !important; color: #fff !important; }
+    .nav-nl-btn { border: 1px solid var(--gold) !important; color: var(--gold) !important; background: #1a2135 !important; margin: 10px 0 10px 4px; padding: 11px 12px !important; font-size: 11px !important; letter-spacing: 1px !important; font-family: 'Raleway', sans-serif !important; text-transform: uppercase !important; white-space: nowrap; text-decoration: none; display: inline-block; }
+    .nav-nl-btn:hover { border-color: #ffffff !important; color: #ffffff !important; background: #2c3a50 !important; }
+
+    /* HERO */
+    .page-hero { background: var(--bg-dark); border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; min-height: 270px; }
+    .page-hero-text { padding: 32px 40px 28px; display: flex; flex-direction: column; justify-content: center; }
+    .page-hero-img { position: relative; overflow: hidden; }
+    .page-hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; animation: heroZoom 24s ease-in-out infinite alternate; transform-origin: 60% 35%; }
+    .page-hero-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to right, var(--bg-dark) 0%, rgba(19,25,38,0.35) 30%, rgba(19,25,38,0.1) 100%); }
+    @keyframes heroZoom { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.1) translate(-1.5%, -1%); } }
+    .hero-eyebrow { font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #c9a96e; margin-bottom: 14px; }
+    .hero-title { font-family: 'Playfair Display', serif; font-size: 40px; font-weight: 400; color: var(--text); margin-bottom: 12px; line-height: 1.15; opacity: 0; transform: translateY(18px); animation: heroFadeUp 0.8s ease forwards 0.15s; }
+    .hero-sub { font-family: 'Crimson Text', serif; font-size: 21px; color: var(--text-muted); max-width: 620px; font-style: italic; line-height: 1.6; opacity: 0; transform: translateY(18px); animation: heroFadeUp 0.8s ease forwards 0.4s; }
+    @keyframes heroFadeUp { to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) {
+      .page-hero-img img { animation: none; }
+      .hero-title, .hero-sub { animation: none; opacity: 1; transform: none; }
+    }
+
+    /* SHOW GRID */
+    .page-wrap { max-width: 1100px; margin: 0 auto; padding: 56px 40px 72px; }
+    .section-label { font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-dim); margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+    .shows-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .show-card { background: var(--bg-card); border: 1px solid var(--border); padding: 22px 24px; transition: border-color 0.2s, background 0.2s; display: block; }
+    .show-card:hover { border-color: var(--gold); background: #2a3248; }
+    .show-card-name { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--text); margin-bottom: 6px; line-height: 1.3; }
+    .show-card-meta { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 10px; }
+    .show-card-where { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); }
+    .platform-btn { display: inline-block; margin-top: 10px; font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); border: 1px solid rgba(201,169,110,0.5); background: transparent; padding: 6px 12px; border-radius: 2px; transition: background 0.2s, color 0.2s; text-decoration: none; }
+    .show-card:hover .platform-btn { background: var(--gold); color: var(--bg-dark); border-color: var(--gold); }
+    .coming-soon { border-style: dashed; opacity: 0.7; cursor: default; }
+    .coming-soon:hover { border-color: var(--border); background: var(--bg-card); }
+    .coming-soon .show-card-name { color: #b0b8cc; }
+    .coming-soon .show-card-where { color: #7a8090; }
+
+    /* NEWSLETTER + ETSY */
+    .cta-strip { background: var(--bg-dark); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 64px 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; max-width: 100%; }
+    .cta-block { max-width: 520px; }
+    .cta-eyebrow { font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #c9a96e; margin-bottom: 14px; }
+    .cta-title { font-family: 'Playfair Display', serif; font-size: 30px; font-weight: 400; color: var(--text); margin-bottom: 10px; line-height: 1.3; }
+    .cta-sub { font-family: 'Crimson Text', serif; font-size: 18px; font-style: italic; color: var(--text-muted); margin-bottom: 24px; line-height: 1.6; }
+    .nl-row { display: flex; gap: 0; }
+    .nl-input { background: #2c3345; border: 1px solid var(--border); color: var(--text); padding: 13px 16px; font-family: 'Crimson Text', serif; font-size: 17px; flex: 1; outline: none; }
+    .nl-input:focus { border-color: var(--gold); }
+    .nl-btn { background: var(--red); border: none; color: #f5e8d0; padding: 13px 22px; font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; white-space: nowrap; }
+    .nl-btn:hover { background: #a01f36; }
+    .nl-note { font-family: 'Raleway', sans-serif; font-size: 11px; color: #6070a0; margin-top: 10px; letter-spacing: 0.5px; }
+    .etsy-box { border: 1px solid var(--border); padding: 28px 30px; background: #1e2433; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+    .etsy-tag { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .etsy-title { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 400; color: var(--text); margin-bottom: 10px; line-height: 1.3; }
+    .etsy-desc { font-family: 'Crimson Text', serif; font-size: 17px; font-style: italic; color: var(--text-muted); line-height: 1.6; margin-bottom: 20px; }
+    .etsy-btn{ display: inline-block; background: var(--gold); color: #1a2135; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; padding: 12px 24px; font-weight: 600; text-decoration: none; text-align: center; }
+    .etsy-btn:hover { background: #e0c080; color: #1a2135; }
+
+    /* FOOTER */
+    footer { background: var(--bg-dark); border-top: 1px solid var(--border); padding: 28px 40px; text-align: center; }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-bottom: 14px; }
+    .footer-links a { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); text-decoration: none; }
+    .footer-links a:hover { color: #e0c080; }
+    .footer-brand { font-family: 'Raleway', sans-serif; font-size: 11px; color: #c1cadd; letter-spacing: 1px; margin-bottom: 10px; }
+    .footer-legal { font-family: 'Raleway', sans-serif; font-size: 15px; color: #b0bcd4; letter-spacing: 0.5px; line-height: 1.6;}
+
+    @media (max-width: 800px) {
+      nav { padding: 0 12px; flex-wrap: wrap; }
+      .nav-links { overflow-x: auto; width: 100%; padding-bottom: 2px; }
+      .nlink { padding: 14px 10px; font-size: 11px; }
+      .nav-guide-btn, .nav-nl-btn { font-size: 11px !important; padding: 8px 12px !important; }
+      .page-hero { grid-template-columns: 1fr; min-height: 0; }
+      .page-hero-text { padding: 24px 20px 18px; }
+      .page-hero-img { height: 140px; }
+      .page-hero-img::after { background: linear-gradient(to bottom, rgba(19,25,38,0.2) 0%, rgba(19,25,38,0.1) 100%); }
+      .hero-title { font-size: 28px; }
+      .hero-sub { font-size: 18px; }
+      .page-wrap { padding: 36px 20px 56px; }
+      .cta-strip { grid-template-columns: 1fr; padding: 40px 20px; gap: 36px; }
+      footer { padding: 24px 20px; }
+    }
+  
+
+  
+
+/* AGGRESSIVE Mobile optimization - SMALLER sizes */
+@media (max-width: 480px) {
+  /* Make logo TINY on mobile */
+  .nav-brand,
+  .nav-brand img {
+    height: 40px !important;
+    width: auto !important;
+    max-width: 100% !important;
+  }
+  
+/* Reduce nav padding and gaps */
+  .site-nav-std {
+    padding: 6px 12px !important;
+    gap: 4px !important;
+  }
+  
+  .nav-links {
+    gap: 4px !important;
+  }
+  
+  /* Smaller nav text */
+  .nlink {
+    font-size: 11px !important;
+    padding: 12px 6px !important;
+  }
+}
+@media (max-width: 480px) {
+  /* Make logo smaller on mobile */
+  .nav-brand img {
+    height: 50px !important;
+  }
+  
+/* Reduce nav padding */
+  .site-nav-std {
+    padding: 8px 16px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Tablet: medium logo */
+  .nav-brand img {
+    height: 60px !important;
+  }
+  
+}
+
+
+/* Hide eyebrows on mobile */
+@media (max-width: 768px) {
+  .hero-eyebrow,
+  .page-hero-eyebrow,
+  [class*="eyebrow"] {
+    display: none !important;
+  }
+}
+
+.site-card{border-radius:12px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.site-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,0.3);border-color:#c9a96e;}
+</style>
+<link rel="stylesheet" href="/listing-shared.css">
+
+
+
+
+
+
+
+
+
+
+
+<script src="/search-index.js" defer></script>
+<script src="/site-search.js" defer></script>
+
+
+
+
 <style>
-/* Mobile nav fix */
-@media (max-width:640px){
-  nav.site-nav-std{ position:static !important; padding:8px 12px !important; }
-  .nav-top-row{ grid-template-columns:1fr !important; row-gap:4px; }
-  .nav-brand{ justify-self:center !important; padding:6px 0 !important; }
-  .nav-brand img{ height:38px !important; }
-  .nav-links{ flex-wrap:wrap !important; justify-content:center !important; row-gap:0 !important; column-gap:0 !important; }
-  nav.site-nav-std .nlink, .nlink{ font-size:10.5px !important; padding:7px 6px !important; letter-spacing:.4px !important; }
-  .nav-dropdown-toggle{ padding:7px 6px !important; }
-  .nav-search{ justify-self:center !important; margin-top:2px; }
-  .nav-search-toggle{ padding:7px 12px !important; font-size:10px !important; }
-  .nav-search-box{ width:88vw !important; right:auto !important; left:50% !important; transform:translateX(-50%); }
+.continue-reading{margin:64px auto 56px;max-width:1100px;}
+.cr-heading{font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--text);margin:0 0 10px;}
+.cr-sub{font-family:'Crimson Text',serif;font-style:italic;font-size:15px;color:var(--text-muted);margin:0 0 36px;}
+.cr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;}
+@media (max-width:860px){.cr-grid{grid-template-columns:1fr;}}
+.cr-card{display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid var(--border);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.cr-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 12px 32px rgba(0,0,0,0.3);}
+.cr-body{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;}
+.cr-title{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text);margin:0 0 10px;line-height:1.3;}
+.cr-desc{font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;}
+.cr-link{ display:inline-block; align-self:flex-start; margin-top:auto; font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #1a2135; background: var(--gold); border-radius: 2px; padding: 12px 24px; text-decoration: none; }
+</style>
+<style>
+.genre-chip{font-family:'Raleway',sans-serif;font-size: 11px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;background:#c9a96e;color:#1a2332;padding: 12px 24px;text-decoration:none;border-radius:3px;display:inline-block;border:1px solid #c9a96e;transition:transform .15s ease,background .15s ease;}
+.genre-chip:hover{background:#dab870;transform:translateY(-2px);}
+</style>
+<style>
+.editorial-card{ max-width: 1100px; margin: 0 auto 60px; background: linear-gradient(135deg,#3a4566 0%,#28304e 100%); border: 1px solid #5a6a90; border-radius: 12px; padding: 40px 44px; text-align: left; display: flex; gap: 44px; align-items: center; box-shadow: 0 12px 36px rgba(0,0,0,0.45); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+    .editorial-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.3); }
+.editorial-card-logo{width:92px;height:92px;object-fit:contain;flex-shrink:0;}
+.editorial-card-divider{width:44px;height:2px;background:#c9a96e;margin:10px 0 16px;border:none;}
+.editorial-card-stat{display:flex;align-items:baseline;gap:10px;margin-top:20px;}
+.editorial-card-stat .stat-num{font-family:'Playfair Display',serif;font-size:32px;color:#c9a96e;line-height:1;}
+.editorial-card-stat .stat-label{font-family:'Raleway',sans-serif;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#a8a494;}
+/* Nav link underline on hover + sticky shrink */
+.nlink{position:relative;}
+.nlink::after{content:'';position:absolute;left:11px;right:11px;bottom:8px;height:2px;background:#c9a96e;transform:scaleX(0);transform-origin:left;transition:transform .25s cubic-bezier(.4,0,.2,1);}
+.nlink:hover::after{transform:scaleX(1);}
+.nlink.on::after{transform:scaleX(1);}
+.nav-brand img{transition:height .25s ease, filter .3s ease !important;}
+nav.site-nav-std.nav-scrolled .nav-brand img{height:48px !important;}
+nav.site-nav-std.nav-scrolled .nlink{padding-top:12px !important;padding-bottom:12px !important;}
+nav.site-nav-std{transition:box-shadow .25s ease;}
+nav.site-nav-std.nav-scrolled{box-shadow:0 6px 18px rgba(0,0,0,0.35);}
+@media (prefers-reduced-motion: reduce){
+  .nlink::after{transition:none;}
+  nav.site-nav-std .nav-brand img,nav.site-nav-std .nlink{transition:none;}
+}
+.hero-divider{width:0;height:3px;background:#c9a96e;margin:0 auto 40px;border:none;border-radius:2px;transition:width .8s cubic-bezier(.4,0,.2,1);}
+.hero-divider.hd-visible{width:60px;}
+.editorial-card.ec-hidden{opacity:0;transform:translateY(30px);}
+.editorial-card{transition:opacity .7s ease,transform .7s ease,box-shadow .2s ease,border-color .2s ease;}
+@media (prefers-reduced-motion: reduce){
+  .hero-divider{transition:none;width:60px;}
+  .editorial-card.ec-hidden{opacity:1;transform:none;}
+}
+@media (max-width:600px){
+  .editorial-card{flex-direction:column;align-items:flex-start;padding:30px;gap:20px;}
+  .editorial-card-logo{width:72px;height:72px;}
 }
 </style>
 
@@ -468,76 +518,13 @@ nav.site-nav-std { position: sticky !important; top: 0 !important; z-index: 100 
   }
 }
 </style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Is Midsomer Murders still being made?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. ITV has commissioned Series 26, four new feature-length mysteries, with Neil Dudgeon continuing as DCI John Barnaby."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How many episodes of Midsomer Murders are there?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "144 feature-length episodes have been released since the pilot in 1997. Series 26 will add four more, bringing the total to 148."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Are Tom Barnaby and John Barnaby related?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, they are cousins. John Barnaby takes over as lead detective after Tom retires at the end of Series 13."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do I need to watch Midsomer Murders in order?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Each episode is a self-contained mystery. Watching in order adds context around family life and changes of sergeant, but it is not essential."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is Midsomer a real place?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. Midsomer is a fictional county, filmed in real towns and villages, mostly in Oxfordshire and Buckinghamshire."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Where can I watch Midsomer Murders in the US?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Acorn TV carries Series 1–25, including through the Acorn TV channel on Prime Video. Pluto TV currently offers Seasons 1–24 free on demand, plus a dedicated Midsomer Murders live channel. Availability can change."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is Midsomer Murders based on books?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, on Caroline Graham's seven Chief Inspector Barnaby novels, published between 1987 and 2004. The show adapted them early on and has told original stories ever since."
-      }
-    }
-  ]
-}
-</script>
 <link rel="stylesheet" href="/hub-cards.css">
 <link rel="stylesheet" href="/accessibility.css?v=1">
 <script src="/accessibility.js?v=1" defer></script>
 </head>
 <body>
 <a class="hub-skip-link" href="#hub-content-start">Skip to content</a>
+    
 
 <nav class="site-nav-std" aria-label="Main navigation">
   <div class="nav-top-row">
@@ -568,6 +555,7 @@ nav.site-nav-std { position: sticky !important; top: 0 !important; z-index: 100 
             <a href="/british-period-dramas.html">Period Dramas</a>
             <a href="/masterpiece2026.html">PBS Masterpiece</a>
             <a href="/best-british-mystery-shows-2027.html">25 Mysteries for 2027</a>
+            <a href="/decade-guide.html">Mysteries by Decade</a>
             <a href="/collections.html">All Collections</a>
           </div>
           <div class="nav-dropdown-col">
@@ -630,844 +618,166 @@ document.addEventListener('click', function(e){
 });
 </script>
 
-<div class="breadcrumb">
-  <a href="https://britishtvhub.com/">Home</a>
-  <span>·</span>
-  <a href="https://britishtvhub.com/shows-index.html">Browse Shows</a>
-  <span>·</span>
-  Midsomer Murders
-</div>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://britishtvhub.com/"},
-    {"@type": "ListItem", "position": 2, "name": "Browse Shows", "item": "https://britishtvhub.com/shows-index.html"},
-    {"@type": "ListItem", "position": 3, "name": "Midsomer Murders", "item": "https://britishtvhub.com/shows/midsomer-murders.html"}
-  ]
-}
-</script>
-
-<div style="position:relative;overflow:hidden;min-height:400px;display:flex;align-items:center;border-bottom:1px solid rgba(201,168,76,0.15);">
-  <img src="/shows-like-midsomer-murders-hero.webp" alt="A picturesque English village churchyard, the setting for Midsomer Murders" style="position:absolute;right:0;top:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:brightness(1.05);">
-  <div style="position:absolute;inset:0;background:linear-gradient(to top,#1a2332 15%,rgba(26,35,50,0.55) 55%,rgba(26,35,50,0.1) 100%);"></div>
-  <div style="position:relative;z-index:2;padding:56px 40px 40px;max-width:620px;">
-    <p class="show-eyebrow" style="margin-bottom:10px;">British Cozy Mystery · ITV · 1997–present</p>
-    <h1 class="show-title" style="margin-bottom:0;" id="hub-content-start" tabindex="-1">Midsomer Murders</h1>
-  </div>
-</div>
-
-<div class="page-wrap">
-
-  <div class="show-tags">
-    <span class="tag">25 Series Available</span>
-    <span class="tag">Series 26 Commissioned</span>
-    <span class="tag">English Villages</span>
-    <span class="tag">Cozy Mystery</span>
-    <span class="tag">Long-runner</span>
-    <span class="tag">DCI Barnaby</span>
-  </div>
-
-  <div class="wl-dropdown" data-slug="midsomer-murders">
-    <button type="button" class="wl-dd-toggle"><span class="wl-dd-label">Add to Watch List</span> <span class="wl-dd-caret">&#9662;</span></button>
+<link rel="stylesheet" href="/hub-pages.css">
+<!-- HERO -->
+<div class="page-hero lib-hero">
+  <div class="page-hero-text">
+    <h1 class="hero-title" id="hub-content-start" tabindex="-1">Midsomer Murders</h1>
+    <p class="hero-sub">The most genteel-looking fictional county in England may also be its most murderous — and DCI Barnaby has spent decades untangling the homicides hidden behind Midsomer's chocolate-box cottages and flower shows.</p>
+    <p class="sg-facts">1997&ndash;present. 25 series so far, with another on the way. Starring John Nettles, then Neil Dudgeon.</p>
+    <div class="sg-cta"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" target="_blank" rel="noopener sponsored">Watch on Acorn TV</a><div class="wl-dropdown" data-slug="midsomer-murders">
+    <button type="button" class="wl-dd-toggle"><span class="wl-dd-label">Add to Watch List</span> <span class="wl-dd-caret" aria-hidden="true">&#9662;</span></button>
     <div class="wl-dd-menu">
       <button type="button" class="wl-dd-item" data-status="want">Want to Watch</button>
       <button type="button" class="wl-dd-item" data-status="watching">Watching</button>
       <button type="button" class="wl-dd-item" data-status="finished">Finished</button>
     </div>
+  </div></div>
+    <div class="ww-jump" role="navigation" aria-label="On this page"><a href="#watch">Where to watch</a><a href="#episodes">Best episodes</a><a href="#cast">Cast</a><a href="#faq">Questions</a></div>
   </div>
+  <div class="page-hero-img"><img src="/shows-like-midsomer-murders-hero.webp" alt="A picturesque English village churchyard, the setting for Midsomer Murders" fetchpriority="high"></div>
+</div>
 
-  <div class="hub-card"><p class="show-description">The most genteel-looking fictional county in England may also be its most murderous — and DCI Barnaby has spent decades untangling the homicides hidden behind Midsomer's chocolate-box cottages and flower shows. Wildly inventive in its methods of dispatch yet utterly cozy in tone, it's the ultimate comfort mystery: pour a cuppa, settle in, and try to spot the killer before the credits. Midsomer Murders streams on Acorn TV in the US; <a href="/streaming.html" style="color:var(--gold-light,#dab870);;text-decoration:underline !important;text-underline-offset:0.15em;">compare BritBox and Acorn TV</a> to see which fits your watchlist.</p></div>
+<section class="lib-wrap" id="watch" aria-labelledby="h1">
+  <h2 id="h1">Where to watch Midsomer Murders in the US</h2>
+  <div class="sg-watch"><div><h3>Acorn TV</h3><p>Series 1&ndash;25.</p><p>Pluto TV currently offers Seasons 1&ndash;24 on demand, plus a dedicated Midsomer Murders live channel. Availability can change.</p></div><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" target="_blank" rel="noopener sponsored">Watch on Acorn TV</a></div>
 
-  <div style="background:rgba(201,169,110,0.08);border:1px solid rgba(201,168,76,0.3);border-radius:12px;padding:20px 24px;margin:1.5rem 0 0;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;">
-    <div>
-      <p style="font-family:'Playfair Display',serif;font-size:18px;color:var(--cream);margin:0 0 4px;">Loving Midsomer Murders?</p>
-      <p style="font-family:'Crimson Text',serif;font-size:15px;color:var(--text-muted, #c1cadd);margin:0;">Join thousands of fellow British TV fans for daily recommendations and cozy chats.</p>
+</section>
+
+<section class="lib-wrap" id="about" aria-labelledby="h2">
+  <h2 id="h2">Is it for you?</h2>
+  <div class="hp-prose"><p>Wildly inventive in its methods of dispatch yet utterly cozy in tone, it's the ultimate comfort mystery: pour a cuppa, settle in, and try to spot the killer before the credits.</p></div>
+  <ul class="sg-grid sg-3">
+    <li><h3>Fans of Gentle, Puzzle-Box Whodunits</h3><p>Viewers who like a traditional village mystery, eccentric suspects and a body count that is part of the fun.</p></li>
+    <li><h3>A Very Long Run</h3><p>Each case runs about 90 minutes, and 144 episodes have been released since 1997. Dip in anywhere, or settle in for years of viewing.</p></li>
+    <li><h3>Cozy in Tone, Inventive in Method</h3><p>Murders are frequent and sometimes outlandish, but the violence is rarely graphic and the mood stays light. British TV Hub's verdict: essential comfort viewing, and a natural first stop for anyone new to British mysteries.</p></li>
+  </ul>
+</section>
+
+<section class="lib-wrap" id="good-to-know" aria-labelledby="h3">
+  <h2 id="h3">Good to know</h2>
+  <ul class="sg-grid">
+    <li><h3>From Caroline Graham's Novels to 148 Mysteries</h3><p>Based on Caroline Graham's novels, the television series quickly expanded beyond the original books. John Nettles led the series as DCI Tom Barnaby for 13 series before Neil Dudgeon took over in 2011 as his cousin, DCI John Barnaby. Series 26 has been commissioned for four new feature-length mysteries, which will bring the series total to 148 episodes.</p></li>
+  </ul>
+</section>
+
+<section class="lib-wrap" id="start" aria-labelledby="h4">
+  <h2 id="h4">Where to start</h2>
+  <ul class="sg-grid sg-3">
+    <li><h3>The Pilot, <em>The Killings at Badger's Drift</em> (1997)</h3><p>Adapted from Caroline Graham's first novel, the pilot introduces DCI Tom Barnaby and DS Gavin Troy and sets the template the whole show is built on.</p><a class="sg-more" href="https://amzn.to/4zPOH2F" target="_blank" rel="noopener sponsored">Buy Season 1 on DVD</a></li>
+    <li><h3><em>Death in the Slow Lane</em> (2011)</h3><p>DCI John Barnaby's first case as lead is a second natural way in. The episode handles the handover itself, so no knowledge of the Tom Barnaby years is needed.</p><a class="sg-more" href="https://amzn.to/4zUpKms" target="_blank" rel="noopener sponsored">Buy Series 14 on DVD</a></li>
+    <li><h3>Tom Barnaby or John Barnaby?</h3><p>John Nettles led as DCI Tom Barnaby for the first 13 series; Neil Dudgeon has played his cousin, DCI John Barnaby, ever since. British TV Hub's beginner's guide covers where to start with each era.</p><a class="sg-more" href="/midsomer-murders-beginners-guide.html">Read the Beginner's Guide</a></li>
+  </ul>
+</section>
+
+<section class="lib-wrap" id="episodes" aria-labelledby="h5">
+  <h2 id="h5">The best episodes of Midsomer Murders</h2>
+  <ol class="tt-list">
+    <li class="tt-item" id="ep-1"><span class="tt-num" aria-hidden="true">1</span><div class="tt-main"><h3><span class="tt-sr">1. </span><em>The Killings at Badger's Drift</em></h3><p class="ww-r tt-meta">Series 1, episode 1, 1997</p><p>An elderly woman's death looks accidental until Barnaby and Troy start asking questions. The pilot adapts Caroline Graham's first novel and sets the template for everything that follows.</p><p class="ww-r tt-best">Best for: First-time viewers</p></div></li>
+    <li class="tt-item" id="ep-2"><span class="tt-num" aria-hidden="true">2</span><div class="tt-main"><h3><span class="tt-sr">2. </span><em>Ring Out Your Dead</em></h3><p class="ww-r tt-meta">Series 5, episode 3, 2002</p><p>A bell-ringer is shot in the belfry, and it is only the first death to strike the village ringers. Church bells, old rivalries and a wedding make it a showcase for the show at its most Midsomer.</p><p class="ww-r tt-best">Best for: Classic Tom Barnaby</p></div></li>
+    <li class="tt-item" id="ep-3"><span class="tt-num" aria-hidden="true">3</span><div class="tt-main"><h3><span class="tt-sr">3. </span><em>Hidden Depths</em></h3><p class="ww-r tt-meta">Series 8, episode 6, 2005</p><p>A solicitor's apparent suicide is followed by a neighbour's disappearance and a sum of money missing from a client account. The threads come together in one of the show's most satisfying puzzles.</p><p class="ww-r tt-best">Best for: Puzzle lovers</p></div></li>
+    <li class="tt-item" id="ep-4"><span class="tt-num" aria-hidden="true">4</span><div class="tt-main"><h3><span class="tt-sr">4. </span><em>Written in Blood</em></h3><p class="ww-r tt-meta">Series 1, episode 2, 1998</p><p>The chairman of a village writers' circle is found dead after an evening with a visiting novelist. Adapted from Caroline Graham's novel of the same name, it shows the early series at full strength.</p><p class="ww-r tt-best">Best for: Book readers</p></div></li>
+    <li class="tt-item" id="ep-5"><span class="tt-num" aria-hidden="true">5</span><div class="tt-main"><h3><span class="tt-sr">5. </span><em>Dead Man's Eleven</em></h3><p class="ww-r tt-meta">Series 2, episode 3, 1999</p><p>A woman is found beaten near a disused quarry after her morning walk, in a case wrapped up in village cricket. Barnaby and Troy's partnership is in fine form.</p><p class="ww-r tt-best">Best for: Troy fans</p></div></li>
+    <li class="tt-item" id="ep-6"><span class="tt-num" aria-hidden="true">6</span><div class="tt-main"><h3><span class="tt-sr">6. </span><em>The Green Man</em></h3><p class="ww-r tt-meta">Series 7, episode 1, 2003</p><p>Skeletons uncovered during a canal restoration lead back to old village secrets. It is also the final regular appearance of Daniel Casey as DS Gavin Troy.</p><p class="ww-r tt-best">Best for: End of an era</p></div></li>
+    <li class="tt-item" id="ep-7"><span class="tt-num" aria-hidden="true">7</span><div class="tt-main"><h3><span class="tt-sr">7. </span><em>Ghosts of Christmas Past</em></h3><p class="ww-r tt-meta">Series 7, episode 7, 2004</p><p>A family Christmas at an ancestral hall, nine years after a relative's death, turns deadly after a cracker carries an ominous message. First shown on Christmas Day 2004.</p><p class="ww-r tt-best">Best for: The holidays</p></div></li>
+    <li class="tt-item" id="ep-8"><span class="tt-num" aria-hidden="true">8</span><div class="tt-main"><h3><span class="tt-sr">8. </span><em>Blood Wedding</em></h3><p class="ww-r tt-meta">Series 11, episode 2, 2008</p><p>A maid of honour is murdered at a wedding reception, and a familiar face returns for a guest appearance. One for viewers who remember the early years.</p><p class="ww-r tt-best">Best for: Longtime fans</p></div></li>
+    <li class="tt-item" id="ep-9"><span class="tt-num" aria-hidden="true">9</span><div class="tt-main"><h3><span class="tt-sr">9. </span><em>Small Mercies</em></h3><p class="ww-r tt-meta">Series 12, episode 5, 2009</p><p>A body is discovered staged among the miniatures of a model village. The setting is pure Midsomer, playful and sinister at once.</p><p class="ww-r tt-best">Best for: Quirky settings</p></div></li>
+    <li class="tt-item" id="ep-10"><span class="tt-num" aria-hidden="true">10</span><div class="tt-main"><h3><span class="tt-sr">10. </span><em>Death in the Slow Lane</em></h3><p class="ww-r tt-meta">Series 14, episode 1, 2011</p><p>DCI John Barnaby's first case as lead, built around a vintage car rally and a girls' school. A natural starting point for the second era.</p><p class="ww-r tt-best">Best for: Starting the John Barnaby era</p></div></li>
+  </ol>
+  <p class="sg-after"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" target="_blank" rel="noopener sponsored">Watch on Acorn TV</a></p>
+</section>
+
+<section class="lib-wrap" id="cast" aria-labelledby="h6">
+  <h2 id="h6">Who&rsquo;s in it</h2>
+  <ul class="sg-grid sg-3">
+    <li><h3>John Nettles</h3><p class="sg-meta">DCI Tom Barnaby, Series 1&ndash;13</p><p>The original DCI Tom Barnaby, grounded by home life with his wife Joyce (Jane Wymark) and daughter Cully (Laura Howard). His final case, Fit for Murder, closes Series 13.</p></li>
+    <li><h3>Neil Dudgeon</h3><p class="sg-meta">DCI John Barnaby, Series 14&ndash;present</p><p>DCI John Barnaby, Tom's cousin, who first appears in the Series 13 episode The Sword of Guillaume before taking over as lead. His wife Sarah is played by Fiona Dolman.</p></li>
+    <li><h3>Daniel Casey</h3><p class="sg-meta">DS Gavin Troy</p><p>DS Gavin Troy, partner to Tom Barnaby from the pilot until The Green Man in 2003, and the first of several sergeants.</p></li>
+    <li><h3>Jason Hughes</h3><p class="sg-meta">DS Ben Jones</p><p>DS Ben Jones, the only sergeant to work alongside both Barnabys.</p></li>
+    <li><h3>Nick Hendrix</h3><p class="sg-meta">DS Jamie Winter</p><p>DS Jamie Winter, John Barnaby's sergeant since 2016.</p></li>
+    <li><h3>Annette Badland</h3><p class="sg-meta">Dr Fleur Perkins</p><p>Dr Fleur Perkins, the county pathologist in the show's recent series.</p></li>
+  </ul>
+</section>
+
+<section class="lib-wrap" id="behind-the-scenes" aria-labelledby="h7">
+  <h2 id="h7">Behind the scenes</h2>
+  <ul class="sg-grid">
+    <li><h3>Chocolate-Box Villages, Very Dark Deeds</h3><p>Midsomer's appeal lies in the contrast: thatched cottages, village fetes and flower shows hiding an astonishing number of murders, many of them gloriously inventive.</p></li>
+    <li><h3>That Eerie Theme</h3><p>Jim Parker's theme tune, with its haunting theremin melody, is one of the most recognisable openings in British television.</p></li>
+    <li><h3>Barnaby Off Duty</h3><p>Scenes at home with Joyce and Cully, and later with Sarah, give the detectives a life beyond the case and keep the show warm even when the murders pile up.</p></li>
+    <li><h3>Real Villages, Fictional County</h3><p>Midsomer is invented, but the show films in real towns and villages, mostly across Oxfordshire and Buckinghamshire. Thame and Wallingford supply much of the market town of Causton, and Warborough and Turville are among the villages that appear.</p><a class="sg-more" href="/midsomer-murders-filming-locations.html">Filming Locations Guide</a></li>
+  </ul>
+</section>
+
+<section class="lib-wrap" id="books" aria-labelledby="h8">
+  <h2 id="h8">The books behind the show</h2>
+  <ul class="sg-grid">
+    <li><h3>Caroline Graham's Chief Inspector Barnaby</h3><p>The series grew from Caroline Graham's seven Barnaby novels, published between 1987 and 2004, starting with The Killings at Badger's Drift. The early episodes adapted several of them before the show moved on to original stories.</p><a class="sg-more" href="https://amzn.to/4i5eEoo" target="_blank" rel="noopener sponsored">Get the Book</a></li>
+  </ul>
+</section>
+
+<section class="lib-wrap" id="trailer" aria-labelledby="h9">
+  <h2 id="h9">Watch the trailer</h2>
+  <div class="sg-video"><iframe src="https://www.youtube.com/embed/wGXGlQLUy94" title="Midsomer Murders trailer" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <div class="hp-links"><a href="https://www.youtube.com/@BritishTVHubTrailersPreviews" target="_blank" rel="noopener">More British TV trailers</a></div>
+</section>
+
+<section class="lib-wrap" id="faq" aria-labelledby="h10">
+  <h2 id="h10">What viewers ask most</h2>
+  <div class="ww-faq">
+    <details><summary>Is Midsomer Murders still being made?</summary><p>Yes. ITV has commissioned Series 26, four new feature-length mysteries, with Neil Dudgeon continuing as DCI John Barnaby.</p></details>
+    <details><summary>How many episodes of Midsomer Murders are there?</summary><p>144 feature-length episodes have been released since the pilot in 1997. Series 26 will add four more, bringing the total to 148.</p></details>
+    <details><summary>Are Tom Barnaby and John Barnaby related?</summary><p>Yes, they are cousins. John Barnaby takes over as lead detective after Tom retires at the end of Series 13.</p></details>
+    <details><summary>Do I need to watch Midsomer Murders in order?</summary><p>No. Each episode is a self-contained mystery. Watching in order adds context around family life and changes of sergeant, but it is not essential.</p></details>
+    <details><summary>Is Midsomer a real place?</summary><p>No. Midsomer is a fictional county, filmed in real towns and villages, mostly in Oxfordshire and Buckinghamshire.</p></details>
+    <details><summary>Where can I watch Midsomer Murders in the US?</summary><p>Acorn TV carries Series 1–25, including through the Acorn TV channel on Prime Video. Pluto TV currently offers Seasons 1–24 free on demand, plus a dedicated Midsomer Murders live channel. Availability can change.</p></details>
+    <details><summary>Is Midsomer Murders based on books?</summary><p>Yes, on Caroline Graham&#x27;s seven Chief Inspector Barnaby novels, published between 1987 and 2004. The show adapted them early on and has told original stories ever since.</p></details>
+  </div>
+</section>
+
+<section class="lib-wrap hp-end" aria-labelledby="h11">
+  <h2 id="h11">What to watch next</h2>
+  <div class="lib-moods">
+    <a href="/shows-like-midsomer-murders-tv.html"><img loading="lazy" src="/cozy-mystery-settings-hero.webp" alt=""><span>Shows like Midsomer Murders</span></a>
+    <a href="/midsomer-murders-beginners-guide.html"><img loading="lazy" src="/midsomer-murders-beginners-guide-hero.webp" alt=""><span>New to Midsomer?</span></a>
+    <a href="/shows/father-brown.html"><img loading="lazy" src="/father-brown-hero.webp" alt=""><span>Father Brown</span></a>
+    <a href="/books-like-midsomer-murders.html"><img loading="lazy" src="/books-hero.webp" alt=""><span>Books like Midsomer Murders</span></a>
+  </div>
+  <p class="lib-checked ww-r">Streaming details are for US viewers and can change, so check each service before signing up. British TV Hub may earn a commission from some links on this page, at no extra cost to you.</p>
+</section>
+
+<script src="/watchlist.js"></script>
+<!-- COMMUNITY -->
+<div style="background:#1e2433;border-bottom:1px solid #3d4a60;padding:56px 40px;text-align:center;">
+  <div style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;margin-bottom:12px;">Join The Conversation</div>
+  <h2 style="font-family:'Playfair Display',serif;font-size:32px;font-weight:400;color:#e8dfc8;margin:0 0 10px;">Join the British TV Hub Community</h2>
+  <p style="font-family:'Crimson Text',serif;font-size:19px;font-style:italic;color:#a0aec8;margin:0 0 32px;max-width:560px;margin-left:auto;margin-right:auto;">Thousands of British TV fans trading recommendations, debating favourite episodes, and spotting new premieres together.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;max-width:900px;margin:0 auto;text-align:left;">
+    <div class="site-card" style="background:#363f58;border:1px solid #3d4a60;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;">
+      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:#c9a96e;margin:0 0 6px;line-height:1.3;">British TV Dramas and Mysteries</h3>
+      <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8c0a8;line-height:1.5;margin:0 0 16px;">Classics & New Favourites &mdash; the main page. Thousands of followers.</p>
+      <a href="https://www.facebook.com/britishtelevisionhub" target="_blank" rel="noopener" style="display:block;text-align:center;background:#8b1a2e;color:#f5e8d0;padding:12px 20px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;font-weight:600;margin-top:auto;">Follow the Page &rarr;</a>
     </div>
-    <a href="https://www.facebook.com/britishtelevisionhub" target="_blank" rel="noopener" style="flex-shrink:0;display:inline-block;background:#8b1a2e;color:#f5e8d0;padding:12px 22px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;font-weight:600;border-radius:2px;white-space:nowrap;">Follow the Page &rarr;</a>
-  </div>
-
-  <hr class="divider">
-
-  <div class="section-header">
-    <h2>Is This Series <em>for You?</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Best For</div>
-        <h3 class="show-title">Fans of Gentle, Puzzle-Box Whodunits</h3>
-        <p class="show-desc">Viewers who like a traditional village mystery, eccentric suspects and a body count that is part of the fun.</p>
-        <div class="show-tags"><span class="tag">Cozy Mystery</span><span class="tag">English Villages</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Cozy, wry</span></div>
-        <div class="aside-row"><span class="aside-key">Pace</span><span class="aside-val">Leisurely</span></div>
-        <div class="aside-row"><span class="aside-key">Similar To</span><span class="aside-val">Father Brown</span></div>
-      </div>
+    <div class="site-card" style="background:#363f58;border:1px solid #3d4a60;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;">
+      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:#c9a96e;margin:0 0 6px;line-height:1.3;">The Ultimate British Bookshelf</h3>
+      <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8c0a8;line-height:1.5;margin:0 0 16px;">The novels behind your favourite British dramas, plus hidden gems and new releases.</p>
+      <a href="https://www.facebook.com/UltimateBritishBookShelf" target="_blank" rel="noopener" style="display:block;text-align:center;background:#8b1a2e;color:#f5e8d0;padding:12px 20px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;font-weight:600;margin-top:auto;">Follow the Page &rarr;</a>
     </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Time Commitment</div>
-        <h3 class="show-title">A Very Long Run</h3>
-        <p class="show-desc">Each case runs about 90 minutes, and 144 episodes have been released since 1997. Dip in anywhere, or settle in for years of viewing.</p>
-        <div class="show-tags"><span class="tag">Feature-Length</span><span class="tag">Long-Runner</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Runtime</span><span class="aside-val">~90 min per case</span></div>
-        <div class="aside-row"><span class="aside-key">On Air Since</span><span class="aside-val">1997</span></div>
-        <div class="aside-row"><span class="aside-key">Status</span><span class="aside-val">Series 26 commissioned</span></div>
-      </div>
+    <div class="site-card" style="background:#363f58;border:1px solid #c9a96e;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;">
+      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:#c9a96e;margin:0 0 6px;line-height:1.3;">Monthly British TV Viewer Guide</h3>
+      <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8c0a8;line-height:1.5;margin:0 0 16px;">New premieres, returning favourites, streaming updates and picks worth watching, delivered monthly.</p>
+      <a href="https://www.facebook.com/britishtelevisionhub/subscribe/" target="_blank" rel="noopener" style="display:block;text-align:center;background:#c9a96e;color:#1a2135;padding:12px 24px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;font-weight:600;margin-top:auto;">Subscribe on Facebook &rarr;</a>
+      <p style="margin:10px 0 0;font-family:'Raleway',sans-serif;font-size:14px;color:#c8c0a8;">Hosted on Facebook. Tap above to join in seconds.</p>
     </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Content Note &amp; Verdict</div>
-        <h3 class="show-title">Cozy in Tone, Inventive in Method</h3>
-        <p class="show-desc">Murders are frequent and sometimes outlandish, but the violence is rarely graphic and the mood stays light. British TV Hub's verdict: essential comfort viewing, and a natural first stop for anyone new to British mysteries.</p>
-        <div class="show-tags"><span class="tag">Gentle</span><span class="tag">Recommended</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">US Rating</span><span class="aside-val">TV-14 on Acorn TV</span></div>
-        <div class="aside-row"><span class="aside-key">Verdict</span><span class="aside-val">Highly recommended</span></div>
-      </div>
-    </div>
-  </div>
-
-  <hr class="divider">
-
-  <div class="watch-card">
-    <p class="watch-label">Where to watch in the US</p>
-    <p class="watch-service">Acorn TV</p>
-    <p class="watch-detail">Series 1&ndash;25 &middot; Subscription required &middot; Check current price at signup</p>
-    <a href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" class="watch-btn" target="_blank" rel="noopener">Watch via Acorn TV on Prime Video &rarr;</a>
-    <a href="https://amzn.to/4zPOH2F" class="watch-btn-secondary" target="_blank" rel="noopener">Buy Season 1 on DVD &rarr;</a>
-    <div class="watch-free"><strong>Free option:</strong> Pluto TV currently offers Seasons 1&ndash;24 on demand, plus a dedicated Midsomer Murders live channel. Availability can change.</div>
-    <p style="font-family:'Raleway',sans-serif;font-size:11px;color:var(--text-dim, #b0bcd4);margin:10px 0 0;font-style:italic;">Streaming availability in the US can change. Check the linked service for the current season and episode selection. Checked October 2026.</p>
-  </div>
-  <div style="background:#363f58;border:1px solid rgba(201,168,76,0.3);border-radius:12px;padding:20px 24px;margin:0 0 32px;">
-    <p style="font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#c9a96e;margin:0 0 10px;">Already Have Prime?</p>
-    <p style="font-family:'Crimson Text',serif;font-size:15px;line-height:1.5;color:#d6d0bf;margin:0 0 14px;">BritBox, Acorn TV and PBS Masterpiece can all be added as Prime Video channels, so every series sits on one watchlist.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;">
-      <a href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="sponsored noopener" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:1.3px;text-transform:uppercase;color:#c9a96e;background:transparent;border:1px solid #c9a96e;border-radius:2px;padding:9px 16px;text-decoration:none;">Add BritBox on Prime Video &rarr;</a>
-      <a href="https://www.amazon.com/gp/video/channel/cf297d60-2200-420a-b036-5b78d653da5a?tag=britishtvhub-20" target="_blank" rel="sponsored noopener" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:10.5px;font-weight:600;letter-spacing:1.3px;text-transform:uppercase;color:#c9a96e;background:transparent;border:1px solid #c9a96e;border-radius:2px;padding:9px 16px;text-decoration:none;">Add PBS Masterpiece on Prime Video &rarr;</a>
-    </div>
-  </div>
-
-
-  <div class="read-card">
-    <p class="read-label">Read the books</p>
-    <p class="read-title">The Killings at Badger's Drift</p>
-    <p class="read-author">by Caroline Graham &middot; Book 1 in the series</p>
-    <a href="https://amzn.to/4i5eEoo" class="read-btn" target="_blank" rel="noopener">Start Reading &rarr;</a>
-  </div>
-
-  <div class="bookshelf-cta">
-    <p>📚 Love Midsomer Murders? Join <a href="https://www.facebook.com/UltimateBritishBookShelf" target="_blank" rel="noopener">The Ultimate British Bookshelf</a> for more Caroline Graham picks &rarr;</p>
-  </div>
-
-  <hr class="divider">
-
-  <div class="section-header">
-    <h2>About the <em>Show</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Since 1997</div>
-        <h3 class="show-title">From Caroline Graham's Novels to 148 Mysteries</h3>
-        <p class="show-desc">Based on Caroline Graham's novels, the television series quickly expanded beyond the original books. John Nettles led the series as DCI Tom Barnaby for 13 series before Neil Dudgeon took over in 2011 as his cousin, DCI John Barnaby. Series 26 has been commissioned for four new feature-length mysteries, which will bring the series total to 148 episodes.</p>
-        <div class="show-tags"><span class="tag">Since 1997</span><span class="tag">144 Episodes Released</span><span class="tag">Series 26 Commissioned</span><span class="tag">Two DCI Barnabys</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">On Air Since</span><span class="aside-val">1997</span></div>
-        <div class="aside-row"><span class="aside-key">Episodes</span><span class="aside-val">144 released</span></div>
-        <div class="aside-row"><span class="aside-key">Next</span><span class="aside-val">Series 26, 4 mysteries</span></div>
-      </div>
-    </div>
-  </div>
-
-  <hr class="divider">
-
-  <div class="section-header">
-    <h2>New Viewer's <em>Guide</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-new">Where to Start</div>
-        <h3 class="show-title">The Pilot, <em>The Killings at Badger's Drift</em> (1997)</h3>
-        <p class="show-desc">Adapted from Caroline Graham's first novel, the pilot introduces DCI Tom Barnaby and DS Gavin Troy and sets the template the whole show is built on.</p>
-        <div class="show-tags"><span class="tag">Pilot</span><span class="tag">1997</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Position</span><span class="aside-val">S1, E1</span></div>
-        <div class="aside-row"><span class="aside-key">Watch Order</span><span class="aside-val">Not required</span></div>
-        <a href="https://amzn.to/4zPOH2F" class="aside-link" target="_blank" rel="noopener">Buy Season 1 on DVD &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">A Modern Starting Point</div>
-        <h3 class="show-title"><em>Death in the Slow Lane</em> (2011)</h3>
-        <p class="show-desc">DCI John Barnaby's first case as lead is a second natural way in. The episode handles the handover itself, so no knowledge of the Tom Barnaby years is needed.</p>
-        <div class="show-tags"><span class="tag">John Barnaby Era</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Position</span><span class="aside-val">S14, E1</span></div>
-        <div class="aside-row"><span class="aside-key">Lead</span><span class="aside-val">Neil Dudgeon</span></div>
-        <a href="https://amzn.to/4zUpKms" class="aside-link" target="_blank" rel="noopener">Buy Series 14 on DVD &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Two Eras</div>
-        <h3 class="show-title">Tom Barnaby or John Barnaby?</h3>
-        <p class="show-desc">John Nettles led as DCI Tom Barnaby for the first 13 series; Neil Dudgeon has played his cousin, DCI John Barnaby, ever since. British TV Hub's beginner's guide covers where to start with each era.</p>
-        <div class="show-tags"><span class="tag">Two Barnabys</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Tom Barnaby</span><span class="aside-val">Series 1&ndash;13</span></div>
-        <div class="aside-row"><span class="aside-key">John Barnaby</span><span class="aside-val">Series 14&ndash;present</span></div>
-        <a href="/midsomer-murders-beginners-guide.html" class="aside-link">Read the Beginner's Guide &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <hr class="divider">
-
-  <div class="section-header">
-    <h2>Best Episodes, <em>Ranked</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-essential">1 &middot; S1, E1 &middot; 1997</div>
-        <h3 class="show-title"><em>The Killings at Badger's Drift</em></h3>
-        <p class="show-desc">An elderly woman's death looks accidental until Barnaby and Troy start asking questions. The pilot adapts Caroline Graham's first novel and sets the template for everything that follows.</p>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Position</span><span class="aside-val">S1, E1</span></div>
-        <div class="aside-row"><span class="aside-key">Year</span><span class="aside-val">1997</span></div>
-        <div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">First-time viewers</span></div>
-        <a href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" class="aside-link" target="_blank" rel="noopener">Watch via Acorn TV on Prime Video &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-essential">2 &middot; S5, E3 &middot; 2002</div>
-        <h3 class="show-title"><em>Ring Out Your Dead</em></h3>
-        <p class="show-desc">A bell-ringer is shot in the belfry, and it is only the first death to strike the village ringers. Church bells, old rivalries and a wedding make it a showcase for the show at its most Midsomer.</p>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Position</span><span class="aside-val">S5, E3</span></div>
-        <div class="aside-row"><span class="aside-key">Year</span><span class="aside-val">2002</span></div>
-        <div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Classic Tom Barnaby</span></div>
-        <a href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" class="aside-link" target="_blank" rel="noopener">Watch via Acorn TV on Prime Video &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-essential">3 &middot; S8, E6 &middot; 2005</div>
-        <h3 class="show-title"><em>Hidden Depths</em></h3>
-        <p class="show-desc">A solicitor's apparent suicide is followed by a neighbour's disappearance and a sum of money missing from a client account. The threads come together in one of the show's most satisfying puzzles.</p>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Position</span><span class="aside-val">S8, E6</span></div>
-        <div class="aside-row"><span class="aside-key">Year</span><span class="aside-val">2005</span></div>
-        <div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Puzzle lovers</span></div>
-        <a href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" class="aside-link" target="_blank" rel="noopener">Watch via Acorn TV on Prime Video &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">4 &middot; S1, E2 &middot; 1998</div>
-        <h3 class="show-title"><em>Written in Blood</em></h3>
-        <p class="show-desc">The chairman of a village writers' circle is found dead after an evening with a visiting novelist. Adapted from Caroline Graham's novel of the same name, it shows the early series at full strength.</p>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Position</span><span class="aside-val">S1, E2</span></div>
-        <div class="aside-row"><span class="aside-key">Year</span><span class="aside-val">1998</span></div>
-        <div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Book readers</span></div>
-        <a href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" class="aside-link" target="_blank" rel="noopener">Watch via Acorn TV on Prime Video &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">5 &middot; S2, E3 &middot; 1999</div>
-        <h3 class="show-title"><em>Dead Man's Eleven</em></h3>
-        <p class="show-desc">A woman is found beaten near a disused quarry after her morning walk, in a case wrapped up in village cricket. Barnaby and Troy's partnership is in fine form.</p>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Position</span><span class="aside-val">S2, E3</span></div>
-        <div class="aside-row"><span class="aside-key">Year</span><span class="aside-val">1999</span></div>
-        <div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Troy fans</span></div>
-        <a href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" class="aside-link" target="_blank" rel="noopener">Watch via Acorn TV on Prime Video &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">6 &middot; S7, E1 &middot; 2003</div>
-        <h3 class="show-title"><em>The Green Man</em></h3>
-        <p class="show-desc">Skeletons uncovered during a canal restoration lead back to old village secrets. It is also the final regular appearance of Daniel Casey as DS Gavin Troy.</p>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Position</span><span class="aside-val">S7, E1</span></div>
-        <div class="aside-row"><span class="aside-key">Year</span><span class="aside-val">2003</span></div>
-        <div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">End of an era</span></div>
-        <a href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" class="aside-link" target="_blank" rel="noopener">Watch via Acorn TV on Prime Video &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">7 &middot; S7, E7 &middot; 2004</div>
-        <h3 class="show-title"><em>Ghosts of Christmas Past</em></h3>
-        <p class="show-desc">A family Christmas at an ancestral hall, nine years after a relative's death, turns deadly after a cracker carries an ominous message. First shown on Christmas Day 2004.</p>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Position</span><span class="aside-val">S7, E7</span></div>
-        <div class="aside-row"><span class="aside-key">Year</span><span class="aside-val">2004</span></div>
-        <div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">The holidays</span></div>
-        <a href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" class="aside-link" target="_blank" rel="noopener">Watch via Acorn TV on Prime Video &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">8 &middot; S11, E2 &middot; 2008</div>
-        <h3 class="show-title"><em>Blood Wedding</em></h3>
-        <p class="show-desc">A maid of honour is murdered at a wedding reception, and a familiar face returns for a guest appearance. One for viewers who remember the early years.</p>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Position</span><span class="aside-val">S11, E2</span></div>
-        <div class="aside-row"><span class="aside-key">Year</span><span class="aside-val">2008</span></div>
-        <div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Longtime fans</span></div>
-        <a href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" class="aside-link" target="_blank" rel="noopener">Watch via Acorn TV on Prime Video &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">9 &middot; S12, E5 &middot; 2009</div>
-        <h3 class="show-title"><em>Small Mercies</em></h3>
-        <p class="show-desc">A body is discovered staged among the miniatures of a model village. The setting is pure Midsomer, playful and sinister at once.</p>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Position</span><span class="aside-val">S12, E5</span></div>
-        <div class="aside-row"><span class="aside-key">Year</span><span class="aside-val">2009</span></div>
-        <div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Quirky settings</span></div>
-        <a href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" class="aside-link" target="_blank" rel="noopener">Watch via Acorn TV on Prime Video &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">10 &middot; S14, E1 &middot; 2011</div>
-        <h3 class="show-title"><em>Death in the Slow Lane</em></h3>
-        <p class="show-desc">DCI John Barnaby's first case as lead, built around a vintage car rally and a girls' school. A natural starting point for the second era.</p>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Position</span><span class="aside-val">S14, E1</span></div>
-        <div class="aside-row"><span class="aside-key">Year</span><span class="aside-val">2011</span></div>
-        <div class="aside-row"><span class="aside-key">Best For</span><span class="aside-val">Starting the John Barnaby era</span></div>
-        <a href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" class="aside-link" target="_blank" rel="noopener">Watch via Acorn TV on Prime Video &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <p style="text-align:center;margin:0 0 2rem;"><a href="/midsomer-murders-episode-ranker.html" class="watch-btn-secondary">Rank Your Own Favourites &rarr;</a></p>
-
-  <hr class="divider">
-
-  <div class="section-header">
-    <h2>Main Characters <em>and Cast</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-essential">Lead, 1997&ndash;2011</div>
-        <h3 class="show-title">John Nettles</h3>
-        <p class="show-desc">The original DCI Tom Barnaby, grounded by home life with his wife Joyce (Jane Wymark) and daughter Cully (Laura Howard). His final case, Fit for Murder, closes Series 13.</p>
-        <div class="show-tags"><span class="tag">Tom Barnaby Era</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Role</span><span class="aside-val">DCI Tom Barnaby</span></div>
-        <div class="aside-row"><span class="aside-key">Series</span><span class="aside-val">1&ndash;13</span></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-essential">Lead, 2011&ndash;Present</div>
-        <h3 class="show-title">Neil Dudgeon</h3>
-        <p class="show-desc">DCI John Barnaby, Tom's cousin, who first appears in the Series 13 episode The Sword of Guillaume before taking over as lead. His wife Sarah is played by Fiona Dolman.</p>
-        <div class="show-tags"><span class="tag">John Barnaby Era</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Role</span><span class="aside-val">DCI John Barnaby</span></div>
-        <div class="aside-row"><span class="aside-key">Series</span><span class="aside-val">14&ndash;present</span></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Original Sergeant</div>
-        <h3 class="show-title">Daniel Casey</h3>
-        <p class="show-desc">DS Gavin Troy, partner to Tom Barnaby from the pilot until The Green Man in 2003, and the first of several sergeants.</p>
-        <div class="show-tags"><span class="tag">Classic Era</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Role</span><span class="aside-val">DS Gavin Troy</span></div>
-        <div class="aside-row"><span class="aside-key">Last Regular Episode</span><span class="aside-val">The Green Man</span></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Sergeant</div>
-        <h3 class="show-title">Jason Hughes</h3>
-        <p class="show-desc">DS Ben Jones, the only sergeant to work alongside both Barnabys.</p>
-        <div class="show-tags"><span class="tag">Both Eras</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Role</span><span class="aside-val">DS Ben Jones</span></div>
-        <div class="aside-row"><span class="aside-key">Partners</span><span class="aside-val">Tom and John Barnaby</span></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Sergeant</div>
-        <h3 class="show-title">Nick Hendrix</h3>
-        <p class="show-desc">DS Jamie Winter, John Barnaby's sergeant since 2016.</p>
-        <div class="show-tags"><span class="tag">Current Era</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Role</span><span class="aside-val">DS Jamie Winter</span></div>
-        <div class="aside-row"><span class="aside-key">Joined</span><span class="aside-val">2016</span></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Pathologist</div>
-        <h3 class="show-title">Annette Badland</h3>
-        <p class="show-desc">Dr Fleur Perkins, the county pathologist in the show's recent series.</p>
-        <div class="show-tags"><span class="tag">Recurring</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Role</span><span class="aside-val">Dr Fleur Perkins</span></div>
-      </div>
-    </div>
-  </div>
-
-  <hr class="divider">
-
-  <div class="section-header">
-    <h2>What Makes the Series <em>Special</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Setting</div>
-        <h3 class="show-title">Chocolate-Box Villages, Very Dark Deeds</h3>
-        <p class="show-desc">Midsomer's appeal lies in the contrast: thatched cottages, village fetes and flower shows hiding an astonishing number of murders, many of them gloriously inventive.</p>
-        <div class="show-tags"><span class="tag">Village Life</span><span class="tag">Inventive Murders</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Tone</span><span class="aside-val">Cozy with a wink</span></div>
-        <div class="aside-row"><span class="aside-key">Format</span><span class="aside-val">Self-contained cases</span></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Theme Music</div>
-        <h3 class="show-title">That Eerie Theme</h3>
-        <p class="show-desc">Jim Parker's theme tune, with its haunting theremin melody, is one of the most recognisable openings in British television.</p>
-        <div class="show-tags"><span class="tag">Theme Tune</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Composer</span><span class="aside-val">Jim Parker</span></div>
-        <div class="aside-row"><span class="aside-key">Instrument</span><span class="aside-val">Theremin</span></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Home Life</div>
-        <h3 class="show-title">Barnaby Off Duty</h3>
-        <p class="show-desc">Scenes at home with Joyce and Cully, and later with Sarah, give the detectives a life beyond the case and keep the show warm even when the murders pile up.</p>
-        <div class="show-tags"><span class="tag">Family</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Tom Barnaby</span><span class="aside-val">Joyce and Cully</span></div>
-        <div class="aside-row"><span class="aside-key">John Barnaby</span><span class="aside-val">Sarah</span></div>
-      </div>
-    </div>
-  </div>
-
-  <hr class="divider">
-
-  <div class="section-header">
-    <h2>Setting and <em>Filming Locations</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Setting &amp; Filming</div>
-        <h3 class="show-title">Real Villages, Fictional County</h3>
-        <p class="show-desc">Midsomer is invented, but the show films in real towns and villages, mostly across Oxfordshire and Buckinghamshire. Thame and Wallingford supply much of the market town of Causton, and Warborough and Turville are among the villages that appear.</p>
-        <div class="show-tags"><span class="tag">Oxfordshire</span><span class="tag">Buckinghamshire</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">Plays Causton</span><span class="aside-val">Thame, Wallingford</span></div>
-        <div class="aside-row"><span class="aside-key">Region</span><span class="aside-val">The Chilterns</span></div>
-        <a href="/midsomer-murders-filming-locations.html" class="aside-link">Filming Locations Guide &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <hr class="divider">
-
-  <div class="section-header">
-    <h2>Books Behind the <em>Series</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">The Novels</div>
-        <h3 class="show-title">Caroline Graham's Chief Inspector Barnaby</h3>
-        <p class="show-desc">The series grew from Caroline Graham's seven Barnaby novels, published between 1987 and 2004, starting with The Killings at Badger's Drift. The early episodes adapted several of them before the show moved on to original stories.</p>
-        <div class="show-tags"><span class="tag">Caroline Graham</span><span class="tag">Seven Novels</span></div>
-      </div>
-      <div class="show-aside">
-        <div class="aside-label">At a Glance</div>
-        <div class="aside-row"><span class="aside-key">First Novel</span><span class="aside-val">The Killings at Badger's Drift</span></div>
-        <div class="aside-row"><span class="aside-key">Published</span><span class="aside-val">1987&ndash;2004</span></div>
-        <a href="https://amzn.to/4i5eEoo" class="aside-link" target="_blank" rel="noopener">Get the Book &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <hr class="divider">
-
-  <div class="section-header">
-    <h2>Watch the <em>Trailer</em></h2>
-  </div>
-  <div style="position:relative;width:100%;padding-top:56.25%;border-radius:10px;overflow:hidden;border:1px solid #3d4a60;margin-bottom:16px;">
-    <iframe src="https://www.youtube.com/embed/wGXGlQLUy94?disablekb=0&amp;controls=1" title="Midsomer Murders Trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;"></iframe>
-  </div>
-<p class="hub-video-caption"><a href="https://www.youtube.com/watch?v=wGXGlQLUy94" target="_blank" rel="noopener noreferrer" aria-label="Watch Midsomer Murders Trailer on YouTube">Watch on YouTube <span class="hub-video-new-tab hub-youtube-button">(opens in a new tab)</span></a></p>
-  <p style="text-align:center;">
-    <a href="https://www.youtube.com/@BritishTVHubTrailersPreviews" target="_blank" rel="noopener" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;text-decoration:none;background:var(--gold);padding:12px 24px;border-radius:2px;">More Trailers on British TV Hub — Trailers &amp; Previews &rarr;</a>
-  </p>
-
-  <hr class="divider">
-
-  <div class="section-header">
-    <h2>Frequently Asked <em>Questions</em></h2>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Status</div>
-        <h3 class="show-title">Is Midsomer Murders still being made?</h3>
-        <p class="show-desc">Yes. ITV has commissioned Series 26, four new feature-length mysteries, with Neil Dudgeon continuing as DCI John Barnaby.</p>
-              </div>
-      <div class="show-aside">
-        <div class="aside-label">Quick Answer</div>
-        <div class="aside-row"><span class="aside-key">Answer</span><span class="aside-val">Yes, Series 26 commissioned</span></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Episode Count</div>
-        <h3 class="show-title">How many episodes of Midsomer Murders are there?</h3>
-        <p class="show-desc">144 feature-length episodes have been released since the pilot in 1997. Series 26 will add four more, bringing the total to 148.</p>
-              </div>
-      <div class="show-aside">
-        <div class="aside-label">Quick Answer</div>
-        <div class="aside-row"><span class="aside-key">Answer</span><span class="aside-val">144, with 148 on the way</span></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">The Barnabys</div>
-        <h3 class="show-title">Are Tom Barnaby and John Barnaby related?</h3>
-        <p class="show-desc">Yes, they are cousins. John Barnaby takes over as lead detective after Tom retires at the end of Series 13.</p>
-              </div>
-      <div class="show-aside">
-        <div class="aside-label">Quick Answer</div>
-        <div class="aside-row"><span class="aside-key">Answer</span><span class="aside-val">Cousins</span></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Viewing Order</div>
-        <h3 class="show-title">Do I need to watch Midsomer Murders in order?</h3>
-        <p class="show-desc">No. Each episode is a self-contained mystery. Watching in order adds context around family life and changes of sergeant, but it is not essential.</p>
-              </div>
-      <div class="show-aside">
-        <div class="aside-label">Quick Answer</div>
-        <div class="aside-row"><span class="aside-key">Answer</span><span class="aside-val">Not required</span></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Setting</div>
-        <h3 class="show-title">Is Midsomer a real place?</h3>
-        <p class="show-desc">No. Midsomer is a fictional county, filmed in real towns and villages, mostly in Oxfordshire and Buckinghamshire. The <a href="/midsomer-murders-filming-locations.html" style="color:inherit;border-bottom:1px solid #dab870;text-decoration:none;">Midsomer Murders filming locations guide</a> covers the main ones.</p>
-              </div>
-      <div class="show-aside">
-        <div class="aside-label">Quick Answer</div>
-        <div class="aside-row"><span class="aside-key">Answer</span><span class="aside-val">Fictional county</span></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Streaming</div>
-        <h3 class="show-title">Where can I watch Midsomer Murders in the US?</h3>
-        <p class="show-desc">Acorn TV carries Series 1–25, including through the Acorn TV channel on Prime Video. Pluto TV currently offers Seasons 1–24 free on demand, plus a dedicated Midsomer Murders live channel. Availability can change.</p>
-              </div>
-      <div class="show-aside">
-        <div class="aside-label">Quick Answer</div>
-        <div class="aside-row"><span class="aside-key">Answer</span><span class="aside-val">Acorn TV</span></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="show-card">
-    <div class="show-card-inner">
-      <div>
-        <div class="show-badge badge-classic" style=";color:#f0e8d4 !important;opacity:1 !important;">Source Novels</div>
-        <h3 class="show-title">Is Midsomer Murders based on books?</h3>
-        <p class="show-desc">Yes, on Caroline Graham's seven Chief Inspector Barnaby novels, published between 1987 and 2004. The show adapted them early on and has told original stories ever since.</p>
-              </div>
-      <div class="show-aside">
-        <div class="aside-label">Quick Answer</div>
-        <div class="aside-row"><span class="aside-key">Answer</span><span class="aside-val">Caroline Graham's novels</span></div>
-      </div>
-    </div>
-  </div>
-
-  <p style="font-family:'Raleway',sans-serif;font-size:11px;color:var(--text-dim, #b0bcd4);margin:8px 0 2rem;font-style:italic;">Fact-checked and streaming availability checked October 2026. Spot an error or an outdated streaming link? Send a correction to <a href="mailto:info@britishtvhub.com" style="color:var(--gold,#c9a96e);;text-decoration:underline !important;text-underline-offset:0.15em;">info@britishtvhub.com</a>.</p>
-
-  <hr class="divider">
-
-  <!-- seasonal-link-card -->
-  <a href="/dark-october-night-mysteries.html" class="site-card seasonal-link-card" style="display:flex;flex-wrap:wrap;align-items:stretch;background:#363f58;border:1px solid rgba(201,168,76,0.35);border-radius:12px;overflow:hidden;text-decoration:none;margin:0 0 2.5rem;transition:transform .2s ease,border-color .2s ease;" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='none'">
-    <img src="/dark-october-night-hero.webp" alt="Watching for Halloween?" loading="lazy" style="flex:1 1 220px;min-height:150px;max-height:200px;object-fit:cover;display:block;">
-    <div style="flex:2 1 300px;padding:22px 26px;display:flex;flex-direction:column;justify-content:center;">
-      <div style="font-family:'Raleway',sans-serif;font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#c9a96e;margin:0 0 8px;">Dark October Nights</div>
-      <div style="font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--cream,#f0e8d4);margin:0 0 8px;line-height:1.3;">Watching for Halloween?</div>
-      <div style="font-family:'Crimson Text',serif;font-size:16px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Seven Midsomer episodes made British TV Hub's 13 British mysteries for October nights, ranked from cozy chills to proper scares.</div>
-      <span style="display:inline-block;align-self:flex-start;font-family:'Raleway',sans-serif;font-size:10px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:#c9a96e;padding:10px 18px;border-radius:2px;">See the October Picks &rarr;</span>
-    </div>
-  </a>
-
-  <div class="section-header">
-    <h2>Related <em>Guides</em></h2>
-  </div>
-  <div class="related-links">
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;">
-    <a href="https://britishtvhub.com/shows/agatha-raisin.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/agatha-raisin-hero.webp" alt="Agatha Raisin" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text,#f0e8d4);margin:0 0 10px;line-height:1.3;">Agatha Raisin</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">A sharp-tongued ex-PR exec turned amateur sleuth in the Cotswolds.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold,#c9a96e);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-
-    <a href="https://britishtvhub.com/shows/father-brown.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/father-brown-hero.webp" alt="Father Brown" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text,#f0e8d4);margin:0 0 10px;line-height:1.3;">Father Brown</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">A mild-mannered Catholic priest with an uncanny gift for solving village murders.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold,#c9a96e);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-
-    <a href="https://britishtvhub.com/best-british-mystery-shows-2027.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/best-british-mystery-shows-2026-hero.webp" alt="Best British Mystery Shows: 25 to Watch in 2027" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text,#f0e8d4);margin:0 0 10px;line-height:1.3;">25 Mysteries to Watch in 2027</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Where Midsomer Murders fits among this year's best British mystery shows.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold,#c9a96e);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-
-    <a href="https://britishtvhub.com/midsomer-murders-episode-ranker.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/shows-like-midsomer-murders-hero.webp" alt="Rank Your Favourite Episodes" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text,#f0e8d4);margin:0 0 10px;line-height:1.3;">Rank Your Favourite Episodes</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Build your own top 15 Midsomer Murders list.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold,#c9a96e);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-
-    <a href="https://britishtvhub.com/midsomer-murders-filming-locations.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/midsomer-murders-beginners-guide-hero.webp" alt="Midsomer Murders Filming Locations" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text,#f0e8d4);margin:0 0 10px;line-height:1.3;">Filming Locations</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">The real Oxfordshire &amp; Buckinghamshire villages behind the show.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold,#c9a96e);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-
-    <a href="https://britishtvhub.com/top10.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/top10-hero.webp" alt="Best British Police Procedurals" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text,#f0e8d4);margin:0 0 10px;line-height:1.3;">Best British Police Procedurals</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">A curated lineup of standout detective dramas worth your time.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold,#c9a96e);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-
-    <a href="https://britishtvhub.com/streaming.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/streaming-hero.webp" alt="Where to Watch" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text,#f0e8d4);margin:0 0 10px;line-height:1.3;">Where to Watch</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">The full guide to which streaming service has what.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold,#c9a96e);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-
-    <a href="https://britishtvhub.com/cozy.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/cozy-hero.webp" alt="Cozy British Mysteries" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text,#f0e8d4);margin:0 0 10px;line-height:1.3;">Cozy British Mysteries</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Gentle, comforting whodunits for a rainy afternoon.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold,#c9a96e);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-
-    <a href="https://britishtvhub.com/cozy-autumn-mysteries.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/cozy-autumn-hero.webp" alt="Cozy Autumn Mysteries" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text,#f0e8d4);margin:0 0 10px;line-height:1.3;">Cozy Autumn Mysteries</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Perfect whodunits for sweater weather.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold,#c9a96e);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
-
-    <a href="https://britishtvhub.com/shows-index.html" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease;">
-      <img src="/shows-index-hero.webp" alt="Browse All Shows" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;">
-      <div style="padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;">
-        <div style="font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text,#f0e8d4);margin:0 0 10px;line-height:1.3;">Browse All Shows</div>
-        <div style="font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;">Every British mystery and drama on the site, organized by genre and platform.</div>
-        <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold,#c9a96e);padding:10px 18px;border-radius:2px;">Read Guide &rarr;</span>
-      </div>
-    </a>
   </div>
 </div>
 
-</div>
+<div style="background:#1a2135;border-bottom:1px solid #3d4a60;padding:56px 40px;">
+  <div style="max-width:860px;margin:0 auto;">
+    <div style="text-align:center;font-family:'Playfair Display',serif;font-size:28px;font-weight:400;color:#f0e8d4;margin:0 0 12px;">Stay Connected</div>
 
-<!-- Sunday Picks signup (Mailchimp) -->
-<div id="nl-anchor" style="background:#1a2135;border-top:1px solid #3d4a60;padding:52px 20px;">
+    <!-- Sunday Picks signup (Mailchimp) -->
+    <div id="nl-anchor" style="padding-bottom:32px;">
   <style>.nl-card{max-width:860px;margin:0 auto;box-sizing:border-box;background:linear-gradient(135deg,#273249 0%,#1f2940 100%);border:1px solid #c9a96e;border-radius:12px;padding:30px 32px;display:flex;flex-wrap:wrap;gap:22px 32px;align-items:center;justify-content:space-between;text-align:left;}@media(max-width:600px){.nl-card{padding:24px 20px;}.nl-card h2{font-size:22px!important;}}</style>
 <div class="nl-card">
     <div style="flex:1 1 300px;min-width:0;">
@@ -1487,6 +797,11 @@ document.addEventListener('click', function(e){
   </div>
 </div>
 
+
+
+  </div>
+</div>
+
 </div><!-- hub main landmark -->
 <footer style="background:#0d1830;border-top:1px solid #3d4a60;">
   <div style="text-align:center;padding:20px 20px 18px;font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;font-weight:700;border-bottom:1px solid rgba(201,169,110,0.25);">
@@ -1494,7 +809,7 @@ document.addEventListener('click', function(e){
     <span style="display:block;margin:10px auto 0;width:7px;height:7px;background:#c9a96e;transform:rotate(45deg);"></span>
   </div>
 
-  <style>.breadcrumb{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:'Raleway',sans-serif;font-size:14px !important;letter-spacing:0.6px;}.breadcrumb-item{display:flex;align-items:center;gap:8px;}.breadcrumb-item a{color:#e3c890 !important;font-weight:600 !important;text-decoration:none;}.breadcrumb-item a:hover{color:#f3ede2 !important;text-decoration:underline;}.breadcrumb-item.active{color:#f3ede2 !important;font-weight:600;}.breadcrumb-separator{color:rgba(201,168,76,0.7) !important;}.breadcrumb > a{color:#e3c890 !important;font-weight:600 !important;text-decoration:none;}.breadcrumb > a:hover{color:#f3ede2 !important;text-decoration:underline;}.breadcrumb > span:not([class]){color:rgba(201,168,76,0.7) !important;}@media (max-width:768px){.breadcrumb{font-size:13px !important;}}@media (max-width:760px){.site-footer-grid{grid-template-columns:1fr 1fr !important;padding:30px 20px !important;}}@media (max-width:460px){.site-footer-grid{grid-template-columns:1fr !important;}}@media (max-width:700px){img[style*="width:100%;height:130px"]{height:auto !important;aspect-ratio:16/10;}}</style>
+  <style>@media (max-width:760px){.site-footer-grid{grid-template-columns:1fr 1fr !important;padding:30px 20px !important;}}@media (max-width:460px){.site-footer-grid{grid-template-columns:1fr !important;}}@media (max-width:700px){img[style*="width:100%;height:130px"]{height:auto !important;aspect-ratio:16/10;}}</style>
   <div class="site-footer-grid" style="display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:26px;max-width:1100px;margin:0 auto;padding:36px 32px;text-align:left;">
     <div>
       <style>.tm-wrap{position:relative;display:inline-flex;align-items:center;justify-content:center;width:72px;height:72px;margin:24px 0 12px;border-radius:50%;background:radial-gradient(circle at 50% 38%,#fbf6ec,#e9dfc9 75%);border:2px solid #c9a96e;box-shadow:0 0 0 4px rgba(201,169,110,0.15),0 6px 18px rgba(0,0,0,0.35);}.tm-wrap img{width:50px !important;height:auto !important;margin-top:4px;}.tm-steam{position:absolute;left:29px;top:-6px;width:14px;height:24px;pointer-events:none;}.tm-steam i{position:absolute;bottom:0;width:7px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 24'%3E%3Cpath d='M5 23c-3-4 3-7 0-11s3-7 0-11' fill='none' stroke='%23c9a96e' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;opacity:0;animation:tm-rise 3.6s ease-in-out infinite;}.tm-steam i:nth-child(2){left:7px;animation-delay:1.8s;}@keyframes tm-rise{0%{transform:translateY(4px) scaleX(1);opacity:0;}25%{opacity:1;}60%{transform:translateY(-6px) scaleX(-1);opacity:.5;}100%{transform:translateY(-14px) scaleX(1);opacity:0;}}@media (prefers-reduced-motion: reduce){.tm-steam{display:none;}}</style><span class="tm-wrap"><img loading="lazy" src="/footer-teacup-mark.png" alt="British TV Hub" width="34" height="31" style="display:block;"><span class="tm-steam" aria-hidden="true"><i></i><i></i></span></span>
@@ -1550,6 +865,127 @@ document.addEventListener('click', function(e){
   </div>
 </footer>
 
-<script src="/watchlist.js"></script>
+<script>
+  document.querySelectorAll('.js-year').forEach(el => el.textContent = new Date().getFullYear());
+</script>
+
+<button id="backToTop" onclick="scrollToTop()" title="Back to top" style="display:none;position:fixed;bottom:30px;right:30px;width:48px;height:48px;background:#c9a96e;color:#1a2135;border:none;border-radius:50%;font-size:24px;cursor:pointer;z-index:99;transition:all 0.3s ease;box-shadow:0 4px 12px rgba(0,0,0,0.2);" onmouseover="this.style.background='#d4b47a';this.style.transform='scale(1.1)';this.style.boxShadow='0 6px 16px rgba(201,168,76,0.3)'" onmouseout="this.style.background='#c9a96e';this.style.transform='scale(1)';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.2)'">↑</button>
+
+<script>
+// Show/hide back-to-top button
+window.addEventListener('scroll', function() {
+  const backToTop = document.getElementById('backToTop');
+  if (window.pageYOffset > 300) {
+    backToTop.style.display = 'block';
+    backToTop.style.opacity = '1';
+  } else {
+    backToTop.style.display = 'none';
+    backToTop.style.opacity = '0';
+  }
+});
+
+// Smooth scroll to top
+function scrollToTop() {
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
+}
+</script>
+
+
+<script>
+// Scroll reveal animations using Intersection Observer
+document.addEventListener('DOMContentLoaded', function() {
+  // Create Intersection Observer
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
+
+  const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, observerOptions);
+
+  // Find all elements to reveal
+  const revealElements = document.querySelectorAll('.scroll-reveal');
+  
+  // If no explicit scroll-reveal elements, auto-add to show cards
+  if (revealElements.length === 0) {
+    const showCards = document.querySelectorAll('[style*="border:1px solid #3d4a60"]');
+    const textSections = document.querySelectorAll('section, article, .show-grid, .content-section');
+    
+    showCards.forEach(card => {
+      card.classList.add('scroll-reveal');
+      observer.observe(card);
+    });
+    
+    textSections.forEach(section => {
+      section.classList.add('scroll-reveal');
+      observer.observe(section);
+    });
+  } else {
+    revealElements.forEach(element => {
+      observer.observe(element);
+    });
+  }
+});
+</script>
+
+<script>
+// Sticky nav shrink on scroll
+(function(){
+  var nav = document.querySelector('nav.site-nav-std');
+  if (!nav) return;
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 80) nav.classList.add('nav-scrolled');
+    else nav.classList.remove('nav-scrolled');
+  }, { passive: true });
+})();
+
+// Divider draw-in + editorial card reveal + stat count-up
+(function(){
+  var divider = document.getElementById('heroDivider');
+  var card = document.getElementById('editorialCard');
+  var statNum = document.getElementById('statNum');
+  if (!divider && !card) return;
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var counted = false;
+
+  function countUp(el, target, duration){
+    if (reduceMotion){ el.textContent = target + '+'; return; }
+    var start = null;
+    function step(ts){
+      if (!start) start = ts;
+      var progress = Math.min((ts - start) / duration, 1);
+      el.textContent = Math.floor(progress * target) + '+';
+      if (progress < 1) requestAnimationFrame(step);
+      else el.textContent = target + '+';
+    }
+    requestAnimationFrame(step);
+  }
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if (!entry.isIntersecting) return;
+      if (entry.target === divider) divider.classList.add('hd-visible');
+      if (entry.target === card){
+        card.classList.remove('ec-hidden');
+        if (!counted && statNum){ counted = true; countUp(statNum, 26, 1400); }
+      }
+      io.unobserve(entry.target);
+    });
+  }, { threshold: 0.3 });
+
+  if (divider) io.observe(divider);
+  if (card) io.observe(card);
+})();
+</script>
 </body>
 </html>
+
