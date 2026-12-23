@@ -598,6 +598,15 @@ section.lib-wrap .wp-main h3,section.lib-wrap .wp-books h3{font-size:22px !impor
   </div>
 </section>
 <script>
+/* From January 6, 2027 (Eastern) the Christmas mantel becomes the plain winter one. Add ?mantel=winter to the address to see it early. */
+(function(){
+  if(Date.now()<Date.parse('2027-01-06T00:00:00-05:00')&&!/[?&]mantel=winter/.test(location.search))return;
+  var s=document.querySelector('#yule-log .yl-stage'),i=s.querySelector('.yl-art');
+  i.src='/yule-log-winter-hearth.webp';
+  s.setAttribute('aria-label','A log fire burning in a stone fireplace, with horse brasses on the stonework and books, candles, a clock, snowdrops and a cup of tea on the mantel');
+})();
+</script>
+<script>
 (function(){
   var cv=document.getElementById('yl-fire'),glow=document.getElementById('yl-glow'),btn=document.getElementById('yl-toggle');
   if(!cv)return;
