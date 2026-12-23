@@ -180,3 +180,10 @@ section.lib-wrap .hp-prose p:last-child{margin:0;}
 .hp-links a{display:inline-flex;align-items:center;min-height:44px;font:600 15px 'Raleway',sans-serif;color:#e3c890;}
 .hp-links a:hover{text-decoration:underline;text-underline-offset:4px;}
 .tt-item[hidden],.lib-card[hidden]{display:none;}
+.hp-table{width:100%;border-collapse:collapse;background:#363f58;border-radius:12px;overflow:hidden;margin-top:22px;}
+.hp-table th,.hp-table td{text-align:left;padding:14px 22px;border-bottom:1px solid #4c5673;font:18px/1.45 'Crimson Text',serif;color:#e0dccb;vertical-align:top;}
+.hp-table thead th{font:600 15px 'Raleway',sans-serif;color:#e3c890;}
+.hp-table tbody th{color:#f0e8d4;font-weight:600;}
+.hp-table tr:last-child th,.hp-table tr:last-child td{border-bottom:0;}
+@media (max-width:760px){.hp-table th,.hp-table td{padding:12px 12px;font-size:16px;}}
+@media (max-width:360px){.hp-table th,.hp-table td{padding:10px 7px;font-size:15px;overflow-wrap:anywhere;}}
