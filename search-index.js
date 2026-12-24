@@ -76,6 +76,7 @@ window.SITE_SEARCH_INDEX = [
   {"title": "Privacy Policy", "url": "/privacy.html"},
   {"title": "Match Me a Mystery Quiz", "url": "/quiz.html"},
   {"title": "British TV Games & Quizzes", "url": "/quizzes-and-games.html"},
+  {"title": "2026 British TV Hub Awards", "url": "/british-tv-hub-awards-2026.html"},
   {"title": "Rainy Day Mysteries", "url": "/rainy-day-mysteries.html"},
   {"title": "Richard Osman Books in Order", "url": "/richard-osman.html"},
   {"title": "Season Preview: New British TV", "url": "/season-preview.html"},

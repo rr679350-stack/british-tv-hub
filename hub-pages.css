@@ -299,3 +299,47 @@ section.lib-wrap .gf-why{font-size:18px;line-height:1.45;color:#e0dccb;margin:4p
 .gf-card .ww-btn{margin-top:auto;align-self:flex-start;}
 .gf-reset{margin-top:16px;min-height:44px;padding:0;border:0;background:none;color:#e3c890;font:600 16px 'Raleway',sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;}
 @media (max-width:760px){.hp-form{padding:20px 18px;}.hp-form .share-snug__grid,.gf-grid{grid-template-columns:minmax(0,1fr);}.gf-box{padding:20px 18px;}.hp-form button.ww-btn{width:100%;}section.lib-wrap .gf-why{font-size:17px !important;}}
+/* ===== Quizzes and games ===== */
+.gm-card{background:#363f58;border-radius:12px;padding:32px 36px;margin-top:22px;max-width:860px;}
+.gm-card .progress-bar{display:flex;gap:6px;margin:0 0 22px;}
+.gm-card .progress-step{flex:1;height:6px;border-radius:3px;background:#55607e;}
+.gm-card .progress-step.done,.gm-card .progress-step.active{background:#c9a96e;}
+.gm-card .q-counter,.gm-card .result-label{font:600 16px/1.4 'Raleway',sans-serif;color:#e3c890;margin:0 0 8px;}
+.gm-card .q-text,.gm-card .result-show{font:400 30px/1.25 'Playfair Display',serif;color:#f0e8d4;margin:0 0 10px;}
+.gm-card .q-text:focus,.gm-card .result-show:focus{outline:none;}
+.gm-card .q-sub,.gm-card .result-desc{font:19px/1.55 'Crimson Text',serif;color:#e0dccb;margin:0 0 22px;}
+.gm-card .options-grid{display:grid;gap:10px;margin-top:18px;}
+.gm-card .options-grid.gm-two{grid-template-columns:repeat(2,minmax(0,1fr));}
+.gm-card .opt-btn,.gm-card .yn-btn{min-height:52px;padding:12px 20px;border:1px solid #9aa5c0;border-radius:6px;background:#1a2135;color:#f0e8d4;font:600 17px/1.4 'Raleway',sans-serif;text-align:left;cursor:pointer;}
+.gm-card .opt-btn:hover:not(:disabled),.gm-card .yn-btn:hover{border-color:#e3c890;}
+.gm-card .opt-btn.selected,.gm-card .opt-btn.right{background:#c9a96e;border-color:#c9a96e;color:#1a2135;}
+.gm-card .opt-btn.wrong{border:2px solid #e8a79b;}
+.gm-card .yn-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+.gm-card .yn-btn{text-align:center;font-size:19px;min-height:60px;}
+.gm-card .yn-back,.gm-card .retry-btn,.gm-card .share-btn,.gm-card .watchlist-btn{min-height:44px;padding:0;margin:10px 22px 0 0;border:0;background:none;color:#e3c890;font:600 16px/1.4 'Raleway',sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;}
+.gm-card .yn-back:disabled{visibility:hidden;}
+.gm-card .result-wrap,.gm-card .more-shows{display:none;}
+.gm-card .result-meta{font:600 16px/1.5 'Raleway',sans-serif;color:#c1cadd;margin:0 0 14px;}
+.gm-card .share-row{display:inline;}
+.gm-card button.ww-btn{border:0;cursor:pointer;margin-right:22px;}
+.gm-card .q-text,.gm-card .result-show{scroll-margin-top:140px;}
+.gm-card .opt-btn:disabled{opacity:1;}
+.gm-card .more-shows{margin-top:26px;border-top:1px solid #55607e;padding-top:20px;}
+.gm-card .more-label{font:400 22px/1.3 'Playfair Display',serif;color:#f0e8d4;margin:0 0 12px;}
+.gm-card .more-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+.gm-card .more-chip{display:block;background:#1a2135;border-radius:8px;padding:14px 18px;color:#f0e8d4;}
+.gm-card .more-chip:hover{outline:1px solid #e3c890;}
+.gm-card .more-chip-name{font:400 19px/1.3 'Playfair Display',serif;}
+.gm-card .more-chip-platform{font:600 15px/1.5 'Raleway',sans-serif;color:#e3c890;}
+.gm-card :focus-visible,.gm-rank :focus-visible{outline:3px solid #e3c890;outline-offset:3px;}
+.gm-note{font:18px/1.5 'Crimson Text',serif;color:#e0dccb;margin:18px 0;}
+.gm-rank{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px;max-width:920px;}
+.gm-rank li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:center;background:#363f58;border-radius:12px;padding:16px 20px;}
+.gm-rank .rank-number{font:400 28px/1 'Playfair Display',serif;color:#e3c890;}
+section.lib-wrap .gm-rank h3{font:400 22px/1.3 'Playfair Display',serif;color:#f0e8d4;margin:0;}
+section.lib-wrap .gm-rank p{font-size:17px;line-height:1.45;color:#e0dccb;margin:4px 0 0;}
+section.lib-wrap .gm-rank p.sg-meta{font:600 15px/1.5 'Raleway',sans-serif;color:#c1cadd;margin:0;}
+.gm-rank .rank-controls{display:flex;gap:8px;}
+.gm-rank .rank-btn{width:48px;height:48px;border:1px solid #9aa5c0;border-radius:6px;background:#1a2135;color:#f0e8d4;font-size:20px;cursor:pointer;}
+.gm-rank .rank-btn:disabled{opacity:.4;cursor:default;}
+@media (max-width:760px){.gm-card{padding:22px 18px;}.gm-card .q-text,.gm-card .result-show{font-size:25px;}.gm-card .more-grid{grid-template-columns:minmax(0,1fr);}.gm-rank li{grid-template-columns:32px minmax(0,1fr);padding:16px;}.gm-rank .rank-controls{grid-column:2;}}
