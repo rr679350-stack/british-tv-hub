@@ -410,7 +410,7 @@ section.lib-wrap .sf-answer{font-size:24px !important;}section.lib-wrap .sf-svc-
 .hp-prose ul:last-child{margin-bottom:0;}
 .hp-prose li{font:18px/1.55 'Crimson Text',serif;color:#e0dccb;margin:0 0 8px;}
 .hp-prose strong{color:#f0e8d4;font-weight:600;}
-.sg-grid a,.sg-after a{color:#e3c890;text-decoration:underline;text-underline-offset:3px;}
+.sg-grid a:not(.ww-btn),.sg-after a:not(.ww-btn){color:#e3c890;text-decoration:underline;text-underline-offset:3px;}
 section.lib-wrap .hp-stats h3{color:#e3c890;}
 .hp-acts{margin:22px 0 0;}
 .sh-b{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;}
