@@ -587,17 +587,8 @@ document.addEventListener('click', function(e){
 </script>
 
 <link rel="stylesheet" href="/hub-pages.css">
-<style>
-.sg-play{position:absolute;inset:0;width:100%;height:100%;padding:0 !important;border:0;background:#0f1424;cursor:pointer;display:block;}
-.sg-play img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;display:block;}
-.sg-play-bar{position:absolute;left:16px;bottom:16px;max-width:calc(100% - 32px);box-sizing:border-box;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 20px 10px 16px;border-radius:6px;background:#c9a96e;color:#1a2135;font:600 16px/1.3 'Raleway',sans-serif;text-align:left;}
-.sg-play-bar svg{flex:none;}
-.sg-play:hover .sg-play-bar{background:#e3c890;}
-html body .sg-play:focus-visible{outline:4px solid #f0e8d4 !important;outline-offset:-6px !important;box-shadow:inset 0 0 0 10px #1a2135 !important;}
-html body .sg-play:focus-visible .sg-play-bar{outline:3px solid #1a2135;box-shadow:0 0 0 6px #f0e8d4;}
-html body .sg-video + .hub-video-caption{text-align:left !important;justify-content:flex-start !important;margin:14px 0 0 !important;max-width:860px;}
-@media(max-width:480px){.sg-play-bar{left:10px;bottom:10px;max-width:calc(100% - 20px);font-size:15px;}}
-</style>
+<link rel="stylesheet" href="/trailer-play.css">
+<script src="/trailer-play.js" defer></script>
 <!-- HERO -->
 <div class="page-hero lib-hero">
   <div class="page-hero-text">
@@ -930,12 +921,6 @@ document.addEventListener('DOMContentLoaded', function() {
   if (divider) io.observe(divider);
   if (card) io.observe(card);
 })();
-</script>
-<script>
-document.querySelectorAll('.sg-play').forEach(function(b){b.addEventListener('click',function(){
-var f=document.createElement('iframe');f.src='https://www.youtube.com/embed/'+b.dataset.yt+'?autoplay=1&cc_load_policy=1&cc_lang_pref=en';f.dataset.hubAutoplayChecked='true';f.title=b.dataset.title;
-f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';f.referrerPolicy='strict-origin-when-cross-origin';f.allowFullscreen=true;f.tabIndex=0;
-b.replaceWith(f);f.focus();});});
 </script>
 </body>
 </html>

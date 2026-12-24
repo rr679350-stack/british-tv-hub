@@ -486,6 +486,8 @@ document.addEventListener('click', function(e){
 
 <!-- HERO -->
 <link rel="stylesheet" href="/hub-pages.css">
+<link rel="stylesheet" href="/trailer-play.css">
+<script src="/trailer-play.js" defer></script>
 <style>
 .page-hero.lib-hero{display:grid;background:#131926;border-bottom:1px solid #3d4a60;align-items:stretch;}
 .lib-hero .page-hero-text{display:flex;flex-direction:column;justify-content:center;}
@@ -923,8 +925,10 @@ section.lib-wrap .wp-main h3,section.lib-wrap .wp-books h3{font-size:22px !impor
 <section class="lib-wrap" id="trailers" aria-labelledby="trHead">
   <h2 id="trHead">Watch the trailers</h2>
   <div class="wp-vids">
-    <div class="wp-vid"><h3>The Other Bennet Sister: Christmas Special</h3><div><iframe src="https://www.youtube.com/embed/8mOveiRgOX4" title="The Other Bennet Sister: Christmas Special Official Trailer" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
-    <div class="wp-vid"><h3>Miss Scarlet, Season 7</h3><div><iframe src="https://www.youtube.com/embed/bnr6K_LmVQY" title="Miss Scarlet, Season 7 Trailer" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></div>
+    <div class="wp-vid"><h3>The Other Bennet Sister: Christmas Special</h3><div><button type="button" class="sg-play" data-yt="8mOveiRgOX4" data-title="The Other Bennet Sister: Christmas Special Official Trailer"><img src="/other-bennet-sister-hero.webp" alt="" loading="lazy"><span class="sg-play-bar"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg><span>Play The Other Bennet Sister trailer</span></span></button></div>
+  <p class="hub-video-caption"><a class="hub-youtube-button" href="https://www.youtube.com/watch?v=8mOveiRgOX4" target="_blank" rel="noopener" aria-label="Watch The Other Bennet Sister: Christmas Special Official Trailer on YouTube (opens in a new tab)">Watch The Other Bennet Sister: Christmas Special Official Trailer on YouTube</a></p></div>
+    <div class="wp-vid"><h3>Miss Scarlet, Season 7</h3><div><button type="button" class="sg-play" data-yt="bnr6K_LmVQY" data-title="Miss Scarlet, Season 7 Trailer"><img src="/fall-preview-miss-scarlet-s7.webp" alt="" loading="lazy"><span class="sg-play-bar"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg><span>Play the Miss Scarlet trailer</span></span></button></div>
+  <p class="hub-video-caption"><a class="hub-youtube-button" href="https://www.youtube.com/watch?v=bnr6K_LmVQY" target="_blank" rel="noopener" aria-label="Watch Miss Scarlet, Season 7 Trailer on YouTube (opens in a new tab)">Watch Miss Scarlet, Season 7 Trailer on YouTube</a></p></div>
   </div>
 </section>
 
