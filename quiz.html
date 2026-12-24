@@ -754,7 +754,7 @@ function showResult(){
   document.getElementById('r-desc').textContent = result.desc;
 
   const wb = document.getElementById('r-watch-btn');
-  wb.textContent = 'Watch on ' + result.platform; wb.setAttribute('aria-label', 'Watch ' + result.show + ' on ' + result.platform + ' (opens in a new tab)');
+  wb.textContent = 'Watch on ' + result.platform; wb.setAttribute('aria-label', wb.textContent + ': ' + result.show + ' (opens in a new tab)');
   wb.onclick = () => window.open(result.url, '_blank', 'noopener');
 
   paintWatchlistBtn(result.slug);
@@ -787,8 +787,8 @@ function showResult(){
     chip.className = 'more-chip';
     chip.href = r.s.url;
     chip.target = '_blank';
-    chip.rel = 'noopener sponsored'; chip.setAttribute('aria-label', r.s.show + ', ' + r.s.platform + ' (opens in a new tab)');
-    chip.innerHTML = '<div class="more-chip-name">' + r.s.show + '</div><div class="more-chip-platform">' + r.s.platform + '</div>';
+    chip.rel = 'noopener sponsored'; 
+    chip.innerHTML = '<div class="more-chip-name">' + r.s.show + '</div><div class="more-chip-platform">' + r.s.platform + '</div>' + '<span class="tt-sr"> (opens in a new tab)</span>';
     moreGrid.appendChild(chip);
   });
 }
