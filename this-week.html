@@ -51,13 +51,13 @@ gtag('config', 'G-P1L8CVNKS6');
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://britishtvhub.com/this-week.html">
 <meta property="og:title" content="What's New This Week on British TV | British TV Hub">
-<meta property="og:description" content="A weekly, always-current look at new premieres and episodes on BritBox, Acorn TV and PBS Masterpiece, from British TV Hub.">
+<meta property="og:description" content="New British TV this week and next on BritBox, Acorn TV and PBS Masterpiece, with dates and where to watch.">
 <meta property="og:image" content="https://britishtvhub.com/fall-preview-tommy-tuppence-keyart.webp">
 <meta property="og:image:width" content="660">
 <meta property="og:image:height" content="371">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="What's New This Week on British TV | British TV Hub">
-<meta name="twitter:description" content="A weekly, always-current look at new premieres and episodes on BritBox, Acorn TV and PBS Masterpiece, from British TV Hub.">
+<meta name="twitter:description" content="New British TV this week and next on BritBox, Acorn TV and PBS Masterpiece, with dates and where to watch.">
 <meta name="twitter:image" content="https://britishtvhub.com/fall-preview-tommy-tuppence-keyart.webp">
 <meta property="og:site_name" content="British TV Hub">
 <meta property="og:locale" content="en_US">
@@ -66,113 +66,255 @@ gtag('config', 'G-P1L8CVNKS6');
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="A weekly, always-current look at new premieres and episodes on BritBox, Acorn TV and PBS Masterpiece, refreshed every Sunday.">
+<meta name="description" content="New British TV this week and next on BritBox, Acorn TV and PBS Masterpiece, with dates and where to watch.">
 <link rel="canonical" href="https://britishtvhub.com/this-week.html">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "What's New This Week on British TV | British TV Hub",
-  "description": "Every new British TV premiere this autumn — Ludwig, Maigret, The Gold, and more — with dates and where to watch in the US.",
-  "url": "https://britishtvhub.com/this-week.html",
-  "dateModified": "2026-11-23",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "British TV Hub",
-    "url": "https://britishtvhub.com/"
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "What's New This Week on British TV | British TV Hub", "description": "New British TV this week and next on BritBox, Acorn TV and PBS Masterpiece, with dates and where to watch.", "url": "https://britishtvhub.com/this-week.html", "dateModified": "2026-12-23", "isPartOf": {"@type": "WebSite", "name": "British TV Hub", "url": "https://britishtvhub.com/"}}</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://britishtvhub.com/"}, {"@type": "ListItem", "position": 2, "name": "Shows", "item": "https://britishtvhub.com/shows.html"}, {"@type": "ListItem", "position": 3, "name": "This Week in British TV", "item": "https://britishtvhub.com/this-week.html"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Raleway:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    .show-card { transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; border-radius: 12px; }
+    .show-card:hover { background: #2c3345 !important; transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.3); }
+    :root {
+      --bg: #1a2135;
+      --bg-dark: #131926;
+      --bg-card: #363f58;
+      --border: #3d4a60;
+      --gold: #c9a96e;
+      --red: #8b1a2e;
+      --text: #e8dfc8;
+      --text-muted: #c8b99a;
+      --text-dim: #a0aec8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: 'Crimson Text', serif; font-size: 18px; line-height: 1.7; }
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { color: #e0c080; }
+
+    /* NAV */
+    nav { background: rgba(35,42,58,0.98); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; padding: 0 32px; position: sticky; top: 0; z-index: 100; backdrop-filter: blur(8px); }
+    .nav-brand { padding: 16px 0; }
+    .nav-title { font-family: 'Playfair Display', serif; font-size: 16px; color: var(--text); }
+    .nav-sub { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; margin-top: 2px; opacity: 0.7; font-style: italic; color: #c1cadd; }
+    .nav-links { display: flex; align-items: center; }
+    .nlink { padding: 20px 11px; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); cursor: pointer; border: none; background: transparent; border-bottom: 2px solid transparent; transition: all 0.2s; white-space: nowrap; font-weight: 500; text-decoration: none; display: inline-block; }
+    .nlink:hover { color: #ffffff; }
+    .nlink.on { color: #ffffff; border-bottom: 2px solid var(--gold); }
+    .nav-guide-btn { background: var(--red) !important; color: #f5e8d0 !important; border: none !important; border-bottom: none !important; margin: 10px 0 10px 6px; padding: 11px 14px !important; font-size: 11px !important; letter-spacing: 1px !important; font-family: 'Raleway', sans-serif !important; text-transform: uppercase !important; white-space: nowrap; cursor: pointer; text-decoration: none; display: inline-block; }
+    .nav-guide-btn:hover { background: #a01f36 !important; color: #fff !important; }
+    .nav-nl-btn { border: 1px solid var(--gold) !important; color: var(--gold) !important; background: #1a2135 !important; margin: 10px 0 10px 4px; padding: 11px 12px !important; font-size: 11px !important; letter-spacing: 1px !important; font-family: 'Raleway', sans-serif !important; text-transform: uppercase !important; white-space: nowrap; text-decoration: none; display: inline-block; }
+    .nav-nl-btn:hover { border-color: #ffffff !important; color: #ffffff !important; background: #2c3a50 !important; }
+
+    /* HERO */
+    .page-hero { background: var(--bg-dark); border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; min-height: 270px; }
+    .page-hero-text { padding: 32px 40px 28px; display: flex; flex-direction: column; justify-content: center; }
+    .page-hero-img { position: relative; overflow: hidden; }
+    .page-hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; animation: heroZoom 24s ease-in-out infinite alternate; transform-origin: 60% 35%; }
+    .page-hero-img::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to right, var(--bg-dark) 0%, rgba(19,25,38,0.35) 30%, rgba(19,25,38,0.1) 100%); }
+    @keyframes heroZoom { from { transform: scale(1) translate(0, 0); } to { transform: scale(1.1) translate(-1.5%, -1%); } }
+    .hero-eyebrow { font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #c9a96e; margin-bottom: 14px; }
+    .hero-title { font-family: 'Playfair Display', serif; font-size: 40px; font-weight: 400; color: var(--text); margin-bottom: 12px; line-height: 1.15; opacity: 0; transform: translateY(18px); animation: heroFadeUp 0.8s ease forwards 0.15s; }
+    .hero-sub { font-family: 'Crimson Text', serif; font-size: 21px; color: var(--text-muted); max-width: 620px; font-style: italic; line-height: 1.6; opacity: 0; transform: translateY(18px); animation: heroFadeUp 0.8s ease forwards 0.4s; }
+    @keyframes heroFadeUp { to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) {
+      .page-hero-img img { animation: none; }
+      .hero-title, .hero-sub { animation: none; opacity: 1; transform: none; }
+    }
+
+    /* SHOW GRID */
+    .page-wrap { max-width: 1100px; margin: 0 auto; padding: 56px 40px 72px; }
+    .section-label { font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--text-dim); margin-bottom: 24px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+    .shows-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+    .show-card { background: var(--bg-card); border: 1px solid var(--border); padding: 22px 24px; transition: border-color 0.2s, background 0.2s; display: block; }
+    .show-card:hover { border-color: var(--gold); background: #2a3248; }
+    .show-card-name { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--text); margin-bottom: 6px; line-height: 1.3; }
+    .show-card-meta { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-muted); margin-bottom: 10px; }
+    .show-card-where { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); }
+    .platform-btn { display: inline-block; margin-top: 10px; font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); border: 1px solid rgba(201,169,110,0.5); background: transparent; padding: 6px 12px; border-radius: 2px; transition: background 0.2s, color 0.2s; text-decoration: none; }
+    .show-card:hover .platform-btn { background: var(--gold); color: var(--bg-dark); border-color: var(--gold); }
+    .coming-soon { border-style: dashed; opacity: 0.7; cursor: default; }
+    .coming-soon:hover { border-color: var(--border); background: var(--bg-card); }
+    .coming-soon .show-card-name { color: #b0b8cc; }
+    .coming-soon .show-card-where { color: #7a8090; }
+
+    /* NEWSLETTER + ETSY */
+    .cta-strip { background: var(--bg-dark); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 64px 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; max-width: 100%; }
+    .cta-block { max-width: 520px; }
+    .cta-eyebrow { font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #c9a96e; margin-bottom: 14px; }
+    .cta-title { font-family: 'Playfair Display', serif; font-size: 30px; font-weight: 400; color: var(--text); margin-bottom: 10px; line-height: 1.3; }
+    .cta-sub { font-family: 'Crimson Text', serif; font-size: 18px; font-style: italic; color: var(--text-muted); margin-bottom: 24px; line-height: 1.6; }
+    .nl-row { display: flex; gap: 0; }
+    .nl-input { background: #2c3345; border: 1px solid var(--border); color: var(--text); padding: 13px 16px; font-family: 'Crimson Text', serif; font-size: 17px; flex: 1; outline: none; }
+    .nl-input:focus { border-color: var(--gold); }
+    .nl-btn { background: var(--red); border: none; color: #f5e8d0; padding: 13px 22px; font-family: 'Raleway', sans-serif; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; white-space: nowrap; }
+    .nl-btn:hover { background: #a01f36; }
+    .nl-note { font-family: 'Raleway', sans-serif; font-size: 11px; color: #6070a0; margin-top: 10px; letter-spacing: 0.5px; }
+    .etsy-box { border: 1px solid var(--border); padding: 28px 30px; background: #1e2433; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+    .etsy-tag { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+    .etsy-title { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 400; color: var(--text); margin-bottom: 10px; line-height: 1.3; }
+    .etsy-desc { font-family: 'Crimson Text', serif; font-size: 17px; font-style: italic; color: var(--text-muted); line-height: 1.6; margin-bottom: 20px; }
+    .etsy-btn{ display: inline-block; background: var(--gold); color: #1a2135; font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; padding: 12px 24px; font-weight: 600; text-decoration: none; text-align: center; }
+    .etsy-btn:hover { background: #e0c080; color: #1a2135; }
+
+    /* FOOTER */
+    footer { background: var(--bg-dark); border-top: 1px solid var(--border); padding: 28px 40px; text-align: center; }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-bottom: 14px; }
+    .footer-links a { font-family: 'Raleway', sans-serif; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); text-decoration: none; }
+    .footer-links a:hover { color: #e0c080; }
+    .footer-brand { font-family: 'Raleway', sans-serif; font-size: 11px; color: #c1cadd; letter-spacing: 1px; margin-bottom: 10px; }
+    .footer-legal { font-family: 'Raleway', sans-serif; font-size: 15px; color: #b0bcd4; letter-spacing: 0.5px; line-height: 1.6;}
+
+    @media (max-width: 800px) {
+      nav { padding: 0 12px; flex-wrap: wrap; }
+      .nav-links { overflow-x: auto; width: 100%; padding-bottom: 2px; }
+      .nlink { padding: 14px 10px; font-size: 11px; }
+      .nav-guide-btn, .nav-nl-btn { font-size: 11px !important; padding: 8px 12px !important; }
+      .page-hero { grid-template-columns: 1fr; min-height: 0; }
+      .page-hero-text { padding: 24px 20px 18px; }
+      .page-hero-img { height: 140px; }
+      .page-hero-img::after { background: linear-gradient(to bottom, rgba(19,25,38,0.2) 0%, rgba(19,25,38,0.1) 100%); }
+      .hero-title { font-size: 28px; }
+      .hero-sub { font-size: 18px; }
+      .page-wrap { padding: 36px 20px 56px; }
+      .cta-strip { grid-template-columns: 1fr; padding: 40px 20px; gap: 36px; }
+      footer { padding: 24px 20px; }
+    }
+  
+
+  
+
+/* AGGRESSIVE Mobile optimization - SMALLER sizes */
+@media (max-width: 480px) {
+  /* Make logo TINY on mobile */
+  .nav-brand,
+  .nav-brand img {
+    height: 40px !important;
+    width: auto !important;
+    max-width: 100% !important;
+  }
+  
+/* Reduce nav padding and gaps */
+  .site-nav-std {
+    padding: 6px 12px !important;
+    gap: 4px !important;
+  }
+  
+  .nav-links {
+    gap: 4px !important;
+  }
+  
+  /* Smaller nav text */
+  .nlink {
+    font-size: 11px !important;
+    padding: 12px 6px !important;
   }
 }
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://britishtvhub.com/"},
-    {"@type": "ListItem", "position": 2, "name": "Shows", "item": "https://britishtvhub.com/shows.html"},
-    {"@type": "ListItem", "position": 3, "name": "This Week in British TV", "item": "https://britishtvhub.com/this-week.html"}
-  ]
+@media (max-width: 480px) {
+  /* Make logo smaller on mobile */
+  .nav-brand img {
+    height: 50px !important;
+  }
+  
+/* Reduce nav padding */
+  .site-nav-std {
+    padding: 8px 16px !important;
+  }
 }
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;500;600&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+@media (max-width: 768px) {
+  /* Tablet: medium logo */
+  .nav-brand img {
+    height: 60px !important;
+  }
+  
+}
+
+
+/* Hide eyebrows on mobile */
+@media (max-width: 768px) {
+  .hero-eyebrow,
+  .page-hero-eyebrow,
+  [class*="eyebrow"] {
+    display: none !important;
+  }
+}
+
+.site-card{border-radius:12px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.site-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,0.3);border-color:#c9a96e;}
+</style>
+<link rel="stylesheet" href="/listing-shared.css">
+
+
+
+
+
+
+
+
+
+
 
 <script src="/search-index.js" defer></script>
 <script src="/site-search.js" defer></script>
 
-<link rel="stylesheet" href="/listing-shared.css">
+
+
+
 <style>
-  .fp-hero{position:relative;overflow:hidden;min-height:460px;display:flex;align-items:center;border-bottom:1px solid rgba(201,168,76,0.15);background:#1a2135;}
-  .fp-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;filter:brightness(0.85);}
-  .fp-hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,#0e1424 0%,rgba(14,20,36,0.85) 38%,rgba(14,20,36,0.4) 65%,rgba(14,20,36,0.6) 100%);}
-  .fp-hero-inner{position:relative;z-index:2;padding:56px 40px;max-width:640px;}
-  @media (max-width:700px){
-    .fp-hero{min-height:520px;}
-    .fp-hero-inner{max-width:100%;text-align:center;padding:40px 24px;}
-    .fp-hero-overlay{background:linear-gradient(180deg,rgba(14,20,36,0.5) 0%,rgba(14,20,36,0.9) 65%,#0e1424 100%);}
-  }
-  .fp-platform-heading{max-width:760px;margin:3.5rem auto 2rem;text-align:center;}
-  .fp-section-banner{display:inline-block;font-family:'Raleway',sans-serif;font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:7px 18px;border-radius:2px;margin-bottom:1rem;}
-  .fp-platform-heading h2{font-family:'Playfair Display',serif;font-size:2rem;color:var(--cream);margin:0 0 0.5rem;}
-  .fp-platform-heading p{font-family:'Crimson Text',serif;font-size:16px;color:var(--text-muted, #c1cadd);margin:0;}
-  .fp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;max-width:1100px;margin:0 auto 1rem;}
-  .fp-card{background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;display:flex;flex-direction:column;height:100%;}
-  .fp-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 12px 32px rgba(0,0,0,0.3);}
-  .fp-card-img{width:100%;height:190px;object-fit:cover;display:block;}
-  .fp-card-body{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;}
-  .fp-card-date{font-family:'Raleway',sans-serif;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);margin-bottom:10px;}
-  .fp-card-title{font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--cream);margin:0 0 10px;line-height:1.3;}
-  .fp-card-desc{font-family:'Crimson Text',serif;font-size:15px;color:var(--text-light);line-height:1.6;margin:0 0 18px;}
-  .fp-card-btn{display:inline-block;font-family:'Raleway',sans-serif;font-size: 11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding: 12px 24px;border-radius:2px;text-decoration:none;}
-  .fp-card-cta-row{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:auto;}
-  .fp-card-body > .fp-card-btn{margin-top:auto;}
-  .fp-card-flagship{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold);}
-  .fp-flagship-badge{display:inline-block;font-family:'Raleway',sans-serif;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding:5px 10px;border-radius:2px;margin-bottom:12px;}
-  .fp-tba-note{font-family:'Crimson Text',serif;font-style:italic;font-size:13px;color:var(--text-muted, #c1cadd);margin:0 0 18px;}
-  .bts-section{background:#141a2a;padding:0 24px 60px;margin-top:4rem;border-top:3px solid var(--gold);position:relative;}
-  .bts-section::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:120px;height:3px;background:var(--gold-light);}
-  .bts-badge-wrap{display:flex;justify-content:center;margin-top:-1px;}
-  .bts-badge{display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:#1a2135;font-family:'Raleway',sans-serif;font-size: 11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding: 12px 24px;border-radius:0 0 8px 8px;}
-  .bts-inner{max-width:1000px;margin:0 auto;padding-top:44px;}
-  .bts-header{text-align:center;max-width:700px;margin:0 auto 1rem;}
-  .bts-eyebrow{font-family:'Raleway',sans-serif;font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-bottom:12px;}
-  .bts-recurring-tag{display:inline-block;margin-left:10px;font-family:'Raleway',sans-serif;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#1a2135;background:var(--gold);border-radius:20px;padding:4px 12px;vertical-align:middle;}
-  .bts-header h2{font-family:'Playfair Display',serif;font-size:2.4rem;color:var(--cream);margin:0 0 0.75rem;}
-  .bts-header p{font-family:'Crimson Text',serif;font-size:17px;color:var(--text-light);line-height:1.6;margin:0;}
-  .bts-tagline{text-align:center;max-width:640px;margin:1.25rem auto 3rem;font-family:'Crimson Text',serif;font-style:italic;font-size:15px;color:var(--text-muted, #c1cadd);line-height:1.6;padding-top:1.25rem;border-top:1px solid rgba(201,168,76,0.2);}
-  .bts-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start;margin-bottom:3rem;}
-  @media (max-width:800px){.bts-grid{grid-template-columns:1fr;}}
-  .bts-grid img{width:100%;border-radius:12px;display:block;}
-  .bts-block h3{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--cream);margin:0 0 0.75rem;}
-  .bts-block p{font-family:'Crimson Text',serif;font-size:16px;color:var(--text-light);line-height:1.7;margin:0 0 1rem;}
-  .bts-cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:1.5rem;}
-  .bts-cast-item{background:#232c47;border:1px solid rgba(201,168,76,0.15);border-radius:8px;padding:16px 18px;}
-  .bts-cast-name{font-family:'Raleway',sans-serif;font-size:13px;font-weight:600;color:var(--gold-light);margin-bottom:4px;}
-  .bts-cast-role{font-family:'Crimson Text',serif;font-size:13.5px;color:var(--text-muted, #c1cadd);}
-  .bts-book-card{background:#232c47;border:1px solid rgba(201,168,76,0.25);border-radius:12px;padding:28px 30px;margin-top:2rem;}
-  .bts-book-card h3{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--cream);margin:0 0 8px;}
-  .bts-book-card p{font-family:'Crimson Text',serif;font-size:15px;color:var(--text-light);line-height:1.65;margin:0 0 16px;}
-  .bts-collections{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:1.5rem;}
-  .bts-collections-item{background:#232c47;border:1px solid rgba(201,168,76,0.2);border-radius:10px;padding:24px 26px;}
-  .bts-collections-name{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:600;color:var(--gold-light);margin-bottom:8px;}
-  .bts-collections-desc{font-family:'Crimson Text',serif;font-size:16px;color:var(--text-light);line-height:1.6;}
-  .bts-book-btn{display:inline-block;font-family:'Raleway',sans-serif;font-size: 11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding: 12px 24px;border-radius:2px;text-decoration:none;}
-  .bts-photo-break{margin:3rem 0;}
-  .bts-photo-break img{width:100%;max-height:480px;object-fit:cover;border-radius:12px;display:block;}
-  .bts-photo-caption{font-family:'Crimson Text',serif;font-style:italic;font-size:16px;color:var(--text-muted, #c1cadd);text-align:center;margin-top:10px;}
-  .cr-heading{font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--cream);margin:0 0 10px;}
-  .cr-sub{font-family:'Crimson Text',serif;font-style:italic;font-size:15px;color:var(--text-muted, #c1cadd);margin:0 0 36px;}
-  .cr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;}
-  @media (max-width:860px){.cr-grid{grid-template-columns:1fr;}}
-  .cr-card{display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid rgba(201,168,76,0.2);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
-  .cr-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 12px 32px rgba(0,0,0,0.3);}
-  .cr-body{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;}
-  .cr-title{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--cream);margin:0 0 10px;line-height:1.3;}
-  .cr-desc{font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted, #c1cadd);line-height:1.55;margin:0 0 16px;}
-  .cr-link{display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size: 11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:var(--gold);padding: 12px 24px;border-radius:2px;text-decoration:none;}
+.continue-reading{margin:64px auto 56px;max-width:1100px;}
+.cr-heading{font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--text);margin:0 0 10px;}
+.cr-sub{font-family:'Crimson Text',serif;font-style:italic;font-size:15px;color:var(--text-muted);margin:0 0 36px;}
+.cr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;}
+@media (max-width:860px){.cr-grid{grid-template-columns:1fr;}}
+.cr-card{display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid var(--border);border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;}
+.cr-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 12px 32px rgba(0,0,0,0.3);}
+.cr-body{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1;}
+.cr-title{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--text);margin:0 0 10px;line-height:1.3;}
+.cr-desc{font-family:'Crimson Text',serif;font-size:14.5px;color:var(--text-muted);line-height:1.55;margin:0 0 16px;}
+.cr-link{ display:inline-block; align-self:flex-start; margin-top:auto; font-family: 'Raleway', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: #1a2135; background: var(--gold); border-radius: 2px; padding: 12px 24px; text-decoration: none; }
 </style>
+<style>
+.genre-chip{font-family:'Raleway',sans-serif;font-size: 11px;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;background:#c9a96e;color:#1a2332;padding: 12px 24px;text-decoration:none;border-radius:3px;display:inline-block;border:1px solid #c9a96e;transition:transform .15s ease,background .15s ease;}
+.genre-chip:hover{background:#dab870;transform:translateY(-2px);}
+</style>
+<style>
+.editorial-card{ max-width: 1100px; margin: 0 auto 60px; background: linear-gradient(135deg,#3a4566 0%,#28304e 100%); border: 1px solid #5a6a90; border-radius: 12px; padding: 40px 44px; text-align: left; display: flex; gap: 44px; align-items: center; box-shadow: 0 12px 36px rgba(0,0,0,0.45); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+    .editorial-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.3); }
+.editorial-card-logo{width:92px;height:92px;object-fit:contain;flex-shrink:0;}
+.editorial-card-divider{width:44px;height:2px;background:#c9a96e;margin:10px 0 16px;border:none;}
+.editorial-card-stat{display:flex;align-items:baseline;gap:10px;margin-top:20px;}
+.editorial-card-stat .stat-num{font-family:'Playfair Display',serif;font-size:32px;color:#c9a96e;line-height:1;}
+.editorial-card-stat .stat-label{font-family:'Raleway',sans-serif;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#a8a494;}
+/* Nav link underline on hover + sticky shrink */
+.nlink{position:relative;}
+.nlink::after{content:'';position:absolute;left:11px;right:11px;bottom:8px;height:2px;background:#c9a96e;transform:scaleX(0);transform-origin:left;transition:transform .25s cubic-bezier(.4,0,.2,1);}
+.nlink:hover::after{transform:scaleX(1);}
+.nlink.on::after{transform:scaleX(1);}
+.nav-brand img{transition:height .25s ease, filter .3s ease !important;}
+nav.site-nav-std.nav-scrolled .nav-brand img{height:48px !important;}
+nav.site-nav-std.nav-scrolled .nlink{padding-top:12px !important;padding-bottom:12px !important;}
+nav.site-nav-std{transition:box-shadow .25s ease;}
+nav.site-nav-std.nav-scrolled{box-shadow:0 6px 18px rgba(0,0,0,0.35);}
+@media (prefers-reduced-motion: reduce){
+  .nlink::after{transition:none;}
+  nav.site-nav-std .nav-brand img,nav.site-nav-std .nlink{transition:none;}
+}
+.hero-divider{width:0;height:3px;background:#c9a96e;margin:0 auto 40px;border:none;border-radius:2px;transition:width .8s cubic-bezier(.4,0,.2,1);}
+.hero-divider.hd-visible{width:60px;}
+.editorial-card.ec-hidden{opacity:0;transform:translateY(30px);}
+.editorial-card{transition:opacity .7s ease,transform .7s ease,box-shadow .2s ease,border-color .2s ease;}
+@media (prefers-reduced-motion: reduce){
+  .hero-divider{transition:none;width:60px;}
+  .editorial-card.ec-hidden{opacity:1;transform:none;}
+}
+@media (max-width:600px){
+  .editorial-card{flex-direction:column;align-items:flex-start;padding:30px;gap:20px;}
+  .editorial-card-logo{width:72px;height:72px;}
+}
+</style>
+
 
 <style>
 /* ===== Mobile hamburger menu (overrides older wrap-based mobile nav) ===== */
@@ -299,11 +441,13 @@ gtag('config', 'G-P1L8CVNKS6');
   }
 }
 </style>
+<link rel="stylesheet" href="/hub-cards.css">
 <link rel="stylesheet" href="/accessibility.css?v=1">
 <script src="/accessibility.js?v=1" defer></script>
 </head>
 <body>
 <a class="hub-skip-link" href="#hub-content-start">Skip to content</a>
+    
 
 <nav class="site-nav-std" aria-label="Main navigation">
   <div class="nav-top-row">
@@ -398,98 +542,86 @@ document.addEventListener('click', function(e){
 });
 </script>
 
-<div class="breadcrumb-container">
-  <div class="breadcrumb page-body">
-    <span class="breadcrumb-item"><a href="/">Home</a></span>
-    <span class="breadcrumb-separator">/</span>
-    <span class="breadcrumb-item"><a href="/shows.html">Shows</a></span>
-    <span class="breadcrumb-separator">/</span>
-    <span class="breadcrumb-item active">This Week in British TV</span>
+<link rel="stylesheet" href="/hub-pages.css">
+<!-- HERO -->
+<div class="page-hero lib-hero">
+  <div class="page-hero-text">
+    <h1 class="hero-title" id="hub-content-start" tabindex="-1">This Week in British TV</h1>
+    <p class="hero-sub">What’s new on BritBox, Acorn TV and PBS Masterpiece. Updated December 23, 2026.</p>
+    <div class="ww-jump" role="navigation" aria-label="On this page"><a href="#premiering">This week</a><a href="#next-week">Next week</a><a href="#continuing">In January</a></div>
   </div>
+  <div class="page-hero-img"><img src="/rainy-village.webp" alt="A rainy British village street at dusk" fetchpriority="high"></div>
 </div>
 
-<div class="fp-hero">
-  <img class="fp-hero-img" src="/rainy-village.webp" alt="A rainy British village street at dusk">
-  <div class="fp-hero-overlay"></div>
-  <div class="fp-hero-inner">
-    <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4.5vw,3.6rem);font-weight:700;color:var(--cream);line-height:1.15;margin-bottom:1.2rem;" id="hub-content-start" tabindex="-1">This Week in <em style="font-style:italic;color:var(--gold-light);">British TV</em></h1>
-    <p class="hero-intro">A quick, always-current look at what's premiering and what's new this week across BritBox, Acorn TV and PBS Masterpiece — refreshed every Sunday alongside British TV Hub's regular accuracy check.</p>
-    <p style="font-family:'Montserrat',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(240,232,212,0.65);margin:0.75rem 0 0;">Updated December 5, 2026</p>
-  </div>
-</div>
+<section class="lib-wrap" id="premiering" aria-labelledby="h13">
+  <h2 id="h13">December 20 to 26</h2>
+  <ul class="tt-list tt-more">
+    <li class="tt-item" id="the-madame-blanc-mysteries"><div class="tt-main"><h3><a href="/shows/madame-blanc-mysteries.html">The Madame Blanc Mysteries</a></h3><p class="ww-r tt-meta">Christmas special, streaming since December 21</p><p>Season 5 comes to a festive close in Sainte Victoire.</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on Acorn TV: The Madame Blanc Mysteries (opens in a new tab)">Watch on Acorn TV</a><a href="/shows/madame-blanc-mysteries.html" aria-label="Full guide: The Madame Blanc Mysteries">Full guide</a></div></li>
+    <li class="tt-item" id="death-in-paradise"><div class="tt-main"><h3><a href="/shows/death-in-paradise.html">Death in Paradise</a></h3><p class="ww-r tt-meta">Christmas special, Friday, December 25</p><p>DI Mervin Wilson gets a murder for Christmas.</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: Death in Paradise (opens in a new tab)">Watch on BritBox</a><a href="/shows/death-in-paradise.html" aria-label="Full guide: Death in Paradise">Full guide</a></div></li>
+    <li class="tt-item" id="the-other-bennet-sister"><div class="tt-main"><h3><a href="/shows/the-other-bennet-sister.html">The Other Bennet Sister</a></h3><p class="ww-r tt-meta">Christmas special, from Friday, December 25</p><p>Mary’s story continues in three weekly episodes, through January 8.</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: The Other Bennet Sister (opens in a new tab)">Watch on BritBox</a><a href="/shows/the-other-bennet-sister.html" aria-label="Full guide: The Other Bennet Sister">Full guide</a></div></li>
+    <li class="tt-item" id="all-creatures-great-and-small"><div class="tt-main"><h3><a href="/shows/all-creatures-great-and-small.html">All Creatures Great and Small</a></h3><p class="ww-r tt-meta">Season 7, early look on Friday, December 25</p><p>PBS Passport members can stream the first episode early. Everyone else can watch from January 17.</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/cf297d60-2200-420a-b036-5b78d653da5a?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on PBS Masterpiece: All Creatures Great and Small (opens in a new tab)">Watch on PBS Masterpiece</a><a href="/shows/all-creatures-great-and-small.html" aria-label="Full guide: All Creatures Great and Small">Full guide</a></div></li>
+    <li class="tt-item" id="beyond-paradise"><div class="tt-main"><h3><a href="/shows/beyond-paradise.html">Beyond Paradise</a></h3><p class="ww-r tt-meta">Christmas special, Saturday, December 26</p><p>A man in a Santa suit falls from a rooftop in Shipton Abbott.</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: Beyond Paradise (opens in a new tab)">Watch on BritBox</a><a href="/shows/beyond-paradise.html" aria-label="Full guide: Beyond Paradise">Full guide</a></div></li>
+  </ul>
+</section>
 
-<div class="jump-nav">
-  <div class="jump-nav-inner">
-    <span class="jump-label">Jump to</span>
-    <a href="#premiering">This Week's Lineup</a>
-    <a href="#continuing">Coming Up Next</a>
-    <a href="/season-preview.html">Full Season Preview &rarr;</a>
-  </div>
-</div>
+<section class="lib-wrap" id="next-week" aria-labelledby="h14">
+  <h2 id="h14">December 27 to January 2</h2>
+  <ul class="tt-list tt-more">
+    <li class="tt-item" id="ludwig"><div class="tt-main"><h3><a href="/shows/ludwig.html">Ludwig</a></h3><p class="ww-r tt-meta">Christmas special, Sunday, December 27</p><p>A blackout, a snowbound hotel and Sir David Suchet as a suspect.</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: Ludwig (opens in a new tab)">Watch on BritBox</a><a href="/shows/ludwig.html" aria-label="Full guide: Ludwig">Full guide</a></div></li>
+    <li class="tt-item" id="the-cleaner"><div class="tt-main"><h3>The Cleaner</h3><p class="ww-r tt-meta">Christmas special, Wednesday, December 30</p><p>Greg Davies’s crime-scene cleaner goes to Italy.</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: The Cleaner (opens in a new tab)">Watch on BritBox</a></div></li>
+  </ul>
+</section>
 
-<div class="page-body" id="premiering" style="margin-top:40px;scroll-margin-top:110px;">
-  <div class="site-card" style="background:#101c33;border:1px solid rgba(201,169,110,0.35);border-radius:12px;padding:26px 30px;">
-    <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:400;color:var(--cream);margin:0 0 10px;line-height:1.2;">New Episodes Arriving December 6 &ndash; December 12</h2>
-    <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8b99a;line-height:1.6;margin:0;">A day-by-day look at what's new this week on PBS MASTERPIECE, Acorn TV and BritBox. PBS Masterpiece's mystery block remains between seasons, while Thursday brings new episodes of The Madame Blanc Mysteries on Acorn TV and Blue Lights on BritBox.</p>
+<section class="lib-wrap" id="continuing" aria-labelledby="h15">
+  <h2 id="h15">Coming in January</h2>
+  <ul class="tt-list tt-more">
+    <li class="tt-item" id="midsomer-murders"><div class="tt-main"><h3><a href="/shows/midsomer-murders.html">Midsomer Murders</a></h3><p class="ww-r tt-meta">Season 26, Monday, January 4</p><p>New episodes arrive each Monday through January.</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on Acorn TV: Midsomer Murders (opens in a new tab)">Watch on Acorn TV</a><a href="/shows/midsomer-murders.html" aria-label="Full guide: Midsomer Murders">Full guide</a></div></li>
+    <li class="tt-item" id="miss-scarlet"><div class="tt-main"><h3><a href="/shows/miss-scarlet-and-the-duke.html">Miss Scarlet</a></h3><p class="ww-r tt-meta">Season 7, Sunday, January 17</p><p>The final season begins on PBS. Passport members can stream all of it now.</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/cf297d60-2200-420a-b036-5b78d653da5a?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on PBS Masterpiece: Miss Scarlet (opens in a new tab)">Watch on PBS Masterpiece</a><a href="/shows/miss-scarlet-and-the-duke.html" aria-label="Full guide: Miss Scarlet">Full guide</a></div></li>
+    <li class="tt-item" id="lynley"><div class="tt-main"><h3><a href="/shows/lynley.html">Lynley</a></h3><p class="ww-r tt-meta">Season 2, Tuesday, January 19</p><p>Eight new episodes.</p></div><div class="tt-links"><a class="ww-btn" href="https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20" target="_blank" rel="noopener sponsored" aria-label="Watch on BritBox: Lynley (opens in a new tab)">Watch on BritBox</a><a href="/shows/lynley.html" aria-label="Full guide: Lynley">Full guide</a></div></li>
+  </ul>
+</section>
+
+<section class="lib-wrap hp-end" aria-labelledby="h16">
+  <h2 id="h16">Keep browsing</h2>
+  <div class="lib-moods">
+    <a href="/winter-preview-2026-2027.html"><img loading="lazy" src="/winter-preview-hero.webp" alt=""><span>Winter Preview</span></a>
+    <a href="/best-of-2026.html"><img loading="lazy" src="/best-of-2026-hero.webp" alt=""><span>Best of 2026</span></a>
+    <a href="/best-british-mystery-shows-2027.html"><img loading="lazy" src="/best-british-mystery-shows-2026-hero.webp" alt=""><span>Mysteries for 2027</span></a>
+    <a href="/season-preview.html"><img loading="lazy" src="/season-preview-hero.webp" alt=""><span>Season Preview</span></a>
   </div>
-  <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-light);margin:36px 0 12px;">This Week &middot; Acorn TV</p>
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;">
-    <div class="site-card" style="background:#363f58;border:1px solid #3d4a60;border-radius:12px;overflow:hidden;">
-      <img loading="lazy" src="/madame-blanc-bonnie-langford.webp" alt="The Madame Blanc Mysteries Season 5" style="width:100%;aspect-ratio:16/9;height:auto;object-fit:contain;background:#1a2135;display:block;">
-      <div style="padding:22px 24px;">
-        <div style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#c1cadd;margin-bottom:8px;">New Episodes Weekly</div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:18px;color:var(--cream);margin:0 0 8px;">The Madame Blanc Mysteries &mdash; Season 5</h3>
-        <p style="font-family:'Crimson Text',serif;font-size:15px;color:#c8b99a;line-height:1.55;margin:0 0 12px;">Jean and Dom's wedding plans hit more complications as Sainte Victoire's latest mystery unfolds. The seven-episode season continues weekly on Acorn TV, with a Christmas special arriving as the finale on Monday, December 21.</p>
-        <a href="/shows/madame-blanc-mysteries.html" style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#c9a96e;text-decoration:none;border-bottom:1px solid #c9a96e;">Read the Guide &rarr;</a>
-      </div>
+  <p class="lib-checked ww-r">Streaming details are for US viewers and can change, so check each service before signing up. British TV Hub may earn a commission from some links on this page, at no extra cost to you.</p>
+</section>
+<!-- COMMUNITY -->
+<div style="background:#1e2433;border-bottom:1px solid #3d4a60;padding:56px 40px;text-align:center;">
+  <div style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;margin-bottom:12px;">Join The Conversation</div>
+  <h2 style="font-family:'Playfair Display',serif;font-size:32px;font-weight:400;color:#e8dfc8;margin:0 0 10px;">Join the British TV Hub Community</h2>
+  <p style="font-family:'Crimson Text',serif;font-size:19px;font-style:italic;color:#a0aec8;margin:0 0 32px;max-width:560px;margin-left:auto;margin-right:auto;">Thousands of British TV fans trading recommendations, debating favourite episodes, and spotting new premieres together.</p>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;max-width:900px;margin:0 auto;text-align:left;">
+    <div class="site-card" style="background:#363f58;border:1px solid #3d4a60;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;">
+      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:#c9a96e;margin:0 0 6px;line-height:1.3;">British TV Dramas and Mysteries</h3>
+      <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8c0a8;line-height:1.5;margin:0 0 16px;">Classics & New Favourites &mdash; the main page. Thousands of followers.</p>
+      <a href="https://www.facebook.com/britishtelevisionhub" target="_blank" rel="noopener" style="display:block;text-align:center;background:#8b1a2e;color:#f5e8d0;padding:12px 20px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;font-weight:600;margin-top:auto;">Follow the Page &rarr;</a>
     </div>
-  </div>
-  <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-light);margin:36px 0 12px;">Thursday, December 10 &middot; BritBox</p>
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;">
-    <div class="site-card" style="background:#363f58;border:1px solid #3d4a60;border-radius:12px;overflow:hidden;">
-      <img loading="lazy" src="/blue-lights-s4-squad.webp" alt="Blue Lights Season 4" style="width:100%;aspect-ratio:16/9;height:auto;object-fit:contain;background:#1a2135;display:block;">
-      <div style="padding:22px 24px;">
-        <div style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#c1cadd;margin-bottom:8px;">New Episode Thursdays</div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:18px;color:var(--cream);margin:0 0 8px;">Blue Lights &mdash; Season 4, Episode 5</h3>
-        <p style="font-family:'Crimson Text',serif;font-size:15px;color:#c8b99a;line-height:1.55;margin:0 0 12px;">Grace, Tommy, and Annie's story continues in a changing Belfast, one episode from the season finale. New episodes arrive weekly on BritBox, wrapping up December 17.</p>
-        <a href="/shows/blue-lights.html" style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#c9a96e;text-decoration:none;border-bottom:1px solid #c9a96e;">Read the Guide &rarr;</a>
-      </div>
+    <div class="site-card" style="background:#363f58;border:1px solid #3d4a60;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;">
+      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:#c9a96e;margin:0 0 6px;line-height:1.3;">The Ultimate British Bookshelf</h3>
+      <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8c0a8;line-height:1.5;margin:0 0 16px;">The novels behind your favourite British dramas, plus hidden gems and new releases.</p>
+      <a href="https://www.facebook.com/UltimateBritishBookShelf" target="_blank" rel="noopener" style="display:block;text-align:center;background:#8b1a2e;color:#f5e8d0;padding:12px 20px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;font-weight:600;margin-top:auto;">Follow the Page &rarr;</a>
     </div>
-  </div>
-  <p style="font-family:'Crimson Text',serif;font-style:italic;font-size:14px;color:#c1cadd;margin:24px 0 0;">Schedules can change. Check each service for its current listings.</p>
-</div>
-<div class="page-body" id="continuing" style="margin-top:56px;scroll-margin-top:110px;">
-  <p style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-light);margin:36px 0 12px;">Coming Up Next</p>
-  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;">
-    <div class="site-card" style="background:#363f58;border:1px solid #3d4a60;border-radius:12px;overflow:hidden;">
-      <img loading="lazy" src="/death-valley-s2-john-janie.webp" alt="Death Valley Season 2" style="width:100%;aspect-ratio:16/9;height:auto;object-fit:contain;background:#1a2135;display:block;">
-      <div style="padding:22px 24px;">
-        <div style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#c1cadd;margin-bottom:8px;">Continuing &middot; BRITBOX</div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:18px;color:var(--cream);margin:0 0 8px;">Death Valley &mdash; Season 2</h3>
-        <p style="font-family:'Crimson Text',serif;font-size:15px;color:#c8b99a;line-height:1.55;margin:0 0 12px;">Timothy Spall and Gwyneth Keyworth's cozy Welsh whodunit premiered November 17 and is releasing its six episodes weekly on BritBox, continuing into December.</p>
-        <a href="/shows/death-valley.html" style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#c9a96e;text-decoration:none;border-bottom:1px solid #c9a96e;">Read the Guide &rarr;</a>
-      </div>
-    </div>
-    <div class="site-card" style="background:#363f58;border:1px solid #3d4a60;border-radius:12px;overflow:hidden;">
-      <img loading="lazy" src="/ludwig-christmas-special.webp" alt="Ludwig Christmas Special key art" style="width:100%;aspect-ratio:16/9;height:auto;object-fit:contain;background:#1a2135;display:block;">
-      <div style="padding:22px 24px;">
-        <div style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#c1cadd;margin-bottom:8px;">Coming December 27 &middot; BRITBOX</div>
-        <h3 style="font-family:'Playfair Display',serif;font-size:18px;color:var(--cream);margin:0 0 8px;">Ludwig &mdash; Christmas Special</h3>
-        <p style="font-family:'Crimson Text',serif;font-size:15px;color:#c8b99a;line-height:1.55;margin:0 0 12px;">David Mitchell returns alongside Sir David Suchet for a locked-room murder mystery set at a snowbound hotel, arriving December 27.</p>
-        <a href="/shows/ludwig.html" style="font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#c9a96e;text-decoration:none;border-bottom:1px solid #c9a96e;">Read the Guide &rarr;</a>
-      </div>
+    <div class="site-card" style="background:#363f58;border:1px solid #c9a96e;border-radius:12px;padding:24px 20px;display:flex;flex-direction:column;">
+      <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:#c9a96e;margin:0 0 6px;line-height:1.3;">Monthly British TV Viewer Guide</h3>
+      <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8c0a8;line-height:1.5;margin:0 0 16px;">New premieres, returning favourites, streaming updates and picks worth watching, delivered monthly.</p>
+      <a href="https://www.facebook.com/britishtelevisionhub/subscribe/" target="_blank" rel="noopener" style="display:block;text-align:center;background:#c9a96e;color:#1a2135;padding:12px 24px;font-family:'Raleway',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;font-weight:600;margin-top:auto;">Subscribe on Facebook &rarr;</a>
+      <p style="margin:10px 0 0;font-family:'Raleway',sans-serif;font-size:14px;color:#c8c0a8;">Hosted on Facebook. Tap above to join in seconds.</p>
     </div>
   </div>
 </div>
-<div class="page-body" style="margin-top:56px;margin-bottom:24px;">
-  <div class="site-card" style="background:#363f58;border:1px solid #3d4a60;border-radius:12px;padding:28px 32px;max-width:760px;">
-    <h3 style="font-family:'Playfair Display',serif;font-size:19px;font-weight:400;color:#dab870;margin:0 0 10px;">How This Works</h3>
-    <p style="font-family:'Crimson Text',serif;font-size:16.5px;color:#c8c4b4;line-height:1.7;margin:0;">This page is refreshed weekly, alongside British TV Hub's regular Sunday accuracy check, so premiere dates and new episodes always reflect what's actually airing.</p>
-  </div>
-</div>
 
-<!-- Sunday Picks signup (Mailchimp) -->
-<div id="nl-anchor" style="background:#1a2135;border-top:1px solid #3d4a60;padding:52px 20px;">
+<div style="background:#1a2135;border-bottom:1px solid #3d4a60;padding:56px 40px;">
+  <div style="max-width:860px;margin:0 auto;">
+    <div style="text-align:center;font-family:'Playfair Display',serif;font-size:28px;font-weight:400;color:#f0e8d4;margin:0 0 12px;">Stay Connected</div>
+
+    <!-- Sunday Picks signup (Mailchimp) -->
+    <div id="nl-anchor" style="padding-bottom:32px;">
   <style>.nl-card{max-width:860px;margin:0 auto;box-sizing:border-box;background:linear-gradient(135deg,#273249 0%,#1f2940 100%);border:1px solid #c9a96e;border-radius:12px;padding:30px 32px;display:flex;flex-wrap:wrap;gap:22px 32px;align-items:center;justify-content:space-between;text-align:left;}@media(max-width:600px){.nl-card{padding:24px 20px;}.nl-card h2{font-size:22px!important;}}</style>
 <div class="nl-card">
     <div style="flex:1 1 300px;min-width:0;">
@@ -509,6 +641,11 @@ document.addEventListener('click', function(e){
   </div>
 </div>
 
+
+
+  </div>
+</div>
+
 </div><!-- hub main landmark -->
 <footer style="background:#0d1830;border-top:1px solid #3d4a60;">
   <div style="text-align:center;padding:20px 20px 18px;font-family:'Raleway',sans-serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;font-weight:700;border-bottom:1px solid rgba(201,169,110,0.25);">
@@ -516,7 +653,7 @@ document.addEventListener('click', function(e){
     <span style="display:block;margin:10px auto 0;width:7px;height:7px;background:#c9a96e;transform:rotate(45deg);"></span>
   </div>
 
-  <style>.breadcrumb{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:'Raleway',sans-serif;font-size:14px !important;letter-spacing:0.6px;}.breadcrumb-item{display:flex;align-items:center;gap:8px;}.breadcrumb-item a{color:#e3c890 !important;font-weight:600 !important;text-decoration:none;}.breadcrumb-item a:hover{color:#f3ede2 !important;text-decoration:underline;}.breadcrumb-item.active{color:#f3ede2 !important;font-weight:600;}.breadcrumb-separator{color:rgba(201,168,76,0.7) !important;}.breadcrumb > a{color:#e3c890 !important;font-weight:600 !important;text-decoration:none;}.breadcrumb > a:hover{color:#f3ede2 !important;text-decoration:underline;}.breadcrumb > span:not([class]){color:rgba(201,168,76,0.7) !important;}@media (max-width:768px){.breadcrumb{font-size:13px !important;}}@media (max-width:760px){.site-footer-grid{grid-template-columns:1fr 1fr !important;padding:30px 20px !important;}}@media (max-width:460px){.site-footer-grid{grid-template-columns:1fr !important;}}@media (max-width:700px){img[style*="width:100%;height:130px"]{height:auto !important;aspect-ratio:16/10;}}</style>
+  <style>@media (max-width:760px){.site-footer-grid{grid-template-columns:1fr 1fr !important;padding:30px 20px !important;}}@media (max-width:460px){.site-footer-grid{grid-template-columns:1fr !important;}}@media (max-width:700px){img[style*="width:100%;height:130px"]{height:auto !important;aspect-ratio:16/10;}}</style>
   <div class="site-footer-grid" style="display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:26px;max-width:1100px;margin:0 auto;padding:36px 32px;text-align:left;">
     <div>
       <style>.tm-wrap{position:relative;display:inline-flex;align-items:center;justify-content:center;width:72px;height:72px;margin:24px 0 12px;border-radius:50%;background:radial-gradient(circle at 50% 38%,#fbf6ec,#e9dfc9 75%);border:2px solid #c9a96e;box-shadow:0 0 0 4px rgba(201,169,110,0.15),0 6px 18px rgba(0,0,0,0.35);}.tm-wrap img{width:50px !important;height:auto !important;margin-top:4px;}.tm-steam{position:absolute;left:29px;top:-6px;width:14px;height:24px;pointer-events:none;}.tm-steam i{position:absolute;bottom:0;width:7px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 24'%3E%3Cpath d='M5 23c-3-4 3-7 0-11s3-7 0-11' fill='none' stroke='%23c9a96e' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;opacity:0;animation:tm-rise 3.6s ease-in-out infinite;}.tm-steam i:nth-child(2){left:7px;animation-delay:1.8s;}@keyframes tm-rise{0%{transform:translateY(4px) scaleX(1);opacity:0;}25%{opacity:1;}60%{transform:translateY(-6px) scaleX(-1);opacity:.5;}100%{transform:translateY(-14px) scaleX(1);opacity:0;}}@media (prefers-reduced-motion: reduce){.tm-steam{display:none;}}</style><span class="tm-wrap"><img loading="lazy" src="/footer-teacup-mark.png" alt="British TV Hub" width="34" height="31" style="display:block;"><span class="tm-steam" aria-hidden="true"><i></i><i></i></span></span>
@@ -573,13 +710,13 @@ document.addEventListener('click', function(e){
 </footer>
 
 <script>
-(function() {
-  var year = new Date().getFullYear();
-  document.querySelectorAll('.js-year').forEach(function(el) { el.textContent = year; });
-})();
+  document.querySelectorAll('.js-year').forEach(el => el.textContent = new Date().getFullYear());
 </script>
+
 <button id="backToTop" onclick="scrollToTop()" title="Back to top" style="display:none;position:fixed;bottom:30px;right:30px;width:48px;height:48px;background:#c9a96e;color:#1a2135;border:none;border-radius:50%;font-size:24px;cursor:pointer;z-index:99;transition:all 0.3s ease;box-shadow:0 4px 12px rgba(0,0,0,0.2);" onmouseover="this.style.background='#d4b47a';this.style.transform='scale(1.1)';this.style.boxShadow='0 6px 16px rgba(201,168,76,0.3)'" onmouseout="this.style.background='#c9a96e';this.style.transform='scale(1)';this.style.boxShadow='0 4px 12px rgba(0,0,0,0.2)'">↑</button>
+
 <script>
+// Show/hide back-to-top button
 window.addEventListener('scroll', function() {
   const backToTop = document.getElementById('backToTop');
   if (window.pageYOffset > 300) {
@@ -590,10 +727,109 @@ window.addEventListener('scroll', function() {
     backToTop.style.opacity = '0';
   }
 });
+
+// Smooth scroll to top
 function scrollToTop() {
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  window.scrollTo({
+    top: 0,
+    behavior: 'smooth'
+  });
 }
+</script>
+
+
+<script>
+// Scroll reveal animations using Intersection Observer
+document.addEventListener('DOMContentLoaded', function() {
+  // Create Intersection Observer
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
+
+  const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, observerOptions);
+
+  // Find all elements to reveal
+  const revealElements = document.querySelectorAll('.scroll-reveal');
+  
+  // If no explicit scroll-reveal elements, auto-add to show cards
+  if (revealElements.length === 0) {
+    const showCards = document.querySelectorAll('[style*="border:1px solid #3d4a60"]');
+    const textSections = document.querySelectorAll('section, article, .show-grid, .content-section');
+    
+    showCards.forEach(card => {
+      card.classList.add('scroll-reveal');
+      observer.observe(card);
+    });
+    
+    textSections.forEach(section => {
+      section.classList.add('scroll-reveal');
+      observer.observe(section);
+    });
+  } else {
+    revealElements.forEach(element => {
+      observer.observe(element);
+    });
+  }
+});
+</script>
+
+<script>
+// Sticky nav shrink on scroll
+(function(){
+  var nav = document.querySelector('nav.site-nav-std');
+  if (!nav) return;
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 80) nav.classList.add('nav-scrolled');
+    else nav.classList.remove('nav-scrolled');
+  }, { passive: true });
+})();
+
+// Divider draw-in + editorial card reveal + stat count-up
+(function(){
+  var divider = document.getElementById('heroDivider');
+  var card = document.getElementById('editorialCard');
+  var statNum = document.getElementById('statNum');
+  if (!divider && !card) return;
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var counted = false;
+
+  function countUp(el, target, duration){
+    if (reduceMotion){ el.textContent = target + '+'; return; }
+    var start = null;
+    function step(ts){
+      if (!start) start = ts;
+      var progress = Math.min((ts - start) / duration, 1);
+      el.textContent = Math.floor(progress * target) + '+';
+      if (progress < 1) requestAnimationFrame(step);
+      else el.textContent = target + '+';
+    }
+    requestAnimationFrame(step);
+  }
+
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if (!entry.isIntersecting) return;
+      if (entry.target === divider) divider.classList.add('hd-visible');
+      if (entry.target === card){
+        card.classList.remove('ec-hidden');
+        if (!counted && statNum){ counted = true; countUp(statNum, 26, 1400); }
+      }
+      io.unobserve(entry.target);
+    });
+  }, { threshold: 0.3 });
+
+  if (divider) io.observe(divider);
+  if (card) io.observe(card);
+})();
 </script>
 </body>
 </html>
-<!-- redeploy trigger 2026-08-31T22:39:43Z -->
+

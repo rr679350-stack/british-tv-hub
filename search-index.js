@@ -66,6 +66,7 @@ window.SITE_SEARCH_INDEX = [
   {"title": "The Best Episodes of Miss Marple, Ranked", "url": "/miss-marple-episode-ranker.html"},
   {"title": "Modern Crime Procedurals", "url": "/modern-crime-procedurals.html"},
   {"title": "Sunday Picks Newsletter Archive", "url": "/newsletter-archive.html"},
+  {"title": "25 British Shows for a Long Weekend", "url": "/cozy-british-tv-shows-thanksgiving.html"},
   {"title": "British Shows That Ended: What to Watch Next", "url": "/now-that-its-ended.html"},
   {"title": "British Mysteries: Page to Screen", "url": "/page-to-screen.html"},
   {"title": "Partner With Us", "url": "/partner.html"},
