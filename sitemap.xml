@@ -3,7 +3,7 @@
   <!-- Homepage (highest priority) -->
   <url>
     <loc>https://britishtvhub.com/</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -182,18 +182,6 @@
   <url>
     <loc>https://britishtvhub.com/faq.html</loc>
     <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://britishtvhub.com/halloween-mystery-builder.html</loc>
-    <lastmod>2026-09-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://britishtvhub.com/agatha-christie-spooky-mysteries.html</loc>
-    <lastmod>2026-09-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -443,18 +431,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://britishtvhub.com/dark-october-night-mysteries.html</loc>
-    <lastmod>2026-09-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://britishtvhub.com/ghost-story-for-halloween.html</loc>
-    <lastmod>2026-09-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://britishtvhub.com/winter-preview-2026-2027.html</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -462,7 +438,7 @@
   </url>
   <url>
     <loc>https://britishtvhub.com/best-of-2026.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

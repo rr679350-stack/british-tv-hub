@@ -1405,6 +1405,7 @@ html body .hub-video-new-tab { display: block; font-size: 14px; font-weight: 400
             <a href="/cozy.html">Cozy Mysteries</a>
             <a href="/british-period-dramas.html">Period Dramas</a>
             <a href="/masterpiece2026.html">PBS Masterpiece</a>
+            <a href="/best-of-2026.html">Best of 2026</a>
             <a href="/best-british-mystery-shows-2027.html">25 Mysteries for 2027</a>
             <a href="/decade-guide.html">Mysteries by Decade</a>
             <a href="/collections.html">All Collections</a>
@@ -1579,54 +1580,36 @@ document.addEventListener('click', function(e){
 
 <style>
 .oct-link:hover, .nov-link:hover{background:#c9a96e;color:#1a2135 !important;}
-#october-guide, #november-guide, #gift-guide-banner, #winter-preview-guide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;border-bottom:1px solid #3d4a60;background:#1a2135;}
-#october-guide .og-media, #november-guide .og-media, #gift-guide-banner .og-media, #winter-preview-guide .og-media{position:relative;min-height:340px;}
+#best-2026-guide, #gift-guide-banner, #winter-preview-guide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;border-bottom:1px solid #3d4a60;background:#1a2135;}
+#best-2026-guide .og-media, #gift-guide-banner .og-media, #winter-preview-guide .og-media{position:relative;min-height:340px;}
 #gift-guide-banner{grid-template-columns:minmax(0,1.1fr) minmax(0,0.9fr);}
 #gift-guide-banner .og-media{min-height:280px;}
-#october-guide .og-media img, #november-guide .og-media img, #gift-guide-banner .og-media img, #winter-preview-guide .og-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% center;display:block;}
+#best-2026-guide .og-media img, #gift-guide-banner .og-media img, #winter-preview-guide .og-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% center;display:block;}
 #gift-guide-banner .og-media img{object-position:50% 38%;}
-#october-guide .og-media::before, #november-guide .og-media::before, #gift-guide-banner .og-media::before, #winter-preview-guide .og-media::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to right,#1a2135 0%,rgba(26,33,53,0.35) 22%,rgba(26,33,53,0) 45%);}
+#best-2026-guide .og-media::before, #gift-guide-banner .og-media::before, #winter-preview-guide .og-media::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to right,#1a2135 0%,rgba(26,33,53,0.35) 22%,rgba(26,33,53,0) 45%);}
 #gift-guide-banner .og-body{padding:36px 40px;}
 @media (max-width:900px){
-  #october-guide, #november-guide, #gift-guide-banner, #winter-preview-guide{grid-template-columns:1fr;}
-  #october-guide .og-media, #november-guide .og-media, #gift-guide-banner .og-media, #winter-preview-guide .og-media{order:-1;min-height:260px;}
-  #october-guide .og-media img, #november-guide .og-media img, #gift-guide-banner .og-media img, #winter-preview-guide .og-media img{object-position:center 30%;}
-  #october-guide .og-media::before, #november-guide .og-media::before, #gift-guide-banner .og-media::before, #winter-preview-guide .og-media::before{background:linear-gradient(to bottom,rgba(26,33,53,0) 60%,#1a2135 100%);}
-  #october-guide .og-body, #november-guide .og-body, #gift-guide-banner .og-body, #winter-preview-guide .og-body{padding:28px 20px 32px !important;}
+  #best-2026-guide, #gift-guide-banner, #winter-preview-guide{grid-template-columns:1fr;}
+  #best-2026-guide .og-media, #gift-guide-banner .og-media, #winter-preview-guide .og-media{order:-1;min-height:260px;}
+  #best-2026-guide .og-media img, #gift-guide-banner .og-media img, #winter-preview-guide .og-media img{object-position:center 30%;}
+  #best-2026-guide .og-media::before, #gift-guide-banner .og-media::before, #winter-preview-guide .og-media::before{background:linear-gradient(to bottom,rgba(26,33,53,0) 60%,#1a2135 100%);}
+  #best-2026-guide .og-body, #gift-guide-banner .og-body, #winter-preview-guide .og-body{padding:28px 20px 32px !important;}
 }
 </style>
-<div id="october-guide">
+<div id="best-2026-guide">
   <div class="og-body" style="position:relative;z-index:2;padding:44px 40px 40px;align-self:center;">
-    <div style="font-family:'Raleway',sans-serif;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;margin-bottom:10px;">Featured Guide &middot; October</div>
-    <div class="hub-card"><h2 style="font-family:'Playfair Display',serif;font-size:30px;font-weight:400;color:#e8dfc8;margin:0 0 10px;line-height:1.2;">The British TV Hub October Guide: <em style="color:#d9bd86;">Dark Nights &amp; Ghost Stories</em></h2>
-    <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8c0a8;line-height:1.6;margin:0 0 18px;">Spooky season, British style. Shadowy mysteries, Agatha Christie&rsquo;s eeriest cases, a ghost story tradition and a Halloween mystery to build yourself, all in one place.</p></div>
+    <div style="font-family:'Raleway',sans-serif;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;margin-bottom:10px;">Year in Review</div>
+    <div class="hub-card"><h2 style="font-family:'Playfair Display',serif;font-size:30px;font-weight:400;color:#e8dfc8;margin:0 0 10px;line-height:1.2;">Best of 2026: The Year in British TV</h2>
+    <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8c0a8;line-height:1.6;margin:0 0 18px;">The new shows, returning favourites and farewells that made the year, with where to watch each one in the US.</p></div>
     <div style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px;">
-      <a href="/dark-october-night-mysteries.html" class="oct-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">13 Mysteries for a Dark October Night</a>
-      <a href="/agatha-christie-spooky-mysteries.html" class="oct-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">Agatha Christie&rsquo;s Spookiest Mysteries</a>
-      <a href="/ghost-story-for-halloween.html" class="oct-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">A Ghost Story for Halloween</a>
-      <a href="/halloween-mystery-builder.html" class="oct-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">Build Your Halloween Mystery</a>
-      <a href="/harpercollins-christie-collection.html" class="oct-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">The HarperCollins Christie Collection</a>
+      <a href="/best-of-2026.html#britbox" class="oct-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">BritBox</a>
+      <a href="/best-of-2026.html#acorn" class="oct-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">Acorn TV</a>
+      <a href="/best-of-2026.html#masterpiece" class="oct-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">PBS Masterpiece</a>
+      <a href="/best-of-2026.html#goodbye" class="oct-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">Farewells</a>
     </div>
-    <a href="/dark-october-night-mysteries.html" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:#c9a96e;padding:11px 22px;border-radius:2px;text-decoration:none;">Start with the Picks &rarr;</a>
+    <a href="/best-of-2026.html" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:#c9a96e;padding:11px 22px;border-radius:2px;text-decoration:none;">See the Best of 2026 &rarr;</a>
   </div>
-  <div class="og-media"><img src="/assets/perf/october-guide-hero-959-257ad06f77.webp" alt="A candlelit library with a fireplace and a moonlit manor house through the window" width="1672" height="941" srcset="/assets/perf/october-guide-hero-320-034d22e08a.webp 320w, /assets/perf/october-guide-hero-640-225b13a625.webp 640w, /assets/perf/october-guide-hero-959-257ad06f77.webp 959w" sizes="(max-width: 700px) calc(100vw - 48px), 600px" loading="lazy" decoding="async"></div>
-</div>
-
-<!-- NOVEMBER GIFT GUIDE BANNER (auto-swaps in for the October banner starting Nov 1, 2026) -->
-<div id="november-guide" style="display:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;border-bottom:1px solid #3d4a60;background:#1a2135;">
-  <div class="og-body" style="position:relative;z-index:2;padding:44px 40px 40px;align-self:center;">
-    <div style="font-family:'Raleway',sans-serif;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:#c9a96e;margin-bottom:10px;">Featured Guide &middot; November</div>
-    <div class="hub-card"><h2 style="font-family:'Playfair Display',serif;font-size:30px;font-weight:400;color:#e8dfc8;margin:0 0 10px;line-height:1.2;">What&rsquo;s New in November: <em style="color:#d9bd86;">Blue Lights, Death Valley &amp; Ludwig Season 2</em></h2>
-    <p style="font-family:'Crimson Text',serif;font-size:16px;color:#c8c0a8;line-height:1.6;margin:0 0 18px;">Blue Lights Season 4 is now streaming on BritBox, Death Valley Season 2 arrives November 17, and Ludwig Season 2 concludes its run the same day.</p></div>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px;">
-      <a href="/shows/blue-lights.html" class="nov-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">Blue Lights &mdash; Season 4</a>
-      <a href="/shows/death-valley.html" class="nov-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">Death Valley &mdash; Season 2</a>
-      <a href="/shows/ludwig.html" class="nov-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">Ludwig &mdash; Season 2 Finale</a>
-      <a href="/britbox.html" class="nov-link" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:#e8dfc8;border:1px solid rgba(201,168,76,0.45);border-radius:999px;padding:9px 14px;text-decoration:none;transition:background .2s ease,color .2s ease;">What's New on BritBox</a>
-    </div>
-    <a href="/britbox.html" style="display:inline-block;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:#c9a96e;padding:11px 22px;border-radius:2px;text-decoration:none;">See What&rsquo;s New &rarr;</a>
-  </div>
-  <div class="og-media"><img src="/fall-preview-blue-lights-s4-keyart.webp" alt="Blue Lights Season 4 key art — Siân Brooke, Katherine Devlin, Nathan Braniff and cast, a BritBox Original" width="1672" height="941" style="object-fit:contain;background:#1a2135;" loading="lazy" decoding="async"></div>
+  <div class="og-media"><img src="/best-of-2026-hero.webp" alt="" width="1672" height="941" decoding="async"></div>
 </div>
 
 <div id="gift-guide-banner">
@@ -1648,7 +1631,7 @@ document.addEventListener('click', function(e){
 @keyframes winter-snow-fall{0%{transform:translate(0,0);}100%{transform:translate(var(--drift,20px),420px);}}
 @media (prefers-reduced-motion:reduce){.winter-snow{display:none;}}
 </style>
-<div id="winter-preview-guide" style="display:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;border-bottom:1px solid #3d4a60;background:#1a2135;">
+<div id="winter-preview-guide" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch;border-bottom:1px solid #3d4a60;background:#1a2135;">
   <div class="winter-snow" aria-hidden="true">
       <span style="left:63.9%;width:3.1px;height:3.1px;animation-duration:9.5s;animation-delay:-10.9s;opacity:0.72;--drift:19px;"></span>
       <span style="left:89.2%;width:3.3px;height:3.3px;animation-duration:10.8s;animation-delay:-13.6s;opacity:0.63;--drift:-23px;"></span>
@@ -1702,7 +1685,6 @@ document.addEventListener('click', function(e){
   <div class="og-media"><img src="/winter-preview-hero.webp" alt="A snowy English village at sunset, with a church spire, a stone bridge and a lantern glowing on a holly-covered wall" width="1672" height="941" loading="lazy" decoding="async"></div>
 </div>
 
-<script>(function(){try{var n=Date.now(),octEl=document.getElementById('october-guide'),novEl=document.getElementById('november-guide'),wpEl=document.getElementById('winter-preview-guide');if(!octEl||!novEl)return;if(n>=Date.parse('2026-11-29T06:00:00Z')){octEl.style.display='none';novEl.style.display='none';if(wpEl)wpEl.style.display='grid';}else if(n>=Date.parse('2026-11-01T05:00:00Z')){octEl.style.display='none';novEl.style.display='grid';}else{novEl.style.display='none';}}catch(x){}})();</script>
 <script>(function(){try{var n=Date.now(),e=document.getElementById('gift-guide-popular-card');if(!e)return;if(n>=Date.parse('2026-11-15T06:00:00Z')){e.style.display='flex';}}catch(x){}})();</script>
 <script>document.addEventListener('DOMContentLoaded',function(){try{if(Date.now()<Date.parse('2026-11-01T05:00:00Z'))return;
 var img=document.getElementById('autumn-preview-card-img');
@@ -1786,7 +1768,7 @@ if(yoEl&&ynEl){yoEl.style.display='none';ynEl.style.display='block';}
     <a href="/best-of-2026.html" class="popular-card" style="display:flex;flex-direction:column;height:100%;background:#363f58;border:1px solid #3d4a60;border-radius:12px;overflow:hidden;text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;">
       <img src="/best-of-2026-card.webp" alt="Best of 2026: British TV Hub's Year in Review" loading="lazy" style="width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block;">
       <div style="display:flex;flex-direction:column;flex:1;padding:24px 24px 28px;">
-        <div style="font-family:'Playfair Display',serif;font-size:19px;color:#e8dfc8;margin:0 0 10px;">Best of 2026: Our Year in Review</div>
+        <div style="font-family:'Playfair Display',serif;font-size:19px;color:#e8dfc8;margin:0 0 10px;">Best of 2026: The Year in British TV</div>
         <p style="font-family:'Crimson Text',serif;font-size:14.5px;color:#c8c0a8;line-height:1.6;margin:0 0 18px;">Standout new shows, memorable finales, and what to watch if you missed it — a year-end look back at British TV in 2026.</p>
         <span style="display:inline-block;align-self:flex-start;margin-top:auto;font-family:'Raleway',sans-serif;font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:#1a2135;background:#c9a96e;padding:10px 18px;border-radius:2px;">See the Year in Review &rarr;</span>
       </div>

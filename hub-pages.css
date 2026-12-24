@@ -255,6 +255,12 @@ section.lib-wrap .sp-now p{margin:0 0 14px;}
 .pr-grid.pr-four{grid-template-columns:repeat(4,minmax(0,1fr));}@media (max-width:1100px){.pr-grid.pr-four{grid-template-columns:repeat(2,minmax(0,1fr));}}@media (max-width:560px){.pr-grid.pr-four{grid-template-columns:minmax(0,1fr);}}
 section.lib-wrap .lib-checked a{color:#e3c890;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:4px 0;}
 @media (max-width:760px){section.lib-wrap .sp-now p,section.lib-wrap .sp-now li,section.lib-wrap .pr-grid p{font-size:17px !important;}section.lib-wrap .pr-grid p.pr-price{font-size:16px !important;}section.lib-wrap .pr-grid h3{font-size:22px !important;}}
+.sp-now.sp-text{display:block;}
+.hp-inline{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 6px;position:relative;}
+.hp-inline label{flex-basis:100%;font:600 16px/1.4 'Raleway',sans-serif;color:#f0e8d4;}
+.hp-inline input[type=email]{flex:1 1 260px;max-width:380px;min-width:0;min-height:48px;box-sizing:border-box;padding:11px 14px;border:1px solid #9aa5c0;border-radius:6px;background:#1a2135;color:#f0e8d4;font:18px/1.4 'Crimson Text',serif;}
+.hp-inline input:focus-visible{outline:3px solid #e3c890;outline-offset:2px;}
+.hp-inline button.ww-btn{border:0;cursor:pointer;}
 @media (max-width:560px){.pr-grid{grid-template-columns:minmax(0,1fr);gap:14px;}.pr-grid .ww-btn{align-self:stretch;}}
 /* ===== Forms and gift finder ===== */
 .hp-form{background:#363f58;border-radius:12px;padding:30px 32px;margin-top:22px;max-width:860px;}
