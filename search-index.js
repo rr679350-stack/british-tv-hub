@@ -38,7 +38,6 @@ window.SITE_SEARCH_INDEX = [
   {"title": "Read: Books Behind the Shows | Cozy Finds", "url": "/essentials-read.html"},
   {"title": "Watch: British Mysteries on DVD | Cozy Finds", "url": "/essentials-watch.html"},
   {"title": "British TV Essentials", "url": "/essentials.html"},
-  {"title": "Autumn 2026 TV Preview", "url": "/fall-preview-2026.html"},
   {"title": "British Family Sagas: TV Shows & Books", "url": "/family-sagas.html"},
   {"title": "British TV FAQ: BritBox, Acorn TV & More", "url": "/faq.html"},
   {"title": "Where the Mystery Began, Part 2", "url": "/first-books-2.html"},
