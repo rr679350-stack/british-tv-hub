@@ -552,8 +552,8 @@ section.lib-wrap .wp-main h3,section.lib-wrap .wp-books h3{font-size:22px !impor
 <div class="page-hero lib-hero">
   <div class="page-hero-text">
     <h1 class="hero-title" id="hub-content-start" tabindex="-1">British TV Winter <span style="white-space:nowrap">2026–27</span> Preview: BritBox, Acorn TV &amp; PBS Masterpiece</h1>
-    <p class="hero-sub">Confirmed US premieres from Christmas to the end of February, in date order.</p>
-    <div class="ww-jump" role="navigation" aria-label="On this page"><a href="#christmas">Christmas</a><a href="#new-year">January and February</a><a href="#waiting">No US date yet</a><a href="#trailers">Trailers</a><a href="#books">Winter books</a><a href="#faq">Questions</a></div>
+    <p class="hero-sub">Confirmed US premieres through the end of February, in date order.</p>
+    <div class="ww-jump" role="navigation" aria-label="On this page"><a href="#christmas">Christmas specials</a><a href="#new-year">January and February</a><a href="#waiting">No US date yet</a><a href="#trailers">Trailers</a><a href="#books">Winter books</a><a href="#faq">Questions</a></div>
   </div>
   <div class="page-hero-img"><img src="/winter-preview-hero.webp" alt="A snowy English village at sunset, with a church spire, a stone bridge and a lantern glowing on a holly-covered wall" fetchpriority="high"></div>
 </div>
@@ -585,10 +585,10 @@ section.lib-wrap .wp-main h3,section.lib-wrap .wp-books h3{font-size:22px !impor
 </style>
 <section id="yule-log" aria-labelledby="yl-title">
   <div class="yl-card">
-    <div class="yl-stage" role="img" aria-label="A yule log burning in a stone fireplace, with stockings, a holly garland, candles, books and a cup of tea on the mantel">
+    <div class="yl-stage" role="img" aria-label="A log fire burning in a stone fireplace, with books, candles, a clock, snowdrops and a cup of tea on the mantel">
       <div class="yl-scene">
         <div class="yl-box"><canvas id="yl-fire" aria-hidden="true"></canvas></div>
-        <img class="yl-art" src="/yule-log-hearth.webp" width="1720" height="1000" alt="">
+        <img class="yl-art" src="/yule-log-winter-hearth.webp?v=2" width="1720" height="1000" alt="">
         <div class="yl-glow" id="yl-glow"></div>
       </div>
     </div>
@@ -601,15 +601,6 @@ section.lib-wrap .wp-main h3,section.lib-wrap .wp-books h3{font-size:22px !impor
     </div>
   </div>
 </section>
-<script>
-/* From January 6, 2027 (Eastern) the Christmas mantel becomes the plain winter one. Add ?mantel=winter to the address to see it early. */
-(function(){
-  if(Date.now()<Date.parse('2027-01-06T00:00:00-05:00')&&!/[?&]mantel=winter/.test(location.search))return;
-  var s=document.querySelector('#yule-log .yl-stage'),i=s.querySelector('.yl-art');
-  i.src='/yule-log-winter-hearth.webp?v=2';
-  s.setAttribute('aria-label','A log fire burning in a stone fireplace, with books, candles, a clock, snowdrops and a cup of tea on the mantel');
-})();
-</script>
 <script>
 (function(){
   var cv=document.getElementById('yl-fire'),glow=document.getElementById('yl-glow'),btn=document.getElementById('yl-toggle');
@@ -807,7 +798,7 @@ section.lib-wrap .wp-main h3,section.lib-wrap .wp-books h3{font-size:22px !impor
 <!-- CHRISTMAS -->
 <section class="lib-wrap" id="christmas" aria-labelledby="xmasHead">
   <h2 id="xmasHead">Christmas specials</h2>
-  <p class="lib-lede">All dates are US premieres. For the classics worth rewatching every year, see the <a href="/holiday-specials.html">Holiday Guide: Specials Collection</a>.</p>
+  <p class="lib-lede">All dates are US premieres.</p>
   <ul class="wp-list">
     <li class="wp-row" data-s="britbox" data-d="2026-12-25">
       <div class="wp-date"><strong>Dec 25</strong><span>BritBox</span></div>
@@ -889,7 +880,7 @@ section.lib-wrap .wp-main h3,section.lib-wrap .wp-books h3{font-size:22px !impor
 <!-- HOLIDAY SHOP SALE BLOCK START -->
 <section class="lib-wrap" id="holiday20" aria-labelledby="saleHead">
   <div class="ww-line">
-    <div><h2 id="saleHead">Holiday Shop Sale</h2><p><strong id="h20-status">20% Off Everything &middot; Thru Dec 31</strong></p><p>Mugs, journals, the 2027 wall calendar and new British TV and mystery apparel from CozyTVCompanion, British TV Hub&rsquo;s own shop on Etsy. The discount shows at checkout.</p></div>
+    <div><h2 id="saleHead">Year-End Shop Sale</h2><p><strong id="h20-status">20% Off Everything &middot; Thru Dec 31</strong></p><p>Mugs, journals, the 2027 wall calendar and new British TV and mystery apparel from CozyTVCompanion, British TV Hub&rsquo;s own shop on Etsy. The discount shows at checkout.</p></div>
     <a class="ww-btn" href="https://cozytvcompanion.etsy.com" target="_blank" rel="noopener">Shop the Sale</a>
   </div>
 </section>
@@ -1006,7 +997,6 @@ section.lib-wrap .wp-main h3,section.lib-wrap .wp-books h3{font-size:22px !impor
 <section class="lib-wrap" aria-labelledby="exHead" style="padding-bottom:56px;">
   <h2 id="exHead">Explore more</h2>
   <div class="lib-moods">
-    <a href="/holiday-specials.html"><img loading="lazy" src="/seasonal-christmas-card.webp" alt="" style="object-position:50% 50%"><span>Classic Christmas specials<small>Worth rewatching every December</small></span></a>
     <a href="/best-of-2026.html"><img loading="lazy" src="/fall-preview-ludwig-s2-hero.webp" alt="" style="object-position:50% 50%"><span>Best of 2026<small>The year in British TV</small></span></a>
     <a href="/britbox.html"><img loading="lazy" src="/blue-lights-s4-hero.webp" alt="" style="object-position:50% 50%"><span>What&rsquo;s new on BritBox<small>This month&rsquo;s arrivals</small></span></a>
     <a href="/start-here.html"><img loading="lazy" src="/winter-preview-hero.webp" alt="" style="object-position:50% 50%"><span>New to British TV Hub?<small>Start here</small></span></a>
