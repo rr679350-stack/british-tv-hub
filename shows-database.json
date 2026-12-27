@@ -436,9 +436,9 @@
     "genre": "Period Drama",
     "us": [
       {
-        "name": "PBS",
-        "tag": "stream",
-        "url": "https://www.pbs.org/show/call-the-midwife/"
+        "name": "Prime Video (to buy)",
+        "tag": "buy",
+        "url": "https://www.amazon.com/s?k=Call+the+Midwife&i=instant-video&tag=britishtvhub-20"
       }
     ],
     "uk": [
@@ -461,7 +461,7 @@
         "url": "https://iview.abc.net.au"
       }
     ],
-    "verified": "2026-10-18",
+    "verified": "2026-12-27",
     "sources": [
       "https://en.wikipedia.org/wiki/Call_the_Midwife"
     ]
