@@ -556,11 +556,10 @@ document.addEventListener('click', function(e){
 
 <section class="lib-wrap" id="gift-finder" aria-labelledby="h12">
   <h2 id="h12">Find a gift</h2>
-  <p class="lib-lede" style="margin-bottom:0;">Answer three quick questions and get four ideas.</p>  <div class="gf-box">
+  <p class="lib-lede" style="margin-bottom:0;">Answer two quick questions and get four ideas.</p>  <div class="gf-box">
     <h3 class="gf-q" id="gfq1">Who are you shopping for?</h3><div class="gf-opts" role="group" aria-labelledby="gfq1" data-q="who"><button type="button" class="gf-opt" data-v="reader" aria-pressed="false">A mystery reader</button><button type="button" class="gf-opt" data-v="binger" aria-pressed="false">A box-set binger</button><button type="button" class="gf-opt" data-v="cozy" aria-pressed="false">Someone who loves a cozy night in</button><button type="button" class="gf-opt" data-v="show" aria-pressed="false">A fan of one show</button></div>
     <div class="gf-showrow"><h3 class="gf-q" id="gfq1b">Which show?</h3><div class="gf-opts" role="group" aria-labelledby="gfq1b" data-q="show"><button type="button" class="gf-opt" data-v="vera" aria-pressed="false">Vera</button><button type="button" class="gf-opt" data-v="shetland" aria-pressed="false">Shetland</button><button type="button" class="gf-opt" data-v="midsomer" aria-pressed="false">Midsomer Murders</button><button type="button" class="gf-opt" data-v="morse" aria-pressed="false">Inspector Morse</button><button type="button" class="gf-opt" data-v="dip" aria-pressed="false">Death in Paradise</button><button type="button" class="gf-opt" data-v="lod" aria-pressed="false">Line of Duty</button><button type="button" class="gf-opt" data-v="grantchester" aria-pressed="false">Grantchester</button><button type="button" class="gf-opt" data-v="fatherbrown" aria-pressed="false">Father Brown</button><button type="button" class="gf-opt" data-v="christie" aria-pressed="false">Agatha Christie</button></div></div>
     <h3 class="gf-q" id="gfq2">What kind of gift?</h3><div class="gf-opts" role="group" aria-labelledby="gfq2" data-q="size"><button type="button" class="gf-opt" data-v="little" aria-pressed="false">A small, thoughtful gift</button><button type="button" class="gf-opt" data-v="special" aria-pressed="false">Something bigger to unwrap</button></div>
-    <h3 class="gf-q" id="gfq3">When are you giving it?</h3><div class="gf-opts" role="group" aria-labelledby="gfq3" data-q="season"><button type="button" class="gf-opt" data-v="autumn" aria-pressed="false">Any time of year</button><button type="button" class="gf-opt" data-v="holiday" aria-pressed="false">For the holidays</button></div>
     <div class="gf-results" aria-live="polite"><h3 class="gf-q">Four gift ideas</h3><div class="gf-grid"></div><button type="button" class="gf-reset">Start over</button></div>
   </div>
 </section>
@@ -571,7 +570,6 @@ document.addEventListener('click', function(e){
     <a href="/gifts-under-25.html"><img loading="lazy" src="/shop-notepad.webp" alt=""><span>Gifts Under $25</span></a>
     <a href="/mystery-books-gifts.html"><img loading="lazy" src="/snug-nav-read.webp" alt=""><span>Mystery Books</span></a>
     <a href="/mystery-drama-dvds-gifts.html"><img loading="lazy" src="/snug-nav-watch.webp" alt=""><span>Mystery &amp; Drama DVDs</span></a>
-    <a href="/holiday-gift-guide.html"><img loading="lazy" src="/shop-hero-giftbox.webp" alt=""><span>Holiday Gifts</span></a>
     <a href="/autumn-gift-guide.html"><img loading="lazy" src="/autumn-gift-tea.webp" alt=""><span>Autumn Gifts</span></a>
     <a href="/essentials-collections.html"><img loading="lazy" src="/snug-nav-collections.webp" alt=""><span>Shop by Theme</span></a>
   </div>
@@ -589,8 +587,8 @@ document.addEventListener('click', function(e){
 </section>
 <script>
   (function(){
-    var A='/autumn-gift-guide.html', H='/holiday-gift-guide.html';
-    // [name, price, why, url, guide, who[], size, show[], holidayOnly]
+    var A='/autumn-gift-guide.html', H='';
+    // [name, price, why, url, guide, who[], size, show[]]
     var G=[
       ['The Thursday Murder Club','', 'Richard Osman’s retirees solve cold cases over tea and biscuits.','https://www.amazon.com/dp/1984880969?tag=britishtvhub-gift-20',A,['reader'],'little',[]],
       ['Agatha Raisin and the Quiche of Death','', 'M.C. Beaton’s first Agatha Raisin: villagey, funny, and a little prickly.','https://amzn.to/4x9KvsH',A,['reader'],'little',[]],
@@ -626,23 +624,19 @@ document.addEventListener('click', function(e){
       ['British TV Lover Pillow','$42.99','A navy throw pillow with the British TV Hub crest in gold, for the armchair where all the watching happens.','https://cozytvcompanion.etsy.com/listing/4619475864',H,['cozy'],'special',[]],
       ['2027 British TV Inspired Wall Calendar','$37.99','Twelve months of evocative British objects, each page its own small original.','https://cozytvcompanion.etsy.com/listing/4565799747',H,['cozy','binger','reader'],'special',[]],
       ['Downton Abbey Afternoon Tea Cookbook','', 'Scones, savouries, and sweets from the official cookery series.','https://amzn.to/4pzTP6o',H,['cozy'],'little',[]],
-      ['The British Baking Book','', 'A celebration of the history of British baking.','https://amzn.to/4vx4a45',H,['cozy'],'little',[]],
-      ['Happy Holidays to a Fellow British TV Fan (card)','$8.99','A vintage telly, Big Ben and a wink of gold.','https://cozytvcompanion.etsy.com/listing/4563401755',H,['cozy','reader','binger','show'],'little',[],1]
+      ['The British Baking Book','', 'A celebration of the history of British baking.','https://amzn.to/4vx4a45',H,['cozy'],'little',[]]
     ];
     var root=document.getElementById('gift-finder'); if(!root) return;
-    var pick={who:null,show:null,size:null,season:null};
+    var pick={who:null,show:null,size:null};
     var res=root.querySelector('.gf-results'), grid=root.querySelector('.gf-grid'), showrow=root.querySelector('.gf-showrow');
-    function ready(){return pick.who&&pick.size&&pick.season&&(pick.who!=='show'||pick.show);}
+    function ready(){return pick.who&&pick.size&&(pick.who!=='show'||pick.show);}
     function render(){
       if(!ready()){res.classList.remove('show');return;}
-      var pool=G.filter(function(g){return !(g[8]&&pick.season!=='holiday');});
-      var sc=pool.map(function(g,i){
+      var sc=G.map(function(g,i){
         var s=0;
         if(pick.who==='show'){ if(g[7].indexOf(pick.show)>-1) s+=6; else if(g[5].indexOf('reader')>-1||g[5].indexOf('binger')>-1) s+=1; }
         else if(g[5].indexOf(pick.who)>-1) s+=4;
         if(g[6]===pick.size) s+=2;
-        if(pick.season==='holiday'&&g[4]===H) s+=1;
-        if(pick.season==='autumn'&&g[4]===A) s+=1;
         return {g:g,s:s,i:i};
       }).sort(function(a,b){return b.s-a.s||a.i-b.i;}).slice(0,4);
       grid.innerHTML='';
@@ -668,7 +662,7 @@ document.addEventListener('click', function(e){
       });
     });
     root.querySelector('.gf-reset').addEventListener('click',function(){
-      pick={who:null,show:null,size:null,season:null};
+      pick={who:null,show:null,size:null};
       root.querySelectorAll('.gf-opt').forEach(function(x){x.setAttribute('aria-pressed','false');});
       showrow.classList.remove('on'); res.classList.remove('show');
     });

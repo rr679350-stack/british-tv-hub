@@ -37,6 +37,16 @@
       "permanent": false
     },
     {
+      "source": "/holiday-specials.html",
+      "destination": "/seasonal-collections.html",
+      "permanent": false
+    },
+    {
+      "source": "/holiday-gift-guide.html",
+      "destination": "/gift-guide-hub.html",
+      "permanent": false
+    },
+    {
       "source": "/holiday-guide-watch.html",
       "destination": "/winter-preview-2026-2027.html",
       "permanent": true
