@@ -125,6 +125,8 @@ PBS:
 - Membership wording accurate, not overstated
 
 Netflix: never listed as a platform anywhere (standing rule)
+- One approved exception (Dec 27, 2026): Call the Midwife, which streams only
+  on Netflix in the US. Do not add Netflix for any other show without asking.
 
 Prime Video: current availability accurate (channel vs. included)
 
