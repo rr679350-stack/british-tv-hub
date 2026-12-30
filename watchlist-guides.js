@@ -42,6 +42,7 @@ window.BTVH_GUIDES = {
   "Shetland": "shetland",
   "Signora Volpe": "signora-volpe",
   "Silent Witness": "silent-witness",
+  "Miss Scarlet": "miss-scarlet-and-the-duke",
   "The Assassin": "the-assassin",
   "The Chelsea Detective": "the-chelsea-detective",
   "The Durrells in Corfu": "the-durrells-in-corfu",

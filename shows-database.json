@@ -200,6 +200,11 @@
     "genre": "Crime Drama",
     "us": [
       {
+        "name": "BritBox",
+        "tag": "stream",
+        "url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
+      },
+      {
         "name": "Peacock",
         "tag": "stream",
         "url": "https://www.peacocktv.com"
@@ -219,7 +224,7 @@
         "url": "https://10play.com.au"
       }
     ],
-    "verified": "2026-10-11",
+    "verified": "2026-12-30",
     "sources": [
       "https://www.justwatch.com/us/tv-show/broadchurch",
       "https://www.whats-on-netflix.com/news/broadchurch-returning-to-netflix/",
@@ -1325,6 +1330,11 @@
     "genre": "Period Drama",
     "us": [
       {
+        "name": "BritBox",
+        "tag": "stream",
+        "url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
+      },
+      {
         "name": "MGM+",
         "tag": "stream",
         "url": "https://www.mgmplus.com"
@@ -1338,8 +1348,10 @@
       }
     ],
     "au": [],
-    "verified": "2026-10-11",
-    "sources": []
+    "verified": "2026-12-30",
+    "sources": [
+      "https://www.justwatch.com/us/provider/britbox/tv-shows"
+    ]
   },
   {
     "title": "World on Fire",
@@ -1791,16 +1803,6 @@
     "genre": "Classic Legal Drama",
     "us": [
       {
-        "name": "Acorn TV",
-        "tag": "stream",
-        "url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
-      },
-      {
-        "name": "Acorn TV via Amazon",
-        "tag": "stream",
-        "url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
-      },
-      {
         "name": "BritBox",
         "tag": "stream",
         "url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
@@ -1819,7 +1821,7 @@
       }
     ],
     "au": [],
-    "verified": "2026-10-02",
+    "verified": "2026-12-30",
     "sources": [
       "https://www.justwatch.com/us/tv-show/rumpole-of-the-bailey"
     ]
@@ -2619,14 +2621,24 @@
     "genre": "Drama Comedy",
     "us": [
       {
-        "name": "Acorn TV",
+        "name": "Prime Video",
         "tag": "stream",
-        "url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
+        "url": "https://www.amazon.com/primevideo?tag=britishtvhub-20"
       },
       {
-        "name": "Acorn TV via Amazon",
-        "tag": "stream",
-        "url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
+        "name": "The Roku Channel",
+        "tag": "free",
+        "url": "https://therokuchannel.roku.com"
+      },
+      {
+        "name": "Pluto TV",
+        "tag": "free",
+        "url": "https://pluto.tv"
+      },
+      {
+        "name": "Tubi",
+        "tag": "free",
+        "url": "https://tubitv.com"
       }
     ],
     "uk": [
@@ -2637,8 +2649,10 @@
       }
     ],
     "au": [],
-    "verified": "2026-07-26",
-    "sources": []
+    "verified": "2026-12-30",
+    "sources": [
+      "JustWatch US title listing, checked 2026-12-30"
+    ]
   },
   {
     "title": "Hustle",
@@ -2896,7 +2910,8 @@
     "sources": []
   },
   {
-    "title": "Miss Scarlet and the Duke",
+    "title": "Miss Scarlet",
+    "aka": "Miss Scarlet and the Duke",
     "years": "2020–present",
     "genre": "Period Mystery",
     "us": [
@@ -2921,7 +2936,8 @@
     "au": [],
     "verified": "2026-12-30",
     "sources": [
-      "https://www.wttw.com/playlist/2026/03/04/seventh-season-miss-scarlet-will-be-its-final", "https://www.pbs.org/wgbh/masterpiece/specialfeatures/how-to-watch-miss-scarlet-and-the-duke"
+      "https://www.wttw.com/playlist/2026/03/04/seventh-season-miss-scarlet-will-be-its-final",
+      "https://www.pbs.org/wgbh/masterpiece/specialfeatures/how-to-watch-miss-scarlet-and-the-duke"
     ]
   },
   {
@@ -2998,14 +3014,9 @@
         "url": "https://www.pbs.org/passport/"
       },
       {
-        "name": "BritBox",
+        "name": "Prime Video",
         "tag": "stream",
-        "url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
-      },
-      {
-        "name": "BritBox via Amazon",
-        "tag": "stream",
-        "url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
+        "url": "https://www.amazon.com/primevideo?tag=britishtvhub-20"
       }
     ],
     "uk": [
@@ -3016,9 +3027,10 @@
       }
     ],
     "au": [],
-    "verified": "2026-10-18",
+    "verified": "2026-12-30",
     "sources": [
-      "https://www.soapcentral.com/shows/unforgotten-season-6-finally-us-release-date-everything-know-british-detective-series"
+      "https://www.soapcentral.com/shows/unforgotten-season-6-finally-us-release-date-everything-know-british-detective-series",
+      "https://www.justwatch.com/us/tv-show/unforgotten"
     ]
   },
   {
@@ -4472,9 +4484,14 @@
     "genre": "Crime Thriller",
     "us": [
       {
-        "name": "Acorn TV",
+        "name": "AMC+",
         "tag": "stream",
-        "url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
+        "url": "https://www.amcplus.com"
+      },
+      {
+        "name": "The Roku Channel",
+        "tag": "free",
+        "url": "https://therokuchannel.roku.com"
       }
     ],
     "uk": [
@@ -4491,9 +4508,10 @@
         "url": "https://www.stan.com.au"
       }
     ],
-    "verified": "2026-10-18",
+    "verified": "2026-12-30",
     "sources": [
-      "https://www.tellyvisions.org/the-assassin-season-2-first-look-images-cast-plot/"
+      "https://www.tellyvisions.org/the-assassin-season-2-first-look-images-cast-plot/",
+      "JustWatch US title listing, checked 2026-12-30"
     ]
   },
   {
@@ -5000,6 +5018,11 @@
     "genre": "Cozy Mystery",
     "us": [
       {
+        "name": "BritBox",
+        "tag": "stream",
+        "url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
+      },
+      {
         "name": "PBS Masterpiece",
         "tag": "stream",
         "url": "https://www.pbs.org/wgbh/masterpiece/"
@@ -5007,9 +5030,10 @@
     ],
     "uk": [],
     "au": [],
-    "verified": "2026-08-01",
+    "verified": "2026-12-30",
     "sources": [
-      "https://www.pbs.org/show/lovejoy/"
+      "https://www.pbs.org/show/lovejoy/",
+      "https://www.justwatch.com/us/provider/britbox/tv-shows"
     ]
   },
   {
@@ -6057,7 +6081,13 @@
     "title": "Douglas Is Cancelled",
     "years": "2024",
     "genre": "Comedy Drama",
-    "us": [],
+    "us": [
+      {
+        "name": "BritBox",
+        "tag": "stream",
+        "url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
+      }
+    ],
     "uk": [
       {
         "name": "ITVX",
@@ -6066,9 +6096,10 @@
       }
     ],
     "au": [],
-    "verified": "2026-08-01",
+    "verified": "2026-12-30",
     "sources": [
-      "https://www.itv.com/watch/douglas-is-cancelled/10a4088"
+      "https://www.itv.com/watch/douglas-is-cancelled/10a4088",
+      "https://www.justwatch.com/us/provider/britbox/tv-shows"
     ]
   },
   {
@@ -8444,6 +8475,11 @@
         "name": "AMC+",
         "tag": "stream",
         "url": "https://www.amcplus.com"
+      },
+      {
+        "name": "Acorn TV",
+        "tag": "stream",
+        "url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
       }
     ],
     "uk": [
@@ -8454,10 +8490,11 @@
       }
     ],
     "au": [],
-    "verified": "2026-08-04",
+    "verified": "2026-12-30",
     "sources": [
       "https://www.metacritic.com/tv/the-red-king/",
-      "https://tellyvisions.org/article/red-king-season-1-how-watch-stream-us"
+      "https://tellyvisions.org/article/red-king-season-1-how-watch-stream-us",
+      "https://acorn.tv/"
     ]
   },
   {

@@ -778,7 +778,7 @@ document.addEventListener('click', function(e){
   function openSug(q){
     q = norm(q.trim());
     if(!q){ closeSug(); return; }
-    matches = DB.filter(function(s){ return norm(s.title).indexOf(q) > -1 && selected.indexOf(s.title) === -1; })
+    matches = DB.filter(function(s){ return (norm(s.title).indexOf(q) > -1 || (s.aka && norm(s.aka).indexOf(q) > -1)) && selected.indexOf(s.title) === -1; })
       .sort(function(a,b){ return (norm(a.title).indexOf(q) !== 0) - (norm(b.title).indexOf(q) !== 0) || a.title.localeCompare(b.title); })
       .slice(0,8);
     if(!matches.length){ sug.innerHTML = '<li role="option" aria-disabled="true">No match in the database yet<span></span></li>'; }
@@ -797,7 +797,7 @@ document.addEventListener('click', function(e){
 
   function init(data){
     DB = data.filter(function(s){ return s && s.title; });
-    DB.forEach(function(s){ BY_TITLE[s.title] = s; });
+    var RENAMED = {}; DB.forEach(function(s){ BY_TITLE[s.title] = s; if(s.aka) RENAMED[s.aka] = s.title; });
     var latest = DB.reduce(function(m,s){ return s.verified && s.verified > m ? s.verified : m; }, '');
     if(latest){
       var d = new Date(latest + 'T12:00:00');
@@ -808,7 +808,7 @@ document.addEventListener('click', function(e){
     }).join(''); }
     $('sf-new').innerHTML = chips(NEW);
     $('sf-quick').innerHTML = chips(QUICK);
-    selected = load().filter(function(t){ return BY_TITLE[t]; });
+    selected = load().map(function(t){ return RENAMED[t] || t; }).filter(function(t){ return BY_TITLE[t]; });
     render();
   }
 

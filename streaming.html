@@ -823,7 +823,7 @@ section.lib-wrap .ww-card p:not(.ww-r),section.lib-wrap .ww-line p,section.lib-w
   var ready=fetch('/shows-database.json').then(function(r){return r.json();}).then(function(d){SHOWS=d;}).catch(function(e){console.error('Could not load show database:',e);});
   function norm(s){return s.toLowerCase().replace(/[\u2018\u2019']/g,'').replace(/&/g,'and').trim();}
   function el(t,txt){var n=document.createElement(t);if(txt)n.textContent=txt;return n;}
-  function matches(){var q=norm(input.value);if(!q)return[];return SHOWS.filter(function(s){return norm(s.title).indexOf(q)>-1;}).sort(function(a,b){return (norm(b.title).indexOf(q)===0)-(norm(a.title).indexOf(q)===0);}).slice(0,7);}
+  function matches(){var q=norm(input.value);if(!q)return[];return SHOWS.filter(function(s){return norm(s.title).indexOf(q)>-1||(s.aka&&norm(s.aka).indexOf(q)>-1);}).sort(function(a,b){return (norm(b.title).indexOf(q)===0)-(norm(a.title).indexOf(q)===0);}).slice(0,7);}
   function close(){list.classList.remove('show');input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');hi=-1;}
   function pick(s){
     close();out.textContent='';var box=el('div');box.className='ww-found';
