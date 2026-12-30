@@ -2909,16 +2909,6 @@
         "name": "PBS Passport",
         "tag": "stream",
         "url": "https://www.pbs.org/passport/"
-      },
-      {
-        "name": "Acorn TV",
-        "tag": "stream",
-        "url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
-      },
-      {
-        "name": "Acorn TV via Amazon",
-        "tag": "stream",
-        "url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
       }
     ],
     "uk": [
@@ -2929,9 +2919,9 @@
       }
     ],
     "au": [],
-    "verified": "2026-10-18",
+    "verified": "2026-12-30",
     "sources": [
-      "https://www.wttw.com/playlist/2026/03/04/seventh-season-miss-scarlet-will-be-its-final"
+      "https://www.wttw.com/playlist/2026/03/04/seventh-season-miss-scarlet-will-be-its-final", "https://www.pbs.org/wgbh/masterpiece/specialfeatures/how-to-watch-miss-scarlet-and-the-duke"
     ]
   },
   {
