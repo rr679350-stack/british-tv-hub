@@ -1,55 +1,145 @@
 {
-  "month": "December 2026",
-  "updated": "2026-12-23",
+  "month": "January 2027",
+  "updated": "2026-12-29",
   "highlight": {
-    "title": "Art Detectives — Christmas Special",
-    "badge": "Acorn TV Original · Two-Part Special · December 7 & 14",
-    "description": "Stephen Moyer's DI Mick Palmer and Nina Singh's DC Shazia Malik are back for a two-part Christmas special, \"The Greater Good,\" ahead of a full second season landing in 2027. Season 1 was Acorn TV's most-watched new series premiere ever.",
+    "title": "Midsomer Murders — Season 26",
+    "badge": "Season 26, Mondays from January 4 to January 25",
+    "description": "Neil Dudgeon and Nick Hendrix are back as Barnaby and Winter for four new cases, taking in a wellness retreat, a biker club and a family of influencers.",
     "tags": [
-      "Crime drama",
-      "Acorn TV Original"
+      "Cozy mystery",
+      "British mystery"
     ],
     "affiliate_url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
   },
   "new_arrivals": [
     {
-      "title": "Art Detectives",
-      "season": "Christmas Special",
-      "available": "December 7 & 14",
-      "badge": "Acorn TV Original · Two-Part Special",
-      "description": "Stephen Moyer's DI Mick Palmer returns for a two-part Christmas special, \"The Greater Good,\" ahead of a full six-episode second season in 2027.",
-      "tags": [
-        "Crime drama",
-        "Acorn TV Original"
-      ],
-      "editors_pick": true,
-      "affiliate_url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
-    },
-    {
-      "title": "The Madame Blanc Mysteries",
-      "season": "Christmas Special",
-      "available": "December 21",
-      "badge": "Acorn TV Original · Season 5 Finale",
-      "description": "Sally Lindsay's antiques expert Jean White closes out Season 5 with a festive finale, as someone sets about unravelling her Christmas Eve wedding to Dom.",
+      "title": "Midsomer Murders",
+      "season": "Season 26",
+      "available": "Mondays from January 4 to January 25",
+      "badge": "Season 26, Mondays from January 4 to January 25",
+      "description": "Neil Dudgeon and Nick Hendrix are back as Barnaby and Winter for four new cases, taking in a wellness retreat, a biker club and a family of influencers.",
       "tags": [
         "Cozy mystery",
-        "Acorn TV Original"
+        "British mystery"
       ],
-      "editors_pick": false,
-      "affiliate_url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
+      "editors_pick": true,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20",
+      "guide_url": "/midsomer-murders-season-26.html"
     },
     {
       "title": "A Remarkable Place to Die",
-      "season": "Season 2",
-      "available": "Available since November 30",
-      "badge": "Acorn TV Original · Season 2",
-      "description": "Chelsie Preston Crayford returns as Detective Anaïs Mallory, back in New Zealand to lead homicide cases while an unsolved mystery from her own past resurfaces. Rebecca Gibney joins as Mallory's estranged mother.",
+      "season": "Season 2 finale",
+      "available": "January 4",
+      "badge": "Season 2 finale, January 4",
+      "description": "Chelsie Preston Crayford’s Detective Anaïs Mallory reaches the end of her second run of New Zealand homicide cases. The rest of the season is already streaming.",
       "tags": [
         "Crime drama",
         "New Zealand"
       ],
       "editors_pick": false,
       "affiliate_url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
+    },
+    {
+      "title": "Dirty Business",
+      "season": "Three-part drama",
+      "available": "all episodes January 11",
+      "badge": "Three-part drama, all episodes January 11",
+      "description": "David Thewlis and Jason Watkins lead this drama based on a true story, in which a retired detective and an Oxford professor start asking why the fish have vanished from their river.",
+      "tags": [
+        "Factual drama"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
+    },
+    {
+      "title": "The Syndicate: All or Nothing",
+      "season": "Six episodes",
+      "available": "all on January 11",
+      "badge": "Six episodes, all on January 11",
+      "description": "The staff of a struggling country estate win the lottery in this Kay Mellor drama, and life above and below stairs is never quite the same. Anthony Andrews and Polly Walker star.",
+      "tags": [
+        "Drama"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
+    },
+    {
+      "title": "Irish Blood",
+      "season": "Season 2",
+      "available": "weekly from January 18 to February 22",
+      "badge": "Season 2, weekly from January 18 to February 22",
+      "description": "Alicia Silverstone returns as Fiona, whose search for the truth about her late father turns up a criminal conspiracy and some surprises about herself.",
+      "tags": [
+        "Crime drama",
+        "Acorn TV Original"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
+    },
+    {
+      "title": "What to Do When Someone Dies",
+      "season": "Three episodes",
+      "available": "all on January 18",
+      "badge": "Three episodes, all on January 18",
+      "description": "Anna Friel plays a widow who learns that her husband died in a car beside a woman she has never heard of. She sets out to discover who the stranger was.",
+      "tags": [
+        "Thriller"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
+    },
+    {
+      "title": "Detective Buonvino",
+      "season": "Four episodes",
+      "available": "all on January 25",
+      "badge": "Four episodes, all on January 25",
+      "description": "An Italian mystery set in Rome, where a deputy commissioner is posted to the police station in the Villa Borghese park. It is inspired by the novels of Walter Veltroni.",
+      "tags": [
+        "Crime drama",
+        "Italy"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
+    },
+    {
+      "title": "The Graham Norton Show",
+      "season": "Season 34",
+      "available": "New Year’s Eve show from January 1",
+      "badge": "Season 34, New Year’s Eve show from January 1",
+      "description": "Andrew Scott, Claire Foy and Jamie Dornan are among the guests on the New Year’s Eve sofa. More new episodes follow on January 14, 21 and 28.",
+      "tags": [
+        "Talk show"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20"
+    },
+    {
+      "title": "The Madame Blanc Mysteries",
+      "season": "Christmas Special",
+      "available": "arrived December 21",
+      "badge": "Christmas Special, arrived December 21",
+      "description": "Sally Lindsay’s antiques expert Jean White closes out Season 5 with a festive finale, as someone sets about unravelling her Christmas Eve wedding to Dom.",
+      "tags": [
+        "Cozy mystery",
+        "Acorn TV Original"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20",
+      "guide_url": "/shows/madame-blanc-mysteries.html"
+    },
+    {
+      "title": "Art Detectives",
+      "season": "Two-part Christmas Special",
+      "available": "arrived December 7 and 14",
+      "badge": "Two-part Christmas Special, arrived December 7 and 14",
+      "description": "Stephen Moyer’s DI Mick Palmer returns in The Greater Good. A full six-episode second season follows in 2027.",
+      "tags": [
+        "Crime drama",
+        "Acorn TV Original"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c8382769-b3fd-49e8-818c-021154583c89?tag=britishtvhub-20",
+      "guide_url": "/shows/art-detectives.html"
     }
   ],
   "originals": [

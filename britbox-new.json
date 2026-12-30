@@ -1,39 +1,66 @@
 {
-  "month": "December 2026",
-  "updated": "2026-12-23",
+  "month": "January 2027",
+  "updated": "2026-12-29",
   "highlight": {
-    "title": "I, Jack Wright — Season 2",
-    "badge": "BritBox Original · Season 2 · December 10",
-    "description": "Chris Lang's (Unforgotten) twisted family mystery returns, with John Simm and Nikki Amuka-Bird back as the Wright family is blindsided by an arrest in patriarch Jack's murder — plus a new family member, two new wills and three new bodies to untangle.",
+    "title": "Lynley — Season 2",
+    "badge": "Season 2, from January 19",
+    "description": "Leo Suter and Sofia Barclay are back as DI Tommy Lynley and DS Barbara Havers. Deirdre Mullins joins as their new boss, and Lynley’s mother makes her first appearance.",
     "tags": [
-      "Mystery",
-      "Family drama"
+      "Crime drama",
+      "BritBox Original"
     ],
     "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
   },
   "new_arrivals": [
     {
+      "title": "The Other Bennet Sister",
+      "season": "Christmas Special",
+      "available": "part 2 on January 1 and part 3 on January 8",
+      "badge": "Christmas Special, part 2 on January 1 and part 3 on January 8",
+      "description": "Ella Bruccoleri’s Mary Bennet settles into married life with Tom Hayward in this three-part special. Part 1 is streaming now, and BritBox Premier subscribers can already watch all three.",
+      "tags": [
+        "Period drama",
+        "Jane Austen"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20",
+      "guide_url": "/shows/the-other-bennet-sister.html"
+    },
+    {
       "title": "I, Jack Wright",
-      "season": "Season 2",
-      "available": "December 10",
-      "badge": "BritBox Original · Season 2",
-      "description": "John Simm and Nikki Amuka-Bird return for Chris Lang's twisted family mystery, as the Wright family reels from a murder arrest, a new relative and more wills than anyone can keep straight.",
+      "season": "Season 2 finale",
+      "available": "January 7",
+      "badge": "Season 2 finale, January 7",
+      "description": "John Simm and Nikki Amuka-Bird return for Chris Lang’s twisted family mystery, as the Wright family reels from a murder arrest, a new relative and more wills than anyone can keep straight.",
       "tags": [
         "Mystery",
         "Family drama"
       ],
-      "editors_pick": true,
+      "editors_pick": false,
       "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
     },
     {
-      "title": "Blue Lights",
-      "season": "Season 4",
-      "available": "Finale \"The Line\" on December 17",
-      "badge": "Continuing · Season Finale",
-      "description": "The Belfast cop drama's fourth season wraps up, with Grace, Stevie, Annie, and their colleagues facing new pressures on the force as the season's storylines come to a head.",
+      "title": "Lynley",
+      "season": "Season 2",
+      "available": "from January 19",
+      "badge": "Season 2, from January 19",
+      "description": "Leo Suter and Sofia Barclay are back as DI Tommy Lynley and DS Barbara Havers. Deirdre Mullins joins as their new boss, and Lynley’s mother makes her first appearance.",
       "tags": [
         "Crime drama",
-        "Belfast"
+        "BritBox Original"
+      ],
+      "editors_pick": true,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20",
+      "guide_url": "/shows/lynley.html"
+    },
+    {
+      "title": "The Cleaner",
+      "season": "Christmas Special",
+      "available": "December 30",
+      "badge": "Christmas Special, December 30",
+      "description": "Greg Davies takes crime-scene cleaner Paul “Wicky” Wickstead to Italy for the comedy’s first Christmas special, with Robert Webb and Peter Serafinowicz.",
+      "tags": [
+        "Comedy"
       ],
       "editors_pick": false,
       "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
@@ -41,9 +68,9 @@
     {
       "title": "Ludwig",
       "season": "Christmas Special",
-      "available": "December 27",
-      "badge": "First-Ever Christmas Special",
-      "description": "David Mitchell's puzzle-setter John \"Ludwig\" Taylor gets his first festive outing: a locked-room murder mystery at a snowbound Yorkshire hotel, with Poirot's David Suchet joining the cast.",
+      "available": "arrived December 27",
+      "badge": "Christmas Special, arrived December 27",
+      "description": "David Mitchell’s puzzle-setter John “Ludwig” Taylor faces a locked-room murder at a Yorkshire hotel, with Poirot’s David Suchet among the suspects.",
       "tags": [
         "Mystery",
         "Comedy"
@@ -53,24 +80,24 @@
       "guide_url": "/shows/ludwig.html"
     },
     {
-      "title": "The Other Bennet Sister",
+      "title": "Beyond Paradise",
       "season": "Christmas Special",
-      "available": "Available Christmas Day",
-      "badge": "Three-Part Christmas Special",
-      "description": "A three-part continuation of Mary Bennet and Tom Hayward's story, based on Janice Hadlow's novel — a festive follow-up to the Austen-adjacent drama's original run.",
+      "available": "arrived December 26",
+      "badge": "Christmas Special, arrived December 26",
+      "description": "A man in a Santa suit falls from a rooftop, and Kris Marshall’s Humphrey Goodman has to work out why.",
       "tags": [
-        "Period drama",
-        "Jane Austen"
+        "Cozy mystery"
       ],
       "editors_pick": false,
-      "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20",
+      "guide_url": "/shows/beyond-paradise.html"
     },
     {
       "title": "Death in Paradise",
       "season": "Christmas Special",
-      "available": "December 25",
-      "badge": "Christmas Special",
-      "description": "This year's festive episode from the island of Saint Marie arrives on Christmas Day.",
+      "available": "arrived December 25",
+      "badge": "Christmas Special, arrived December 25",
+      "description": "Don Gilet’s DI Mervin Wilson has a festive mystery to solve on the island of Saint Marie.",
       "tags": [
         "Mystery",
         "Caribbean"
@@ -78,6 +105,20 @@
       "editors_pick": false,
       "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20",
       "guide_url": "/shows/death-in-paradise.html"
+    },
+    {
+      "title": "Blue Lights",
+      "season": "Season 4",
+      "available": "complete since December 17",
+      "badge": "Season 4, complete since December 17",
+      "description": "The Belfast police drama’s fourth season can now be watched from start to finish, with Grace, Stevie, Annie and their colleagues under new pressures.",
+      "tags": [
+        "Crime drama",
+        "Belfast"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20",
+      "guide_url": "/shows/blue-lights.html"
     }
   ],
   "originals": [
