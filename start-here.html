@@ -687,7 +687,7 @@ document.addEventListener('click', function(e){
 </section>
 
 <section class="tc-wrap" aria-labelledby="tcHead">
-  <h2 id="tcHead" role="status">Try one of these cozy mysteries</h2>
+  <h2 id="tcHead"><span id="tcHeadText" role="status">Try one of these cozy mysteries</span></h2>
   <ul class="tc-cards" id="tcCards">
     <li><h3><a href="/shows/midsomer-murders.html">Midsomer Murders</a></h3><p>Picture-perfect villages with a remarkable number of murders.</p><p class="tc-on">On Acorn TV</p></li>
     <li><h3><a href="/shows/death-in-paradise.html">Death in Paradise</a></h3><p>Locked-room style puzzles on a sunny Caribbean island.</p><p class="tc-on">On BritBox</p></li>
@@ -775,7 +775,7 @@ period:{britbox:['ob','dn','ws'],acorn:['fw','gg','da'],pbs:['ac','pk','vi'],any
 };
 var KIND={cozy:['cozy mysteries','/cozy.html','More cozy mysteries'],police:['cop shows','/top10.html','More cop shows'],period:['shows set in another era','/british-period-dramas.html','More period dramas']};
 var ON={britbox:' on BritBox',acorn:' on Acorn TV',pbs:' on PBS',any:''};
-var st={mood:'cozy',svc:'any'},cards=document.getElementById('tcCards'),head=document.getElementById('tcHead'),more=document.getElementById('tcMore');
+var st={mood:'cozy',svc:'any'},cards=document.getElementById('tcCards'),head=document.getElementById("tcHeadText"),more=document.getElementById('tcMore');
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e;}
 function draw(){
 cards.textContent='';
