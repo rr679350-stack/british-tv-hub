@@ -3,6 +3,7 @@ import path from 'node:path';
 import http from 'node:http';
 import { chromium } from 'playwright';
 import AxeBuilder from '@axe-core/playwright';
+import { resolveReviews } from './contrast.mjs';
 
 const root = process.cwd();
 const output = path.join(root, 'accessibility-report');
@@ -45,7 +46,8 @@ const browser = await chromium.launch();
 const escape = s => String(s).replace(/[&<>"']/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[x]));
 async function scan(page, file, viewport, state) {
   const a = await new AxeBuilder({ page }).withTags(tags).analyze();
-  report.results.push({ file, viewport, state, url: page.url(), engine: a.testEngine, violations: a.violations, incomplete: a.incomplete, passedRules: a.passes.length });
+  const measured = await resolveReviews(page, a);
+  report.results.push({ file, measured, viewport, state, url: page.url(), engine: a.testEngine, violations: a.violations, incomplete: a.incomplete, passedRules: a.passes.length });
   await fs.writeFile(path.join(output, 'report.json'), JSON.stringify(report, null, 2));
 }
 async function settle(page) {
@@ -178,7 +180,7 @@ for (const r of report.results) {
     }
   }
 }
-report.summary = { inventory: report.pages.length, scannedPages: new Set(report.results.map(r => r.file)).size, scanStates: report.results.length, ruleGroups: groups.size, violationInstances: instances, siteBlockingInstances, manualReviewInstances: reviews, reflowIssuePages: report.reflowIssues.length, scanErrors: report.errors.length, skippedPages: report.skipped.length };
+report.summary = { inventory: report.pages.length, scannedPages: new Set(report.results.map(r => r.file)).size, scanStates: report.results.length, ruleGroups: groups.size, violationInstances: instances, siteBlockingInstances, manualReviewInstances: reviews, measuredContrastPasses: report.results.reduce((n, r) => n + r.measured.contrastPasses, 0), iconLinksConfirmed: report.results.reduce((n, r) => n + r.measured.iconLinks, 0), reflowIssuePages: report.reflowIssues.length, scanErrors: report.errors.length, skippedPages: report.skipped.length };
 report.groups = [...groups.values()].map(g => ({ ...g, pages: [...g.pages] })).sort((a, b) => b.pages.length - a.pages.length);
 await fs.writeFile(path.join(output, 'report.json'), JSON.stringify(report, null, 2));
 const summary = `# Sitewide accessibility report\n\nCommit: ${sha}\nTarget: ${report.target}\n\n${JSON.stringify(report.summary, null, 2)}\n\nAutomated findings require review; this report does not establish full accessibility. Counts include repeated viewport and interaction states. Embedded third-party findings remain included and are labeled by ownership in the full report. Cross-origin chat, captions, keyboard behavior and screen-reader use still need manual verification.\n\n| Rule | Impact | Pages | Instances |\n| --- | --- | ---: | ---: |\n${report.groups.map(g => `| ${g.id} | ${g.impact} | ${g.pages.length} | ${g.findings.length} |`).join('\n')}\n\nScan errors: ${report.errors.length}. Skipped pages: ${report.skipped.length}. Full details are in report.json and report.html.\n`;

@@ -155,3 +155,10 @@ html body a.hub-youtube-button:focus-visible {
   outline-offset: 4px !important;
   box-shadow: 0 0 0 7px #1a2135 !important;
 }
+
+/* Readable hint text in the site search and newsletter boxes (was 2.7:1). */
+html body #nav-search-input::placeholder,
+html body .bth-signup input[type="email"]::placeholder {
+  color: #c1cadd !important;
+  opacity: 1 !important;
+}
