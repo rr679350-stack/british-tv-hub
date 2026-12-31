@@ -149,6 +149,8 @@ window.SITE_SEARCH_INDEX = [
   {"title": "Little Women", "url": "/shows/little-women.html"},
   {"title": "Ludwig", "url": "/shows/ludwig.html"},
   {"title": "Lynley: Where to Watch in the US", "url": "/shows/lynley.html"},
+  {"title": "Shakespeare & Hathaway Season 6: US Date & Cast", "url": "/shows/shakespeare-and-hathaway.html"},
+  {"title": "8 Shows Like Shakespeare & Hathaway", "url": "/shows-like-shakespeare-and-hathaway-tv.html"},
   {"title": "Maigret Season 2: Where to Watch", "url": "/shows/maigret.html"},
   {"title": "Marble Hall Murders: Where to Watch", "url": "/shows/marble-hall-murders.html"},
   {"title": "The Marlow Murder Club", "url": "/shows/marlow-murder-club.html"},
