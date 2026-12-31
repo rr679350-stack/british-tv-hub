@@ -1,6 +1,6 @@
 {
   "month": "January 2027",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "highlight": {
     "title": "Lynley — Season 2",
     "badge": "Season 2, from January 19",
@@ -27,6 +27,33 @@
       "guide_url": "/shows/the-other-bennet-sister.html"
     },
     {
+      "title": "Broadchurch",
+      "season": "Seasons 1 to 3",
+      "available": "January 1",
+      "badge": "Seasons 1 to 3, January 1",
+      "description": "David Tennant and Olivia Colman star as detectives Alec Hardy and Ellie Miller in the Dorset coast crime drama. All three seasons arrive together.",
+      "tags": [
+        "Crime drama",
+        "Dorset"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20",
+      "guide_url": "/shows/broadchurch.html"
+    },
+    {
+      "title": "Shakespeare & Hathaway",
+      "season": "Season 6",
+      "available": "weekly from January 5",
+      "badge": "Season 6, weekly from January 5",
+      "description": "Jo Joyner and Mark Benton return as Stratford-upon-Avon private investigators Lu Shakespeare and Frank Hathaway, with a family wedding on the way. BritBox Premier subscribers can stream the full season from January 1.",
+      "tags": [
+        "Cozy mystery",
+        "BritBox Original"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
+    },
+    {
       "title": "I, Jack Wright",
       "season": "Season 2 finale",
       "available": "January 7",
@@ -35,6 +62,44 @@
       "tags": [
         "Mystery",
         "Family drama"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
+    },
+    {
+      "title": "Belgravia: The Next Chapter",
+      "season": "Library arrival",
+      "available": "January 8",
+      "badge": "Library arrival, January 8",
+      "description": "The period drama moves on to 1871, as Frederick Trenchard falls for newcomer Clara Dunn. Harriet Slater and Ben Wainwright lead the cast.",
+      "tags": [
+        "Period drama"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
+    },
+    {
+      "title": "Shetland",
+      "season": "Season 11",
+      "available": "weekly from January 12",
+      "badge": "Season 11, weekly from January 12",
+      "description": "Ashley Jensen’s DI Ruth Calder leads a new case, and Alison O’Donnell makes her final appearances as Tosh. BritBox Premier subscribers can stream the full season from January 1.",
+      "tags": [
+        "Crime drama",
+        "BritBox Original"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20",
+      "guide_url": "/shows/shetland.html"
+    },
+    {
+      "title": "The Pursuit of Love",
+      "season": "Library arrival",
+      "available": "January 18",
+      "badge": "Library arrival, January 18",
+      "description": "Lily James and Emily Beecham play cousins Linda and Fanny in Emily Mortimer’s three-part adaptation of the Nancy Mitford novel.",
+      "tags": [
+        "Period drama"
       ],
       "editors_pick": false,
       "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
@@ -52,6 +117,30 @@
       "editors_pick": true,
       "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20",
       "guide_url": "/shows/lynley.html"
+    },
+    {
+      "title": "Crashing",
+      "season": "Library arrival",
+      "available": "January 25",
+      "badge": "Library arrival, January 25",
+      "description": "Phoebe Waller-Bridge wrote and stars in this comedy about a group of twentysomethings living as property guardians in a disused hospital.",
+      "tags": [
+        "Comedy"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
+    },
+    {
+      "title": "The Game",
+      "season": "Season 2",
+      "available": "from January 26",
+      "badge": "Season 2, from January 26",
+      "description": "Jason Watkins and Robson Green are back as retired detective Huw Miller and Patrick Harbottle. Huw and his wife Alice hope for a fresh start by the sea, until a letter arrives.",
+      "tags": [
+        "Thriller"
+      ],
+      "editors_pick": false,
+      "affiliate_url": "https://www.amazon.com/gp/video/channel/c984b526-fff5-46bf-af6d-68abb4a6a5d2?tag=britishtvhub-20"
     },
     {
       "title": "The Cleaner",
