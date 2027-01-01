@@ -1021,7 +1021,7 @@ section.lib-wrap .bk-grid h3{font-size:24px !important;}section.lib-wrap .bk-gui
     if(say)c.textContent='Showing '+n+' books';
   }
   b.forEach(function(x){x.addEventListener('click',function(){show(x.dataset.f,true);});});
-  var t=location.hash.indexOf('#book-')===0&&document.getElementById(location.hash.slice(1));
+  var t=location.hash.indexOf('#book-')===0&&document.querySelector('.bk-grid '+location.hash);
   show(t?'all':'start');if(t)t.scrollIntoView();
 })();
 </script>
