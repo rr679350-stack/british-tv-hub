@@ -857,6 +857,15 @@ section.lib-wrap.bks .bk-sub{font-size:19px;line-height:1.45;color:#c1cadd;margi
 .bks .lib-moods span{padding:56px 18px 15px;}
 .bks .lib-moods a[href*="poirot"] img{object-position:50% 78%;}
 .bks .lib-moods a[href*="lynley"] img{object-position:85% 50%;}
+.bk-month{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:#363f58;border-radius:12px;overflow:hidden;}
+.bk-month img{display:block;width:100%;height:100%;min-height:320px;object-fit:cover;object-position:35% 50%;}
+.bk-month>div{padding:36px 40px;}
+section.lib-wrap .bk-month p{font-size:19px;line-height:1.5;color:#e0dccb;margin:0 0 14px;}
+section.lib-wrap .bk-month p.ww-r{font-size:15px;font-weight:600;color:#c1cadd;margin:0 0 14px;}
+section.lib-wrap .bk-month p.bk-k{color:#e3c890;margin:0 0 6px;}
+section.lib-wrap .bk-month p.bk-alt{font-size:16px;color:#c1cadd;margin:0 0 20px;}
+.bk-month .ww-btn{padding:0 26px;}
+@media (max-width:760px){.bk-month{grid-template-columns:minmax(0,1fr);}.bk-month img{height:190px;min-height:0;}.bk-month>div{padding:22px 18px 24px;}section.lib-wrap .bk-month p:not(.ww-r){font-size:17px !important;}}
 .bk-also{margin-top:22px;background:#363f58;border-radius:12px;}
 .bk-also summary{display:flex;align-items:center;justify-content:space-between;min-height:60px;padding:0 24px;list-style:none;cursor:pointer;font:400 21px/1.25 'Playfair Display',serif;color:#f0e8d4;}
 .bk-also summary::-webkit-details-marker{display:none;}
@@ -918,6 +927,22 @@ section.lib-wrap .bk-grid h3{font-size:24px !important;}section.lib-wrap .bk-gui
   <div class="page-hero-img"><picture><source media="(max-width:760px)" srcset="/bookshelf-hero-mobile.webp"><img src="/bookshelf-hero.webp" width="1774" height="887" alt="Illustrated reading room with a green armchair, full bookshelves, tea and books on a side table, and a village view through the window" fetchpriority="high"></picture></div>
 </div>
 
+<!-- BOOK OF THE MONTH: change the month, book, text and link here each month -->
+<section class="lib-wrap bks" id="book-of-the-month" aria-labelledby="h-month">
+  <div class="bk-month">
+    <img src="/winter-preview-hero-900.webp" alt="">
+    <div>
+      <p class="ww-r bk-k">January Book of the Month</p>
+      <h2 id="h-month">The Sittaford Mystery</h2>
+      <p class="ww-r">Agatha Christie, 1931</p>
+      <p>A snowbound village, a s&eacute;ance and a mysterious death on the edge of Dartmoor. This atmospheric standalone mystery is ideal for a cold January evening.</p>
+      <p class="bk-alt">First published in the US as The Murder at Hazelmoor.</p>
+      <a class="ww-btn" href="https://www.amazon.com/dp/0062074148?tag=britishtvhub-books-20" target="_blank" rel="noopener sponsored" aria-label="Get the book: The Sittaford Mystery (opens in a new tab)">Get the book</a>
+    </div>
+  </div>
+  <p class="bk-note ww-r" style="margin-top:12px;">British TV Hub may earn a commission from some links on this page, at no extra cost to you.</p>
+</section>
+
 <section class="lib-wrap bks" id="in-order" aria-labelledby="h-order">
   <h2 id="h-order">Loved the show? Read the books</h2>
   <p class="bk-sub">Pick a series to see the books behind it and where to begin.</p>
@@ -936,7 +961,6 @@ section.lib-wrap .bk-grid h3{font-size:24px !important;}section.lib-wrap .bk-gui
 
 <section class="lib-wrap bks" id="ultimate-bookshelf" aria-labelledby="h22">
   <h2 id="h22">Find your next read</h2>
-  <p class="bk-note ww-r">British TV Hub may earn a commission from some links on this page, at no extra cost to you.</p>
   <div class="bk-filter" role="group" aria-label="Choose a kind of book"><button type="button" data-f="start" aria-pressed="true">Start here</button><button type="button" data-f="cozy" aria-pressed="false">Cozy</button><button type="button" data-f="golden-age" aria-pressed="false">Golden Age</button><button type="button" data-f="modern-crime" aria-pressed="false">Modern crime</button><button type="button" data-f="historical" aria-pressed="false">Historical and classics</button><button type="button" data-f="all" aria-pressed="false">All books</button></div>
   <p class="tt-sr" role="status" id="bkCount"></p>
   <ul class="bk-grid">
