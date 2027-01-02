@@ -535,6 +535,36 @@ document.addEventListener('click', function(e){
 .confetti-sides{display:block;position:sticky;top:0;height:100vh;margin-bottom:-100vh;z-index:0;}
 }
 @media(prefers-reduced-motion:reduce){.confetti-overlay,.aw-pause{display:none;}}
+/* awards: make your own picks */
+#ballot[hidden],#ballot [hidden]{display:none !important;}
+.bl-box{background:#363f58;border-radius:12px;padding:28px;margin-top:22px;}
+section.lib-wrap .bl-box h3{font:400 27px/1.25 'Playfair Display',serif !important;color:#f0e8d4;margin:0 0 8px;outline:none;}
+section.lib-wrap .bl-box p{font-size:18px !important;line-height:1.45;color:#e0dccb;margin:0 0 18px;}
+.bl-box button{cursor:pointer;}
+.bl-box button.ww-btn{border:0;}
+.bl-box .ww-btn,.bl-box .aw-opt{font-size:15px !important;min-height:48px !important;}
+.bl-box button:focus-visible,.bl-box a:focus-visible{outline:3px solid #f0e8d4;outline-offset:2px;}
+section.lib-wrap .bl-box p.bl-count{font:600 15px 'Raleway',sans-serif !important;color:#e3c890;margin:0 0 10px;}
+.bl-bar{height:6px;background:#1a2135;border-radius:3px;margin-bottom:22px;overflow:hidden;}
+.bl-bar span{display:block;height:100%;width:0;background:#c9a96e;transition:width .3s ease;}
+.bl-opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px;}
+.bl-opts button{display:block;width:100%;text-align:left;min-height:72px;padding:14px 18px;background:#1a2135;border:1px solid #6b7692;border-radius:8px;color:#f0e8d4;}
+.bl-opts button:hover{border-color:#c9a96e;background:#242f4d;}
+.bl-opts button[aria-pressed=true]{border:2px solid #c9a96e;background:#242f4d;}
+.bl-opts b{display:block;font:400 20px/1.25 'Playfair Display',serif;}
+.bl-opts span{display:block;font:500 14px/1.4 'Raleway',sans-serif;color:#e3c890;margin-top:4px;}
+.bl-nav{display:flex;gap:24px;margin-top:16px;}
+.bl-nav button{min-height:44px !important;padding:0 2px;background:none;border:0;font:600 15px 'Raleway',sans-serif !important;color:#f0e8d4;text-decoration:underline;text-underline-offset:4px;}
+.bl-result{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:36px;align-items:center;}
+#bl-card{display:block;width:100%;height:auto;border-radius:8px;}
+.bl-acts{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px;}
+.bl-acts .aw-share-opts{display:flex;flex-wrap:wrap;gap:12px;}
+section.lib-wrap .bl-box p.aw-share-msg{font:600 15px 'Raleway',sans-serif !important;min-height:22px;overflow-wrap:anywhere;}
+.bl-list{margin:14px 0 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px;}
+.bl-list dt{font:600 14px 'Raleway',sans-serif;color:#e3c890;}
+.bl-list dd{margin:2px 0 0;font:400 20px/1.3 'Playfair Display',serif;color:#f0e8d4;}
+@media(max-width:700px){.bl-box{padding:22px 18px;}.bl-opts,.bl-result,.bl-list{grid-template-columns:minmax(0,1fr);}.bl-result{gap:24px;}.bl-acts>*,.bl-acts .aw-opt,.bl-box .ww-btn{width:100%;flex:1 1 100%;}}
+@media(prefers-reduced-motion:reduce){.bl-bar span{transition:none;}}
 /* awards: share with a friend */
 .aw-share button.ww-btn{border:0;cursor:pointer;}
 .aw-share .aw-share-btn,.aw-share .aw-opt{font-size:15px !important;min-height:46px !important;}
@@ -561,14 +591,48 @@ document.addEventListener('click', function(e){
 <section class="lib-wrap" id="vote" aria-labelledby="h1">
   <h2 id="h1">This year’s winners</h2>
   <p class="lib-lede" style="margin-bottom:0;">34 winners across six categories, plus the year’s four biggest casting surprises.</p>
-  <div class="ww-line aw-share">
-    <div><h3>Know a fellow British TV fan?</h3><p>Send them this year’s winners and compare favorites.</p></div>
-    <button type="button" class="ww-btn aw-share-btn" aria-expanded="false" aria-controls="aw-share-1">Share with a Friend</button>
-    <div class="aw-share-opts" id="aw-share-1" role="group" aria-label="Ways to share" hidden>
-      <a class="aw-opt" data-share="email" href="mailto:?subject=2026%20British%20TV%20Hub%20Awards&amp;body=Thought%20you%20might%20enjoy%20this%3A%20the%202026%20British%20TV%20Hub%20Awards%20winners.%0A%0Ahttps%3A%2F%2Fbritishtvhub.com%2Fbritish-tv-hub-awards-2026.html">Email</a>
-      <a class="aw-opt" data-share="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbritishtvhub.com%2Fbritish-tv-hub-awards-2026.html" target="_blank" rel="noopener">Facebook<span class="aw-sr"> (opens in a new tab)</span></a>
-      <button type="button" class="aw-opt" data-share="copy">Copy link</button>
-      <span class="aw-share-msg" role="status"></span>
+</section>
+
+<section class="lib-wrap" id="ballot" aria-labelledby="h-ballot" hidden>
+  <h2 id="h-ballot">Make your own picks</h2>
+  <div class="bl-box">
+    <div id="bl-start">
+      <h3>Which winners would you choose?</h3>
+      <p>Choose a favorite in six categories and get an awards card to share with a friend.</p>
+      <button type="button" class="ww-btn" id="bl-go">Make My Picks</button>
+    </div>
+    <div id="bl-friend" hidden>
+      <h3 tabindex="-1">A friend shared these picks</h3>
+      <dl class="bl-list"></dl>
+      <p>Agree, or would you choose differently?</p>
+      <button type="button" class="ww-btn" id="bl-mine">Make My Own Picks</button>
+    </div>
+    <div id="bl-step" hidden>
+      <p class="bl-count" id="bl-count"></p>
+      <div class="bl-bar" aria-hidden="true"><span></span></div>
+      <h3 id="bl-q" tabindex="-1" aria-describedby="bl-count"></h3>
+      <div class="bl-opts" role="group" aria-labelledby="bl-q"></div>
+      <div class="bl-nav"><button type="button" id="bl-back">Back</button><button type="button" id="bl-skip">Skip this one</button></div>
+    </div>
+    <div id="bl-done" hidden>
+      <div class="bl-result">
+        <canvas id="bl-card" width="1080" height="1350" role="img"></canvas>
+        <div>
+          <h3 tabindex="-1">Your awards are in</h3>
+          <p>Send your card to a friend and see if they agree.</p>
+          <div class="bl-acts">
+            <button type="button" class="ww-btn" id="bl-share">Share My Picks</button>
+            <div class="aw-share-opts" id="bl-ways" role="group" aria-label="Ways to share" hidden>
+              <a class="aw-opt" id="bl-mail" href="#">Email</a>
+              <button type="button" class="aw-opt" id="bl-copy">Copy link</button>
+            </div>
+            <button type="button" class="aw-opt" id="bl-save">Save my card</button>
+          </div>
+          <p class="aw-share-msg" id="bl-msg" role="status"></p>
+          <p class="bl-tip">Posting on Facebook? Save your card and add it to your post as a photo.</p>
+          <div class="bl-nav"><button type="button" id="bl-again">Start over</button></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -749,6 +813,100 @@ document.addEventListener('click', function(e){
       navigator.clipboard.writeText(url).then(function(){msg.textContent="Link copied";track("copy_link");},fail);
     });
   });
+})();
+</script>
+<script>
+(function(){ // Make your own picks. Share links store each choice by position, so don't reorder these lists once the ballot is live.
+  var C=[{"l": "Standout performance", "q": "Whose performance stood out most?", "o": [["Ella Bruccoleri", "The Other Bennet Sister, BritBox"], ["Sam Claflin", "The Count of Monte Cristo, PBS Masterpiece"], ["Millie Gibson and Joshua Orpin", "The Forsytes, PBS Masterpiece"], ["David Morrissey", "Gone, BritBox"], ["Sharon D. Clarke", "Inspector Ellis, Acorn TV"], ["Mark Gatiss", "Bookish, PBS Masterpiece"], ["Andi Osho", "Blue Lights, BritBox"], ["Amalia Williamson", "You’re Killing Me, Acorn TV"]]}, {"l": "New mystery or crime drama", "q": "What was your favorite new mystery or crime drama?", "o": [["Bookish", "PBS Masterpiece"], ["Gone", "BritBox"], ["Agatha Christie’s Tommy & Tuppence", "BritBox"], ["Marble Hall Murders", "PBS Masterpiece"], ["You’re Killing Me", "Acorn TV"], ["Cooper and Fry", "BritBox"]]}, {"l": "Returning crime drama", "q": "Which returning crime drama was your favorite?", "o": [["Ludwig", "Season 2, BritBox"], ["Inspector Ellis", "Season 2, Acorn TV"], ["Blue Lights", "Season 4, BritBox"], ["The Gold", "Season 2, PBS Masterpiece"], ["Grantchester", "Season 11, PBS Masterpiece"], ["The Marlow Murder Club", "Season 3, PBS Masterpiece"], ["Signora Volpe", "Season 3, Acorn TV"]]}, {"l": "Period drama", "q": "Which period drama won you over?", "o": [["The Count of Monte Cristo", "PBS Masterpiece"], ["The Other Bennet Sister", "BritBox"], ["The Forsytes", "PBS Masterpiece"], ["All Creatures Great and Small", "Season 6, PBS Masterpiece"]]}, {"l": "Detective duo", "q": "Who was your favorite detective duo?", "o": [["John Chapel and Janie Mallowan", "Death Valley, BritBox"], ["Mick Palmer and Shazia Malik", "Art Detectives, Acorn TV"], ["Max Arnold and Layla Walsh", "The Chelsea Detective, Acorn TV"], ["Tommy and Tuppence", "Agatha Christie’s Tommy & Tuppence, BritBox"]]}, {"l": "Ensemble", "q": "Which cast was the best company?", "o": [["Inspector Ellis", "Season 2, Acorn TV"], ["Blue Lights", "Season 4, BritBox"], ["All Creatures Great and Small", "Season 6, PBS Masterpiece"], ["The Marlow Murder Club", "Season 3, PBS Masterpiece"], ["The Forsytes", "PBS Masterpiece"]]}];
+  var page="https://britishtvhub.com/british-tv-hub-awards-2026.html",picks=[],at=0,blob=null;
+  function $(i){return document.getElementById(i);}
+  var views=["bl-start","bl-friend","bl-step","bl-done"];
+  function show(v){views.forEach(function(x){$(x).hidden=x!==v;});}
+  function focusHead(v){var h=$(v).querySelector("h3");h.focus({preventScroll:true});var r=$("ballot").getBoundingClientRect();if(r.top<0||r.top>innerHeight*.6)$("ballot").scrollIntoView({block:"start"});}
+  function track(n,p){if(window.gtag)gtag("event",n,p||{});}
+  function code(){return C.map(function(c,i){return picks[i]==null?"x":picks[i];}).join("");}
+  function link(){return page+"#picks="+code();}
+  function begin(){picks=[];at=0;blob=null;step();track("awards_ballot_start");}
+  function step(){
+    var c=C[at],box=document.querySelector(".bl-opts");
+    $("bl-count").textContent="Category "+(at+1)+" of "+C.length;
+    document.querySelector(".bl-bar span").style.width=(at+1)/C.length*100+"%";
+    $("bl-q").textContent=c.q;box.textContent="";
+    c.o.forEach(function(o,i){
+      var b=document.createElement("button"),n=document.createElement("b"),m=document.createElement("span");
+      b.type="button";n.textContent=o[0];m.textContent=o[1];b.append(n,m);
+      b.setAttribute("aria-pressed",String(picks[at]===i));
+      b.addEventListener("click",function(){picks[at]=i;next();});box.appendChild(b);
+    });
+    $("bl-back").hidden=at===0;show("bl-step");focusHead("bl-step");
+  }
+  function next(){
+    if(at<C.length-1){at++;step();return;}
+    if(!picks.some(function(x){return x!=null;})){$("bl-count").textContent="Choose at least one favorite to make your card";return;}
+    done();
+  }
+  function img(src){return new Promise(function(r){var i=new Image();i.onload=function(){r(i);};i.onerror=function(){r(null);};i.src=src;});}
+  function fonts(){return document.fonts?Promise.all(["700 60px 'Playfair Display'","400 40px 'Playfair Display'","600 24px Raleway"].map(function(f){return document.fonts.load(f).catch(function(){});})):Promise.resolve();}
+  function fit(x,txt,weight,size,fam,max){do{x.font=weight+" "+size+"px "+fam;size-=1;}while(x.measureText(txt).width>max&&size>20);}
+  function done(){
+    var rows=C.map(function(c,i){return picks[i]==null?null:[c.l,c.o[picks[i]][0]];}).filter(Boolean);
+    var cv=$("bl-card"),x=cv.getContext("2d");
+    cv.setAttribute("aria-label","My 2026 British TV Hub Awards picks. "+rows.map(function(r){return r.join(": ");}).join(". ")+".");
+    $("bl-msg").textContent="";$("bl-ways").hidden=true;$("bl-share").removeAttribute("aria-expanded");
+    $("bl-mail").href="mailto:?subject="+encodeURIComponent("My British TV Hub Awards picks")+"&body="+encodeURIComponent("Here are my 2026 British TV Hub Awards picks:\n\n"+rows.map(function(r){return r.join(": ");}).join("\n")+"\n\nWhat would you choose? "+link());
+    blob=null;show("bl-done");focusHead("bl-done");track("awards_ballot_complete",{picks:rows.length});
+    var mine=code();
+    Promise.all([img("/awards-2026-bg.webp"),img("/BTH_Logo.png"),fonts()]).then(function(a){
+      if(mine!==code())return;
+      var W=1080,H=1350,pf="'Playfair Display',Georgia,serif",rw="Raleway,Arial,sans-serif";
+      x.fillStyle="#0d1324";x.fillRect(0,0,W,H);
+      if(a[0]){var k=Math.max(W/a[0].width,H/a[0].height);x.drawImage(a[0],(W-a[0].width*k)/2,0,a[0].width*k,a[0].height*k);}
+      x.fillStyle="rgba(19,25,38,.94)";x.fillRect(60,60,W-120,H-120);
+      x.strokeStyle="#c9a96e";x.lineWidth=3;x.strokeRect(60,60,W-120,H-120);x.lineWidth=1;x.strokeRect(74,74,W-148,H-148);
+      x.textAlign="center";x.textBaseline="alphabetic";
+      if(a[1])x.drawImage(a[1],W/2-62,100,124,124);
+      x.fillStyle="#f0e8d4";x.font="700 62px "+pf;x.fillText("My British TV Hub Awards",W/2,304);
+      x.fillStyle="#e3c890";x.font="600 27px "+rw;x.fillText("My favorites of 2026",W/2,352);
+      x.fillStyle="#c9a96e";x.fillRect(W/2-45,378,90,3);
+      var top=400,bot=1180,g=Math.min((bot-top)/rows.length,170),y=top+((bot-top)-g*rows.length)/2;
+      rows.forEach(function(r){
+        x.fillStyle="#e3c890";x.font="600 25px "+rw;x.fillText(r[0],W/2,y+g/2-16);
+        x.fillStyle="#ffffff";fit(x,r[1],"400",46,pf,W-220);x.fillText(r[1],W/2,y+g/2+36);y+=g;
+      });
+      x.fillStyle="#c9a96e";x.fillRect(150,1190,W-300,1);
+      x.fillStyle="#f0e8d4";x.font="600 29px "+rw;x.fillText("What would you choose? BritishTVHub.com",W/2,1240);
+      cv.toBlob(function(b){blob=b;},"image/png");
+    });
+  }
+  $("bl-go").addEventListener("click",begin);$("bl-mine").addEventListener("click",begin);$("bl-again").addEventListener("click",begin);
+  $("bl-back").addEventListener("click",function(){if(at>0){at--;step();}});
+  $("bl-skip").addEventListener("click",function(){picks[at]=null;next();});
+  $("bl-share").addEventListener("click",function(){
+    if(navigator.share&&window.matchMedia("(pointer:coarse)").matches){
+      var d={title:"My British TV Hub Awards",text:"My 2026 British TV Hub Awards picks. What would you choose? "+link()};
+      if(blob&&window.File){var f=new File([blob],"my-british-tv-hub-awards.png",{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]}))d.files=[f];}
+      navigator.share(d).then(function(){track("share",{method:"share_sheet",content_type:"ballot",item_id:"awards-2026"});}).catch(function(e){if(e.name!=="AbortError")$("bl-ways").hidden=false;});
+    }else{var w=$("bl-ways");w.hidden=!w.hidden;this.setAttribute("aria-expanded",String(!w.hidden));}
+  });
+  $("bl-mail").addEventListener("click",function(){track("share",{method:"email",content_type:"ballot",item_id:"awards-2026"});});
+  $("bl-copy").addEventListener("click",function(){
+    var u=link(),bad=function(){$("bl-msg").textContent="Copy this link: "+u;};
+    if(!navigator.clipboard){bad();return;}
+    navigator.clipboard.writeText(u).then(function(){$("bl-msg").textContent="Link to your picks copied";track("share",{method:"copy_link",content_type:"ballot",item_id:"awards-2026"});},bad);
+  });
+  $("bl-save").addEventListener("click",function(){
+    if(!blob){$("bl-msg").textContent="Your card is still loading. Please try again in a moment.";return;}
+    var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="my-british-tv-hub-awards.png";document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},5000);$("bl-msg").textContent="Card saved";track("awards_ballot_save");
+  });
+  function friend(){
+    var m=/^#picks=([0-9x]{6})$/.exec(location.hash);if(!m)return;
+    var l=document.querySelector("#bl-friend .bl-list"),n=0;l.textContent="";
+    C.forEach(function(c,i){var o=c.o[m[1][i]];if(!o)return;n++;var d=document.createElement("div"),t=document.createElement("dt"),v=document.createElement("dd");t.textContent=c.l;v.textContent=o[0];d.append(t,v);l.appendChild(d);});
+    if(!n)return;
+    show("bl-friend");$("ballot").scrollIntoView();track("awards_ballot_friend_view");
+  }
+  $("ballot").hidden=false;friend();window.addEventListener("hashchange",friend);
 })();
 </script>
 <!-- COMMUNITY -->
